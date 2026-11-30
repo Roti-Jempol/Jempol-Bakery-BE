@@ -1,0 +1,601 @@
+{
+  "info": {
+    "_postman_id": "a1b2c3d4-e5f6-7890-abcd-jempolbakery2026",
+    "name": "Jempol Bakery API v1",
+    "description": "# Dokumentasi API Jempol Bakery v1\n\nSistem Pencatatan Penjualan dan Keuangan Harian Berbasis Digital Jempol Bakery (Tim A26-CS083).\n\n### 💡 Tips Penggunaan:\n1. Variabel `baseUrl` default ke `http://localhost:5000/api/v1`.\n2. Jalankan request **Login Admin** terlebih dahulu. Token JWT akan otomatis tersimpan ke variabel koleksi `authToken` sehingga kamu tidak perlu copy-paste token manual!",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000/api/v1",
+      "type": "string"
+    },
+    {
+      "key": "authToken",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Health Check",
+      "item": [
+        {
+          "name": "Cek Kesehatan Server",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/health",
+              "host": ["{{baseUrl}}"],
+              "path": ["health"]
+            },
+            "description": "Memeriksa apakah server backend aktif dan normal."
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Autentikasi Admin",
+      "item": [
+        {
+          "name": "Login Admin",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    var jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set('authToken', jsonData.data.token);",
+                  "        console.log('Token JWT otomatis tersimpan ke variabel authToken!');",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identifier\": \"admin\",\n  \"password\": \"adminJempol2026!\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/auth/login",
+              "host": ["{{baseUrl}}"],
+              "path": ["auth", "login"]
+            },
+            "description": "Login admin Jempol Bakery. Menghasilkan token JWT yang otomatis disimpan ke variabel koleksi."
+          }
+        },
+        {
+          "name": "Get Profile Admin (Cek Sesi Login)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/auth/me",
+              "host": ["{{baseUrl}}"],
+              "path": ["auth", "me"]
+            },
+            "description": "Memeriksa sesi login admin yang sedang aktif menggunakan token Bearer."
+          }
+        },
+        {
+          "name": "Logout Admin",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/auth/logout",
+              "host": ["{{baseUrl}}"],
+              "path": ["auth", "logout"]
+            },
+            "description": "Mengakhiri sesi admin. Frontend menghapus token dari penyimpanan lokal."
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Katalog Produk",
+      "item": [
+        {
+          "name": "Ambil Semua Produk (Publik)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/products",
+              "host": ["{{baseUrl}}"],
+              "path": ["products"]
+            },
+            "description": "Menampilkan seluruh roti di katalog beserta nama, kategori, harga, dan foto."
+          }
+        },
+        {
+          "name": "Cari Produk & Filter Kategori",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/products?kategori=Roti Manis&q=cokelat",
+              "host": ["{{baseUrl}}"],
+              "path": ["products"],
+              "query": [
+                {
+                  "key": "kategori",
+                  "value": "Roti Manis"
+                },
+                {
+                  "key": "q",
+                  "value": "cokelat"
+                }
+              ]
+            },
+            "description": "Filter katalog berdasarkan kategori roti atau pencarian kata kunci nama roti."
+          }
+        },
+        {
+          "name": "Detail Satu Produk",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/products/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["products", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "96754ab9-18d2-4495-bd71-bdbb8ed190aa",
+                  "description": "ID UUID Produk"
+                }
+              ]
+            },
+            "description": "Mengambil detail satu varian roti berdasarkan ID."
+          }
+        },
+        {
+          "name": "Tambah Produk Baru (Admin)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nama\": \"Roti Srikaya Pandan\",\n  \"kategori\": \"Roti Manis\",\n  \"harga\": 9500,\n  \"foto_url\": \"https://placehold.co/400x300?text=Srikaya+Pandan\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/products",
+              "host": ["{{baseUrl}}"],
+              "path": ["products"]
+            },
+            "description": "Menambahkan varian roti baru ke katalog (Mendukung upload foto fisik via form-data atau url foto)."
+          }
+        },
+        {
+          "name": "Perbarui Data Produk (Admin)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"harga\": 10000\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/products/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["products", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "96754ab9-18d2-4495-bd71-bdbb8ed190aa"
+                }
+              ]
+            },
+            "description": "Memperbarui nama, kategori, harga, atau foto produk roti."
+          }
+        },
+        {
+          "name": "Hapus Produk (Admin)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/products/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["products", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "id-produk-yang-akan-dihapus"
+                }
+              ]
+            },
+            "description": "Menghapus produk dari katalog."
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Pencatatan Transaksi Penjualan",
+      "item": [
+        {
+          "name": "Catat Transaksi Baru (Admin)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"jalur\": \"toko\",\n  \"items\": [\n    {\n      \"produk_id\": \"96754ab9-18d2-4495-bd71-bdbb8ed190aa\",\n      \"jumlah\": 2\n    }\n  ]\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/transactions",
+              "host": ["{{baseUrl}}"],
+              "path": ["transactions"]
+            },
+            "description": "Mencatat transaksi penjualan (Jalur: 'toko', 'mobil', 'online'). Total nominal dihitung otomatis oleh backend secara aman."
+          }
+        },
+        {
+          "name": "Ambil Daftar Transaksi (Admin)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/transactions?jalur=toko&limit=20&page=1",
+              "host": ["{{baseUrl}}"],
+              "path": ["transactions"],
+              "query": [
+                {
+                  "key": "jalur",
+                  "value": "toko"
+                },
+                {
+                  "key": "limit",
+                  "value": "20"
+                },
+                {
+                  "key": "page",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": "Mengambil riwayat transaksi dengan opsi filter jalur, tanggal, atau bulan."
+          }
+        },
+        {
+          "name": "Detail Satu Transaksi (Admin)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/transactions/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["transactions", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "id-transaksi"
+                }
+              ]
+            },
+            "description": "Melihat rincian roti yang dibeli pada satu transaksi tertentu."
+          }
+        },
+        {
+          "name": "Hapus Transaksi (Admin)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/transactions/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["transactions", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "id-transaksi"
+                }
+              ]
+            },
+            "description": "Menghapus transaksi. Rekap pendapatan akan otomatis terbarui."
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Rekap Penjualan Harian",
+      "item": [
+        {
+          "name": "Daftar Rekap Harian (Filter Bulan)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/recap?month=all",
+              "host": ["{{baseUrl}}"],
+              "path": ["recap"],
+              "query": [
+                {
+                  "key": "month",
+                  "value": "all",
+                  "description": "Gunakan 'all' atau format 'YYYY-MM' (contoh: '2026-11')"
+                }
+              ]
+            },
+            "description": "Menampilkan daftar ringkasan per hari (tanggal, jumlah transaksi, total roti terjual, pendapatan harian)."
+          }
+        },
+        {
+          "name": "Detail Rekap Satu Hari (3 Kartu Summary & Roti Terjual)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/recap/2026-11-25?jalur=all",
+              "host": ["{{baseUrl}}"],
+              "path": ["recap", "2026-11-25"],
+              "query": [
+                {
+                  "key": "jalur",
+                  "value": "all",
+                  "description": "Pilihan filter: 'all', 'toko', 'mobil', 'online'"
+                }
+              ]
+            },
+            "description": "Layar detail rekap: 3 kartu summary, pendapatan 3 jalur penjualan, tabel ranking roti terjual, dan tabel daftar transaksi harian."
+          }
+        }
+      ]
+    },
+    {
+      "name": "6. Form Ulasan Pelanggan",
+      "item": [
+        {
+          "name": "Kirim Ulasan Pelanggan (Publik)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nama\": \"Doni Pratama\",\n  \"email\": \"doni@example.com\",\n  \"rating\": 5,\n  \"isi_ulasan\": \"Rotinya lembut dan aromanya wangi, cocok banget buat sarapan!\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/reviews",
+              "host": ["{{baseUrl}}"],
+              "path": ["reviews"]
+            },
+            "description": "Pelanggan mengirim ulasan dan rating bintang 1-5. Nama dan email bersifat opsional. Data disimpan internal dan tidak tampil ke publik."
+          }
+        },
+        {
+          "name": "Daftar Ulasan Masuk (Khusus Admin)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/reviews",
+              "host": ["{{baseUrl}}"],
+              "path": ["reviews"]
+            },
+            "description": "Admin membaca seluruh ulasan yang masuk lengkap dengan rata-rata rating bintang."
+          }
+        }
+      ]
+    },
+    {
+      "name": "7. FAQ",
+      "item": [
+        {
+          "name": "Daftar Pertanyaan FAQ (Publik)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/faq",
+              "host": ["{{baseUrl}}"],
+              "path": ["faq"]
+            },
+            "description": "Mengambil daftar tanya-jawab umum untuk komponen accordion di website."
+          }
+        }
+      ]
+    },
+    {
+      "name": "8. Chatbot AI Widget",
+      "item": [
+        {
+          "name": "Kirim Pertanyaan Chatbot (Publik)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"pesan\": \"Rekomendasi roti manis yang enak di bawah Rp 15.000 dong\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/chat",
+              "host": ["{{baseUrl}}"],
+              "path": ["chat"]
+            },
+            "description": "Widget chatbot rekomendasi roti berbasis AI dengan pembatas rate limiter dan intent classification (tanya produk, pemesanan, keluhan, di luar topik)."
+          }
+        },
+        {
+          "name": "Riwayat Chatbot (Khusus Admin)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/chat/history?limit=50",
+              "host": ["{{baseUrl}}"],
+              "path": ["chat", "history"],
+              "query": [
+                {
+                  "key": "limit",
+                  "value": "50"
+                }
+              ]
+            },
+            "description": "Admin memantau riwayat percakapan chatbot pengguna untuk evaluasi tim model AI."
+          }
+        }
+      ]
+    }
+  ]
+}

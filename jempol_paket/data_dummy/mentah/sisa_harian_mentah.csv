@@ -1,0 +1,4906 @@
+tanggal,jalur,nama_produk_input,jumlah_dibawa,jumlah_terjual,jumlah_sisa
+2026-05-02,toko,Abon Saos Tomat,11,11,0
+2026-05-02,toko ,Coklat,10,7,3
+2026-05-02,toko,Coklat Keju,4,3,1
+2026-05-02,toko,Keju Susu,6,3,3
+2026-05-02,toko,Kacang Coklat,9,8,1
+2026-05-02,toko,Durian,4,3,1
+2026-05-02,toko,Srikaya,4,1,3
+2026-05-02,toko, Kelapa ,7,6,1
+2026-05-02,TOKO,Sosis Keju,2,1,1
+2026-05-02,toko,CumCum Fla,4,3,1
+2026-05-02,toko,DONAT MESIS COKLAT,3,2,1
+2026-05-02,toko,Donat Keju,6,3,3
+2026-05-02,toko,Slice Sisir Keju,6,3,3
+2026-05-02,mobil,Abon Saos Tomat,8,8,0
+02/05/2026,mobil,Coklat,9,8,1
+02/05/2026,mobil, Coklat Keju ,12,9,3
+2026-05-02,mobil,Keju Susu,2,2,0
+2026-05-02,mobil,Kacang Cokelat,11,11,0
+2026-05-02,mobil,Durian,11,10,1
+2026-05-02,mobil,Srikaya,4,1,3
+2026-05-02,mobil,Kelapa,3,2,1
+2026-05-02,mobil,CumCum Fla,6,5,1
+02/05/2026,mobil,Donat Mesis Coklat,8,7,1
+2026-05-02,mobil,Donat Keju,3,3,0
+2026-05-02,mobil,Slice Sisir Keju,4,2,2
+2026-05-03,toko,Coklat,6,3,3
+2026-05-03,toko,Coklat Keju,9,9,0
+2026-05-03,toko,Kacang Keju,4,2,2
+2026-05-03,toko,Kacang Coklat,11,8,3
+2026-05-03,toko,Kacang Hijau,4,1,3
+2026-05-03,toko,Kacang Merah,4,4,0
+2026-05-03,toko,Blueberry,6,4,2
+2026-05-03,toko,Srikaya,2,1,1
+2026-05-03,toko,CumCum Fla,4,4,0
+2026-05-03,toko,Slice  Sisir  Keju,5,3,2
+2026-05-03,toko,Roti Goreng Ayamsuir,3,2,1
+2026-05-03,mobil,Coklat,15,13,2
+03/05/2026,mobil ,Coklat Keju,10,9,1
+2026-05-03,mobil,kacang keju,4,3,1
+2026-05-03,mobil,Kacang Coklat,13,10,3
+2026-05-03,mobil,Kacang Hijau,8,5,3
+2026-05-03,mobil,Kacang Merah,3,3,0
+2026-05-03,mobil,Blueberry,7,5,2
+2026-05-03,mobil,CumCum Fla,6,6,0
+2026-05-03,mobil,Slice Sisir Keju,7,7,0
+2026-05-03,mobil,Roti Goreng Ayamsuir,8,8,0
+2026-05-03,mobil,Roll Abon Sapi Mayo,4,2,2
+2026-05-03,mobil,Roti Gembong,5,3,2
+2026-05-04,toko, Abon Saos Tomat ,6,3,3
+2026-05-04,toko,Boy,1,1,0
+2026-05-04,toko,Coklat,11,11,0
+2026-05-04,toko,Coklat Keju,13,13,0
+04/05/2026,toko,Kacang Coklat,16,14,2
+2026-05-04,Toko,Kacang Merah,7,6,1
+2026-05-04,toko,Nanas,4,3,1
+2026-05-04,Toko,Blueberry,5,3,2
+2026-05-04,toko,Donat Mesis Rainbow,7,5,2
+2026-05-04,toko,Slice Sisir Keju,7,7,0
+2026-05-04,toko,Roti Goreng Ayamsuir,11,9,2
+2026-05-04,toko,Vanilla  Oreo,6,4,1
+2026-05-04,mobil,Abon Saos Tomat,17,14,3
+2026-05-04,mobil,Boy,14,11,3
+2026-05-04,mobil,Coklat,23,22,1
+2026-05-04,mobil,Coklat Keju,38,36,2
+2026-05-04,mobil,Kacang Coklat,24,23,1
+2026-05-04,mobil,Kacang Merah,7,6,1
+2026-05-04,mobil,Nanas,10,8,2
+2026-05-04,mobil,Blueberry,11,9,2
+2026-05-04,mobil,Donat Mesis Rainbow,8,8,0
+2026-05-04,mobil,Slice Sisir Keju,13,10,3
+2026-05-04,mobil,Roti Goreng Ayamsuir,18,15,3
+2026-05-04,Mobil,Vanilla Oreo,15,14,1
+2026-05-05,toko,Abon Saos Tomat,9,7,2
+2026-05-05,toko,Coklat,9,8,1
+2026-05-05,toko,COKELAT KEJU,16,13,3
+2026-05-05,toko,Keju Susu,6,3,3
+2026-05-05,tk,Kacang Coklat,10,8,2
+2026-05-05,toko,Kacang Hijau,8,7,1
+2026-05-05,toko,Durian,4,3,1
+2026-05-05,toko,Cream Susu Dancow,12,9,3
+2026-05-05,toko,Cream  Mocca,4,2,2
+2026-05-05,toko,CumCum Fla,9,8,1
+2026-05-05,toko,Donat eju,5,4,1
+2026-05-05,toko,Slice Sisir Mesis Coklat,11,9,2
+2026-05-05,toko,Roti Goreng Ayamsuir,10,9,1
+2026-05-05,toko,Burger Daging,4,2,2
+2026-05-05,toko,Roti Gembong,5,2,3
+2026-05-05,MOBIL,Abon Saos Tomat,10,10,0
+2026-05-05,mobil,Coklat,27,25,2
+2026-05-05,mobil,coklat keju,20,17,3
+2026-05-05,mobil,Keju Susu,14,12,2
+2026-05-05,mobil,Kacang Coklat,29,28,1
+2026-05-05,mobil,Kacang Hijau,22,21,1
+2026-05-05,mobil,Durian,6,4,2
+2026-05-05,mobil,Cream Susu Dancow,14,12,2
+2026-05-05,mobil,Cream Mocca,6,4,2
+2026-05-05,mobil,CumCum Fla,14,12,2
+2026-05-05,mobil,Donat Keju,12,10,2
+2026-05-05,mobil,Slice Sisir Mesis Coklat,13,10,3
+2026-05-05,mobil,Roti Goreng Ayamsuir,12,12,0
+2026-05-05,mobil,Burger Daging,8,6,2
+05/05/2026,mobil,Roti Gembong,12,9,3
+2026-05-06,toko,Butter Mesis,8,7,1
+2026-05-06,toko,Coklat,20,19,1
+2026-05-06,toko,Coklat Keju,12,11,1
+2026-05-06,toko,Kacang Keju,6,5,1
+2026-05-06,toko,Kacang Coklat,7,7,0
+2026-05-06,toko,Kacang Ori,8,6,2
+2026-05-06,toko,kacang hjau,11,8,3
+2026-05-06,toko,Kacang Merah,8,5,3
+2026-05-06,toko ,Blueberry,8,7,1
+2026-05-06,toko, Strawberry ,7,6,1
+2026-05-06,toko, Cream Susu Dancow ,8,5,3
+2026-05-06,toko, Sosis Keju ,3,2,1
+06/05/2026,toko,CumCum Fla,5,4,1
+2026-05-06,toko,Donat Mesis Rainbow,5,4,1
+2026-05-06,toko,Donat Keju,6,3,3
+2026-05-06,toko,SLICE SISIR MESIS COKLAT,4,2,2
+2026-05-06,toko,Slice Sisir Cokju,6,4,2
+2026-05-06,toko,Roll Abon Sapi Mayo,5,2,3
+2026-05-06,mobil,Butter Mesis,13,12,1
+2026-05-06,mobil,Cokelat,25,25,0
+06/05/2026,mobil,Cokelat Keju,42,39,3
+2026-05-06,mobil,Kacang Keju,9,7,2
+2026-05-06,mobil,Kacang Coklat,38,36,2
+2026-05-06,mobil,kacang ori,13,12,1
+2026-05-06,mobl,Kacang Hijau,12,9,3
+2026-05-06,mobil ,Kacang Merah,16,13,3
+2026-05-06,mobil,Blueberry,11,9,2
+2026-05-06,mobil,Strawberry,13,12,1
+2026-05-06,mobil,Cream Susu Dancow,16,15,1
+2026-05-06,mobil,Sosis Keju,13,10,3
+2026-05-06,mobil,CumCum Fla,8,8,0
+2026-05-06,mobl,Donat Mesis Rainbow,18,16,2
+2026-05-06,mobil,Donat Keju,8,7,1
+2026-05-06,mobil,Slice Sisir Mesis Cokelat,5,5,0
+06/05/2026,mobil,Slice Sisir Cokju,16,15,1
+2026-05-06,mobil,Roll Abon Sapi Mayo,6,4,2
+07/05/2026,toko,Butter Mesis,4,3,1
+2026-05-07,toko,Cokelat,15,14,1
+2026-05-07,toko,Coklat Keju,18,16,2
+2026-05-07,toko,Keju Susu,10,7,3
+2026-05-07,toko,Kacang Coklat,19,17,2
+2026-05-07,toko,Kacang  Hijau,6,5,1
+2026-05-07,toko,Nanas,4,3,1
+2026-05-07,toko,Durian,7,6,1
+2026-05-07,toko,Srikaya,11,8,3
+2026-05-07,toko,Sosis Keju,2,2,0
+2026-05-07,toko,Donat Mesis Rainbow,4,3,1
+2026-05-07,toko,Slice Sisir Cokju,13,10,3
+2026-05-07,toko,Vanilla Oreo,6,4,2
+2026-05-07,mobil,Butter Mesis,19,19,0
+2026-05-07,mobil,Coklat,59,59,0
+07/05/2026,mobil,Coklat Keju,42,39,3
+2026-05-07,mobil,Keju Susu,19,17,2
+2026-05-07,mobil,Kacang Coklat,40,37,3
+2026-05-07,mobil,Kacang Hijau,12,9,3
+2026-05-07,mobil,Nanas,13,12,1
+2026-05-07,mobil,Durian,17,16,1
+2026-05-07,mobil,Srikaya,22,20,2
+2026-05-07,mobil,Sosis Keju,18,17,1
+2026-05-07,mobil ,Donat Mesis Rainbow,12,11,1
+2026-05-07,mobil,Slice Sisir Cokju,22,19,3
+2026-05-07,mobil,Vanilla Oreo,15,13,2
+2026-05-08,toko,Abon Saos Tomat,7,7,0
+2026-05-08,toko,Boy,2,1,1
+2026-05-08,toko,Coklat,12,10,2
+2026-05-08,toko,Cokelat Keju,9,7,2
+2026-05-08,toko,Keju  Susu,4,3,1
+2026-05-08,Toko,Kacang Coklat,9,8,1
+2026-05-08,toko,Kacang Hijau,12,10,2
+2026-05-08,Toko,Kacang Merah,7,7,0
+2026-05-08,toko,Nanas,10,9,1
+2026-05-08,tk,Cream Susu Dancow,8,6,2
+2026-05-08,toko,Donat Mesis Coklat,5,4,1
+08/05/2026,toko,Slice Sisir Mesis Coklat,9,9,0
+2026-05-08,toko,Roti Goreng Ayamsuir,7,5,2
+2026-05-08,toko,BURGER DAGING,4,3,1
+2026-05-08,mobil,Abon  Saos  Tomat,20,19,1
+2026-05-08,mobil,Boy,13,12,1
+2026-05-08,mobil,Coklat,32,30,2
+2026-05-08,mobil,Coklat Keju,34,33,1
+2026-05-08,mobil,Keju Susu,18,17,1
+2026-05-08,mobil,Kacang Coklat,38,35,3
+2026-05-08,mobil,Kacang Hijau,20,20,0
+2026-05-08,mobil,Kacang Merah,12,9,3
+2026-05-08,mobil,Nanas,15,14,1
+2026-05-08,mobil,Cream Susu Dancow,19,17,2
+2026-05-08,mobil,Donat Mesis Cokelat,9,6,3
+2026-05-08,mobil,Slice Sisir Mesis Coklat,19,18,1
+2026-05-08,mobil,Roti Goreng Ayamsuir,16,14,2
+2026-05-08,mobil,Burger Daging,7,7,0
+09/05/2026,toko,Abon Saos Tomat,10,7,3
+2026-05-09,toko,Boy,6,5,1
+2026-05-09,toko,Coklat,12,12,0
+2026-05-09,toko,CoklatKeju,14,13,1
+2026-05-09,toko,Kacang Coklat,8,5,3
+2026-05-09,toko,Kacang Merah,4,3,1
+2026-05-09,toko,Nanas,6,4,2
+2026-05-09,toko,Durian,7,7,0
+2026-05-09,toko,Blueberry,4,4,0
+2026-05-09,toko,Srikaya,5,2,3
+2026-05-09,toko,Kelapa,5,3,2
+2026-05-09,toko,cumcum fla,6,4,2
+2026-05-09,toko,Slice Sisir Mesis Coklat,5,2,3
+2026-05-09,toko,VanillaOreo,4,2,2
+2026-05-09,mobil,Abon  Saos  Tomat,7,6,1
+2026-05-09,mobil,Boy,6,4,2
+2026-05-09,mobil,Coklat,10,8,2
+2026-05-09,mobil,Coklat Keju,18,17,1
+2026-05-09,mobil,Kacang Coklat,13,10,3
+2026-05-09,mobil,Kacang Merah,9,6,3
+2026-05-09,mobil,Nanas,9,7,2
+2026-05-09,mobil,Durian,9,8,1
+2026-05-09,mobil,Blueberry,7,5,2
+2026-05-09,mobil,Srikaya,4,3,1
+2026-05-09,mobil,Kelapa,6,5,1
+2026-05-09,mobil, CumCum Fla ,7,6,1
+2026-05-09,mobil,Slice Sisir Mesis Coklat,8,5,3
+2026-05-09,mobil,Vanilla Oreo,11,9,2
+2026-05-10,toko,Abon Saos Tomat,2,1,1
+2026-05-10,toko, Boy ,2,2,0
+2026-05-10,toko,Coklat,6,4,2
+2026-05-10,toko,Coklat Keju,7,5,2
+2026-05-10,TOKO,Kacang Coklat,6,3,3
+2026-05-10,toko,Kacang Merah,8,7,1
+2026-05-10,toko,Kelapa,5,3,2
+2026-05-10,toko,DONAT MESIS COKLAT,3,1,2
+2026-05-10,mobil,Abon Saos Tomat,5,3,2
+2026-05-10,mobil,BOY,5,2,3
+2026-05-10,mobil,Coklat,7,7,0
+2026-05-10,mobil,Coklat Keju,9,7,2
+2026-05-10,mobil,Kacang Coklat,4,4,0
+2026-05-10,mobil,Kacang Merah,6,4,2
+2026-05-10,mobil,Kelapa,4,4,0
+2026-05-10,mobil,Donat Mesis Coklat,2,1,1
+2026-05-10,mobil ,Slice Sisir Mesis Coklat,4,2,2
+2026-05-11,toko,Abon Saos Tomat,5,4,1
+2026-05-11,toko,Butter Mesis,6,4,2
+2026-05-11,TOKO,Coklat,14,13,1
+2026-05-11,TOKO,Coklat Keju,19,16,3
+2026-05-11,toko,Keju Susu,8,5,3
+2026-05-11,toko,Kacang Coklat,11,10,1
+2026-05-11,toko,Srikaya,7,7,0
+2026-05-11,Toko,Cream Susu Dancow,8,6,2
+11/05/2026,toko,CumCum Fla,6,5,1
+2026-05-11,TOKO,Donat Mesis Coklat,5,4,1
+2026-05-11,toko,Slice Sisir Cokju,13,11,2
+2026-05-11,toko,Roti Goreng Ayamsuir,4,3,1
+2026-05-11,toko,Roll Abon Sapi Mayo,2,1,1
+2026-05-11,mobil,Abon Saos Tomat,15,14,1
+2026-05-11,mobil,Buter Mesis,21,20,1
+2026-05-11,mobil,Coklat,35,32,3
+2026-05-11,mobil,Coklat Keju,40,37,3
+2026-05-11,mobil,Keju Susu,14,13,1
+2026-05-11,mobil,Kacang Coklat,21,19,2
+2026-05-11,mobil,Srikaya,19,17,2
+2026-05-11,mobil,Cream Susu Dancow,13,12,1
+2026-05-11,mobil,CumCum  Fla,9,7,2
+2026-05-11,mobil,Donat Mesis Coklat,18,17,1
+2026-05-11,mobil,Slice Sisir Cokju,19,18,1
+2026-05-11,mobil,Roti Goreng Ayamsuir,19,17,2
+2026-05-11,mobil,Roll Abon Sapi Mayo,6,5,1
+2026-05-12,toko,Abon Saos Tomat,7,5,2
+2026-05-12,toko,Coklat,13,11,2
+2026-05-12,TOKO,Coklat Keju,13,12,1
+2026-05-12,toko,Keju Susu,4,4,0
+2026-05-12,toko,kacang keju,6,5,1
+2026-05-12,toko,Kacang Coklat,10,8,2
+2026-05-12,toko,durian,6,5,1
+2026-05-12,toko,Blueberry,5,3,2
+12/05/2026,toko,Strawberry,5,5,0
+2026-05-12,toko,Srikaya,3,3,0
+2026-05-12,tk,Kelapa,8,8,0
+2026-05-12,toko,Cream Susu Dancow,8,6,2
+2026-05-12,toko ,Slice Sisir Gula,5,3,2
+2026-05-12,toko,Roti Goreng Ayamsuir,4,3,1
+2026-05-12,toko,ROLL ABON SAPI MAYO,5,2,3
+2026-05-12,mobl,Abon Saos Tomat,6,4,2
+2026-05-12,mobil,Coklat,30,29,1
+2026-05-12,mobil,Coklat Keju,16,15,1
+2026-05-12,mobil,Keju Susu,9,6,3
+2026-05-12,mobil,Kacang Keju,12,11,1
+2026-05-12,mobil,Kacang  Coklat,16,16,0
+2026-05-12,mobil,Durian,9,8,1
+2026-05-12,mobil,Blueberry,5,5,0
+2026-05-12,mobil,Strawberry,9,7,2
+2026-05-12,mobil, Srikaya ,12,11,1
+2026-05-12,mobil,Kelapa,11,9,2
+2026-05-12,mobil,Cream Susu Dancow,14,12,2
+2026-05-12,MOBIL,Slice Sisir Gula,3,2,1
+2026-05-12,mobil,Roti Goreng Ayamsuir,12,9,3
+2026-05-12,mobil,Roll Abon Sapi Mayo,8,5,3
+12/05/2026,mobil,Roti Gembong,4,2,2
+2026-05-13,toko,Abon Saos Tomat,6,5,1
+2026-05-13,toko ,Coklat,9,7,2
+2026-05-13,toko,Coklat Keju,13,10,3
+13/05/2026,toko,Kacang Coklat,11,11,0
+2026-05-13,toko,Kacang Hijau,5,2,3
+2026-05-13,toko,Kacang Merah,7,4,3
+2026-05-13,toko,Nanas,2,1,1
+2026-05-13,toko,Cream Mocca,7,5,2
+2026-05-13,toko,Sosis Keju,8,6,2
+2026-05-13,toko,CumCum Fla,3,2,1
+2026-05-13,toko,Donat Mesis Coklat,7,5,2
+2026-05-13,toko,Slice Sisir Keju,5,2,3
+13/05/2026,toko ,Roll Abon Sapi Mayo,4,2,2
+2026-05-13,mobil,Abon Saos Tomat,17,15,2
+2026-05-13,mobil,Coklat,29,28,1
+2026-05-13,MOBIL,Coklat Keju,39,37,2
+2026-05-13,mobil,Kacang Coklat,21,21,0
+2026-05-13,mobil,Kacang Hijau,14,14,0
+2026-05-13,mobil,Kacang Merah,19,18,1
+2026-05-13,mobil ,Nanas,8,7,1
+2026-05-13,mobil,Cream Mocca,12,10,2
+2026-05-13,mobil,Sosis Keju,15,15,0
+2026-05-13,mobil,CumCum Fla,12,11,1
+2026-05-13,mobil,Donat Mesis Coklat,18,16,2
+2026-05-13,mobil,Slice Sisir Keju,14,13,1
+2026-05-13,mobil,Roll Abon Sapi Mayo,14,12,2
+2026-05-14,toko,Abon Saos Tomat,8,5,3
+2026-05-14,toko,Coklat,14,12,2
+2026-05-14,toko,Coklat Keju,7,4,3
+2026-05-14,toko,Kacang Coklat,19,18,1
+2026-05-14,toko,Kacang Hijau,5,3,2
+2026-05-14,toko ,Kacang Merah,5,2,3
+2026-05-14,toko ,Durian,7,4,3
+2026-05-14,tk,Srikaya,9,6,3
+2026-05-14,toko,Cream Mocca,7,5,2
+2026-05-14,toko,Sosis Keju,7,4,3
+2026-05-14,toko ,Donat Mesis Rainbow,11,8,3
+14/05/2026,toko,Donat Keju,6,4,2
+2026-05-14,toko,Slice Sisir Gula,3,2,1
+14/05/2026,tk,Burger Daging,6,4,2
+2026-05-14,mobil ,Abon Saos Tomat,9,8,1
+2026-05-14,mobil,Coklat,18,17,1
+2026-05-14,mobil,Coklat Keju,21,19,2
+2026-05-14,mobil,Kacang Coklat,20,19,1
+2026-05-14,mobil,Kacang Hijau,10,7,3
+2026-05-14,mobil,Kacang Merah,12,9,3
+2026-05-14,MOBIL,Durian,17,16,1
+2026-05-14,mobil,Srikaya,7,6,1
+2026-05-14,mobil,Cream Mocca,11,10,1
+14/05/2026,mobil,Sosis Keju,9,8,1
+2026-05-14,mobil,Donat Mesis Rainbow,9,7,2
+2026-05-14,mobil,Donat Keju,9,6,3
+2026-05-14,mobil,Slice Sisir Gula,10,9,1
+2026-05-14,mobil,Burger Daging,8,7,1
+2026-05-15,TOKO,Boy,10,8,2
+2026-05-15,toko,Butter Mesis,9,7,2
+15/05/2026,toko,Coklat,17,17,0
+2026-05-15,toko,Coklat Keju,12,11,1
+2026-05-15,toko,Kacang Coklat,19,19,0
+2026-05-15,toko,Kacang Ori,8,5,3
+2026-05-15,toko,Blueberry,12,10,2
+2026-05-15,toko,Srikaya,7,6,1
+15/05/2026,toko,Sosis Keju,4,4,0
+2026-05-15,toko,Donat Mesis Coklat,7,6,1
+2026-05-15,toko,Donat Mesis Rainbow,6,6,0
+2026-05-15,toko,Donat Keju,5,4,1
+15/05/2026,toko, Slice Sisir Gula ,7,7,0
+2026-05-15,toko,Slice Sisir Cokju,4,4,0
+2026-05-15,toko ,Roti Goreng Ayamsuir,7,6,1
+2026-05-15,toko,Burger Daging,3,1,2
+2026-05-15,mobil,Boy,13,13,0
+2026-05-15,mobil,Butter Mesis,16,15,1
+2026-05-15,mobil,Coklat,28,26,2
+2026-05-15,mobil,Coklat Keju,33,31,2
+2026-05-15,mobil, Kacang Coklat ,34,33,1
+2026-05-15,mobil,Kacang Ori,11,9,2
+2026-05-15,mobil,Blueberry,13,10,3
+2026-05-15,mobil,Srikaya,25,22,3
+2026-05-15,mobil,Sosis Keju,12,10,2
+2026-05-15,MOBIL, Donat Mesis Cokelat ,14,13,1
+2026-05-15,mobil,donat mesis rainbow,17,14,3
+2026-05-15,mobil,Donat Keju,25,24,1
+2026-05-15,mobil ,Slice Sisir Gula,20,17,3
+2026-05-15,mobil,Slice Sisir Cokju,19,16,3
+2026-05-15,mobil,roti goreng ayamsuir,12,11,1
+2026-05-15,mobil,Burger Daging,7,6,1
+2026-05-16,toko,Abon Saos Tomat,1,1,0
+2026-05-16,toko,Coklat,11,8,3
+2026-05-16,toko,coklat keju,7,7,0
+2026-05-16,toko,kacang keju,3,1,2
+2026-05-16,toko,Kacang Coklat,3,3,0
+2026-05-16,toko,Kacang  Ori,2,2,0
+2026-05-16,toko,Kacang Hijau,4,2,2
+2026-05-16,TOKO,Cream Mocca,6,4,2
+2026-05-16,toko,Slice Sisir Keju,3,2,1
+2026-05-16,toko,Slice Sisir Mesis Coklat,3,2,1
+2026-05-16,toko,Slice Sisir Cokju,3,2,1
+2026-05-16,TOKO,Roti Greng Ayamsuir,4,1,3
+2026-05-16,toko,Vanilla Oreo,6,4,2
+2026-05-16,mobil,Abon Saos Tomat,7,5,2
+2026-05-16,mobil,Coklat,13,10,3
+2026-05-16,mobil,Coklat Keju,8,7,1
+2026-05-16,mobil,Kacang Keju,6,6,0
+2026-05-16,mobil,Kacang Coklat,14,12,2
+16/05/2026,mobil,Kacang Ori,1,1,0
+2026-05-16,mobil,Kacang Hijau,6,4,2
+2026-05-16,Mobil,Cream Mocca,3,2,1
+16/05/2026,mobil,SliceSisir Keju,4,4,0
+2026-05-16,mobil,Slice Sisir Mesis Coklat,3,3,0
+2026-05-16,mobil,Slice Sisir Cokju,5,2,3
+2026-05-16,mobil,Roti Goreng Ayamsuir,6,3,3
+2026-05-16,mobil,Vanilla Oreo,1,1,0
+2026-05-17,toko,Abon Saos Tomat,2,2,0
+2026-05-17,toko,Butter Mesis,9,6,3
+2026-05-17,toko,Coklat,12,11,1
+2026-05-17,toko,Coklat Keju,11,10,1
+2026-05-17,toko,Keju Susu,6,4,2
+2026-05-17,toko,Kacang  Coklat,4,3,1
+2026-05-17,toko,Kacang Ori,5,4,1
+2026-05-17,toko,Strawberry,6,3,3
+2026-05-17,toko,Cream Susu Dancow,6,5,1
+2026-05-17,toko,Sosis Keju,2,2,0
+2026-05-17,toko,CumCum Fla,4,3,1
+2026-05-17,toko,Donat Mesis Rainbow,3,2,1
+2026-05-17,toko,SLICE SISIR COKJU,5,3,2
+2026-05-17,toko,Roti Goreng Ayamsuir,3,1,2
+17/05/2026,toko,Burger  Daging,4,4,0
+2026-05-17,mobil,Abon Saos Tomat,9,7,2
+2026-05-17,mobil,Butter Mesis,12,9,3
+2026-05-17,mobil,Coklat,11,8,3
+2026-05-17,mobil,Coklat Keju,11,11,0
+2026-05-17,mobil, Keju Susu ,8,5,3
+2026-05-17,mobil,Kacang Coklat,5,3,2
+2026-05-17,mobil,Kacang Ori,2,2,0
+2026-05-17,mobil,Blueberry,3,1,2
+2026-05-17,mobil,Strawberry,2,1,1
+2026-05-17,mobil,Cream Susu Dancow,8,6,2
+2026-05-17,MOBIL,Sosis  Keju,3,1,2
+2026-05-17,mobil,CumCum Fla,4,3,1
+2026-05-17,mobil,Donat Mesis Rainbow,4,1,3
+2026-05-17,mobil,Slic Sisir Cokju,5,3,2
+2026-05-17,mobil,Roti Goreng Ayamsuir,7,4,3
+2026-05-18,toko,Coklat,17,15,2
+2026-05-18,toko,Coklat Keju,8,7,1
+2026-05-18,toko,Kacang Keju,3,2,1
+2026-05-18,toko,Kacang Coklat,9,8,1
+2026-05-18,toko,Kacang Ori,5,4,1
+2026-05-18,toko,Kacang Hijau,9,7,2
+2026-05-18,toko,Durian,3,1,2
+2026-05-18,toko,Cream Susu Dancow,8,6,2
+2026-05-18,toko,CUMCUM FLA,7,6,1
+2026-05-18,toko,Donat Mesis Coklat,6,5,1
+2026-05-18,toko,Donat Mesis Rainbow,6,4,2
+2026-05-18,toko,Slice Sisir Keju,6,5,1
+18/05/2026,toko,Slice Sisir Gula,7,6,1
+2026-05-18,toko,Roti Gembong,3,1,2
+2026-05-18,mobil,cokelat,26,24,2
+2026-05-18,mobil,Cokelat Keju,20,20,0
+18/05/2026,mobil, Kacang Keju ,12,10,2
+18/05/2026,mobil,Kacang Coklat,18,16,2
+2026-05-18,mobil,Kacang Ori,10,7,3
+2026-05-18,mobil,Kacang Hijau,17,16,1
+2026-05-18,mobil,Durian,5,5,0
+2026-05-18,mobil,Cream Susu Dancow,11,10,1
+2026-05-18,mobil,CumCum Fla,11,10,1
+2026-05-18,mobil,Donat Mesis Coklat,3,1,2
+2026-05-18,mobl,DONAT MESIS RAINBOW,13,10,3
+2026-05-18,mobil,Slice Sisir Keju,10,9,1
+2026-05-18,Mobil,Slice Sisir Gula,13,13,0
+2026-05-18,mobil,Roti Goreng Ayamsuir,10,8,2
+2026-05-18,mobil,Roti Gembong,9,7,2
+2026-05-19,toko,Coklat,16,14,2
+2026-05-19,toko,Coklat Keju,11,8,3
+2026-05-19,toko,Kacang Coklat,13,12,1
+2026-05-19,toko,Kacang Ori,6,4,2
+2026-05-19,toko,Kacang Hijau,1,1,0
+2026-05-19,toko,Kacang Merah,10,7,3
+2026-05-19,toko,Nanas,3,2,1
+2026-05-19,toko, Srikaya ,6,5,1
+2026-05-19,toko, Sosis Keju ,4,2,2
+2026-05-19,toko,CumCum Fla,7,5,2
+2026-05-19,toko,Donat Mesis Rainbow,5,5,0
+2026-05-19,toko,Donat Keju,4,3,1
+2026-05-19,toko,Slice Sisir Keju,7,4,3
+19/05/2026,toko,Slice Sisir Cokju,8,5,3
+2026-05-19,toko,Vanilla Oreo,10,8,2
+2026-05-19,toko,Roll Abon Sapi Mayo,3,1,2
+2026-05-19,toko,Burger Daging,5,2,3
+2026-05-19,mobil,Coklat,41,41,0
+19/05/2026,mobil,Coklat Keju,44,41,3
+2026-05-19,mobil,Kacang Coklat,35,34,1
+2026-05-19,mobil,Kacang Ori,16,13,3
+19/05/2026,mobil ,kacang hijau,7,5,2
+2026-05-19,mobil,Kacang Merah,22,19,3
+2026-05-19,mobil,Nanas,8,7,1
+2026-05-19,mobil,Srikaya,14,12,2
+2026-05-19,mobil,Sosis Keju,7,6,1
+2026-05-19,mobil,CumCum Fla,11,11,0
+2026-05-19,mobil,Donat Mesis Rainbow,14,13,1
+2026-05-19,mobil,Donat Keju,10,9,1
+2026-05-19,mobil ,Slice Sisir Keju,4,4,0
+2026-05-19,mobil,Slice Sisir Cokju,16,14,2
+2026-05-19,mobil,Vanilla Oreo,8,8,0
+2026-05-19,mobil,Roll Abon Sapi Mayo,7,4,2
+2026-05-19,mobil,Burger Daging,10,9,1
+2026-05-20,toko,Abon Saos Tomat,9,7,2
+2026-05-20,toko,Coklat,10,8,2
+2026-05-20,toko,Coklat Keju,21,18,3
+2026-05-20,toko,Kacang Keju,10,7,3
+2026-05-20,toko,Kacang Coklat,6,5,1
+2026-05-20,toko,Kacang Ori,11,8,3
+2026-05-20,toko,Durian,5,3,2
+2026-05-20,toko,Cream Mocca,7,5,2
+2026-05-20,toko,Slice Sisir Mesis Coklat,7,6,1
+2026-05-20,toko,Slice Sisir Gula,8,6,2
+2026-05-20,toko,Slice Sisir Cokju,7,6,1
+2026-05-20,toko,Roti Goreng Ayamsuir,10,9,1
+2026-05-20,toko ,Burger Daging,4,3,1
+2026-05-20,toko,Roti Gembong,4,2,2
+20/05/2026,mobil,Abon Saos Tomat,14,13,1
+2026-05-20,MOBIL,Coklat,32,31,1
+2026-05-20,mobil,Coklat Keju,30,28,2
+2026-05-20,mobil, Kacang Keju ,20,17,3
+2026-05-20,mobil,KACANG COKLAT,29,29,0
+2026-05-20,mobil,Kacang Ori,19,17,2
+2026-05-20,mobil,Durian,7,6,1
+2026-05-20,mobl,Cream Mocca,12,11,1
+2026-05-20,mobil,Slice Sisir Mesis Coklat,17,16,1
+2026-05-20,mobil,Slice Sisir Gula,12,10,2
+2026-05-20,mobil,Slice  Sisir  Cokju,5,4,1
+2026-05-20,mobil,Roti Goreng Ayamsuir,16,15,1
+2026-05-20,mobil,burger daging,10,10,0
+2026-05-20,mobil,Roti Gembong,10,7,3
+2026-05-21,toko,Abon Saos Tomat,8,7,1
+2026-05-21,toko,Boy,11,8,3
+2026-05-21,tk,Coklat,6,3,3
+2026-05-21,toko,Coklat Keju,14,11,3
+2026-05-21,toko,Kacang Coklat,20,17,3
+2026-05-21,toko,Kacang Merah,11,10,1
+2026-05-21,toko,Strawberry,6,3,3
+2026-05-21,toko,Srikaya,10,7,3
+2026-05-21,toko,SOSIS KEJU,11,8,3
+2026-05-21,toko,Donat Mesis Rainbow,7,4,3
+2026-05-21,toko,Donat Keju,6,4,2
+2026-05-21,toko ,Slice Sisir Keju,4,2,2
+2026-05-21,toko,Slice Sisir Gula,6,4,2
+2026-05-21,Toko,Slice Sisir Cokju,3,2,1
+2026-05-21,toko,vanilla oreo,3,2,1
+2026-05-21,mobil,Abon Saos Tomat,18,15,3
+2026-05-21,mobil,Boy,20,19,1
+2026-05-21,Mobil,Coklat,28,25,3
+2026-05-21,mobil,Coklat Keju,25,24,1
+2026-05-21,mobil,Kacang  Coklat,33,30,3
+2026-05-21,mobil, Kacang Merah ,13,11,2
+2026-05-21,mobil,Strawberry,14,11,3
+2026-05-21,mobil,Srikaya,19,18,1
+2026-05-21,mobil,SOSIS KEJU,10,9,1
+2026-05-21,mobil,donat mesis rainbow,19,17,2
+2026-05-21,mobil,Donat Keju,5,4,1
+2026-05-21,mobil,Slice Sisir Keju,7,7,0
+2026-05-21,Mobil,Slice Sisir Gula,18,16,2
+2026-05-21,mobil,Slice Sisir Cokju,6,3,3
+2026-05-21,mobil,Vanilla Oreo,10,7,3
+22/05/2026,toko,Abon Saos Tomat,4,2,2
+2026-05-22,Toko,Boy,3,1,2
+2026-05-22,toko,Coklat,10,7,3
+2026-05-22,toko,Coklat Keju,11,10,1
+2026-05-22,toko,Keju Susu,2,2,0
+2026-05-22,toko,Kacang Keju,5,3,2
+2026-05-22,toko,Kacang Coklat,13,11,2
+2026-05-22,toko,Nanas,7,4,3
+22/05/2026,toko,Blueberry,6,4,2
+2026-05-22,toko,Strawberry,5,5,0
+2026-05-22,toko,Cream Mocca,2,2,0
+2026-05-22,toko,Sosis Keju,8,7,1
+2026-05-22,toko,Donat Mesis Rainbow,7,6,1
+2026-05-22,toko,Slice Sisir Keju,4,2,2
+2026-05-22,toko,Slice Sisir Gula,2,1,1
+2026-05-22,toko,Slice Sisir Cokju,9,6,3
+2026-05-22,mobil,Abon Saos Tomat,10,7,3
+2026-05-22,mobil,Boy,7,6,1
+2026-05-22,mobil,Coklat,15,15,0
+2026-05-22,mobil,Coklat Keju,27,26,1
+2026-05-22,mobil, Keju Susu ,9,9,0
+2026-05-22,MOBIL,Kacang Keju,12,11,1
+2026-05-22,mobil,Kacag Coklat,27,25,2
+2026-05-22,mobil,Nanas,10,9,1
+2026-05-22,mobil,Blueberry,12,10,2
+2026-05-22,mobl,Strawberry,14,13,1
+2026-05-22,mobil,Cream Mocca,18,16,2
+2026-05-22,mobil,SOSIS KEJU,7,6,1
+2026-05-22,mobil,Donat Mesis Rainbow,14,12,2
+2026-05-22,mobil,Slice Sisir Keju,13,11,2
+2026-05-22,mobil,Slice Sisir Gula,11,8,3
+22/05/2026,mobil,Slice Sisir Cokju,14,13,1
+2026-05-23,toko,Coklat,5,4,1
+2026-05-23,toko,Coklat Keju,6,4,2
+2026-05-23,toko,Kacang Coklt,7,6,1
+2026-05-23,Toko,Blueberry,4,3,1
+2026-05-23,toko,Cream Susu Dancow,6,5,1
+2026-05-23,toko,Cream Moca,2,1,1
+2026-05-23,toko,Roti Goreng Ayamsuir,7,5,2
+2026-05-23,toko,Vanilla Oreo,6,3,3
+2026-05-23,mobil,Coklat,8,7,1
+2026-05-23,mobil,Coklat Keju,8,6,2
+2026-05-23,mobil,Kacang Keju,5,3,2
+2026-05-23,mobil,Kacang Coklat,10,8,2
+2026-05-23,mobil,Blueberry,6,4,2
+2026-05-23,mobl,Cream Susu Dancow,10,6,3
+2026-05-23,mobil,Cream Mocca,5,2,3
+2026-05-23,mobil,Roti Goreng Ayamsuir,4,2,2
+2026-05-23,mobil,Vanilla Oreo,4,2,2
+2026-05-24,toko,Coklat,9,7,2
+2026-05-24,toko,Coklat Keju,5,4,1
+2026-05-24,toko,Kacang Coklat,10,7,3
+2026-05-24,toko,Blueberry,5,2,3
+2026-05-24,toko ,Donat Mesis Coklat,3,2,1
+2026-05-24,toko,Donat Mesis Rainbow,4,3,1
+2026-05-24,tk,Donat Keju,1,1,0
+24/05/2026,mobil,Coklat,8,8,0
+2026-05-24,mobil,Coklat Keju,8,6,2
+2026-05-24,mobil ,Kacang Coklat,5,4,1
+2026-05-24,MOBIL,Blueberry,1,1,0
+2026-05-24,Mobil,Kelapa,3,2,1
+2026-05-24,mobil,Donat Mesis Coklat,3,3,0
+2026-05-24,mobil,Donat Mesis Rainbow,3,2,1
+2026-05-24,mobil,DONAT KEJU,9,7,2
+2026-05-24,mobil,Roti Gembong,3,2,1
+2026-05-25,toko,Butter Mesis,7,7,0
+2026-05-25,toko,coklat,9,8,1
+2026-05-25,toko,Coklat Keju,8,8,0
+2026-05-25,toko,Keju Susu,12,10,2
+2026-05-25,toko,Kacang Keju,10,7,3
+2026-05-25,toko,Kacang Coklat,9,8,1
+2026-05-25,toko,Kacang  Ori,6,5,1
+2026-05-25,toko,Kacang Hijau,11,9,2
+2026-05-25,toko,Kacang Merah,4,3,1
+2026-05-25,toko,Nanas,5,3,2
+2026-05-25,toko,Durian,4,3,1
+2026-05-25,toko,Srikaya,4,3,1
+2026-05-25,toko,CumCum Fla,6,5,1
+2026-05-25,toko,Donat Mesis Rainbow,9,8,1
+2026-05-25,toko,Donat Keju,4,2,2
+2026-05-25,toko,Slice Sisir Keju,5,3,2
+2026-05-25,toko,Slice Sisir Cokju,5,5,0
+2026-05-25,tk,Burger Daging,4,3,1
+2026-05-25,mobil,Butter Mesis,10,9,1
+2026-05-25,MOBIL,Coklat,27,24,3
+2026-05-25,mobil,Coklat Keju,26,25,1
+2026-05-25,mobil,Keju Susu,11,9,2
+2026-05-25,mobil,Kacang Keju,17,15,2
+2026-05-25,mobil,Kacang Coklat,45,42,3
+2026-05-25,MOBIL,Kacang Ori,14,13,1
+2026-05-25,mobil,Kacang Hijau,24,23,1
+2026-05-25,mobil,Kacang Merah,12,12,0
+2026-05-25,mobil,Nanas,15,13,2
+2026-05-25,mobil,Durian,15,14,1
+25/05/2026,mobil,Srikaya,12,10,2
+2026-05-25,mobil,CumCum Fla,18,17,1
+2026-05-25,mobil,Donat Mesis Rainbow,13,11,2
+2026-05-25,mobil,Donat Keju,14,13,1
+2026-05-25,mobil,Slice Sisir Keju,10,10,0
+2026-05-25,mobil,Slice Sisir Cokju,11,11,0
+2026-05-25,mobil,Burger Daging,14,12,2
+2026-05-26,tk,Butter Mesis,5,3,2
+2026-05-26,Toko,Coklat,8,8,0
+2026-05-26,toko,Coklat Keju,15,12,3
+2026-05-26,toko,Keju Susu,9,6,3
+2026-05-26,toko,Kacang Keju,10,8,2
+2026-05-26,toko,Kacang Coklat,13,11,2
+2026-05-26,toko,Kacang Ori,9,8,1
+2026-05-26,toko,Kacang Merah,6,4,2
+2026-05-26,toko,CREAM MOCCA,12,9,3
+2026-05-26,tk,Slice Sisir Keju,7,6,1
+2026-05-26,toko, Slice Sisir Gula ,6,4,2
+2026-05-26,toko,Slice Sisir Cokju,6,6,0
+2026-05-26,toko,Roti Goreng Ayamsuir,7,4,3
+2026-05-26,mobil,Butter Mesis,16,13,3
+2026-05-26,mobil,Coklat,30,28,2
+2026-05-26,mobil,Coklat Keju,31,28,3
+2026-05-26,mobil,Keju Susu,16,15,1
+2026-05-26,mobil,Kacang Keju,15,12,3
+2026-05-26,mobil,Kacang Coklat,17,16,1
+26/05/2026,mobil,Kacang Ori,11,10,1
+2026-05-26,mobil,Kacang Merah,11,9,2
+2026-05-26,Mobil,Cream Mocca,21,19,2
+2026-05-26,mobl,Slice Sisir Keju,27,24,3
+2026-05-26,mobil,Slice Sisir Gula,10,9,1
+26/05/2026,mobil,Slice Sisir Cokju,9,6,3
+2026-05-26,mobil,Roti Goreng Ayamsuir,4,4,0
+2026-05-28,toko,Cokelat,10,9,1
+2026-05-28,toko,Coklat Keju,11,8,3
+2026-05-28,toko,Keju Susu,5,3,2
+2026-05-28,tk,Kacang Keju,5,2,3
+2026-05-28,toko,Kacang Coklat,10,9,1
+2026-05-28,toko,CumCum Fla,6,3,3
+2026-05-28,toko,Donat Mesis Rainbow,6,3,3
+2026-05-28,toko,Donat  Keju,9,7,2
+2026-05-28,mobil,Coklat,18,18,0
+2026-05-28,mobil,Coklat Keju,24,22,2
+2026-05-28,mobil,Keju Susu,8,7,1
+2026-05-28,mobil,kacang keju,10,9,1
+2026-05-28,mobil,Kacang Coklat,25,22,3
+2026-05-28,mobil,CumCum Fla,7,6,1
+2026-05-28,mobil,Donat Mesis Rainbow,4,3,1
+2026-05-28,MOBIL,Donat Keju,17,14,3
+2026-05-29,toko,Abon Saos Tomat,4,2,2
+2026-05-29,toko,Coklat,12,11,1
+2026-05-29,toko,Coklat Keju,17,15,2
+2026-05-29,toko,Kacang Keju,4,4,0
+2026-05-29,toko,Kacang Coklat,9,8,1
+2026-05-29,toko ,Kacang Merah,6,5,1
+2026-05-29,toko,Durian,7,5,2
+2026-05-29,toko,Cream Mocca,4,3,1
+2026-05-29,toko,donat mesis cokelat,4,1,3
+2026-05-29,toko,Donat Mesis Rainbow,7,5,2
+2026-05-29,toko,Slice Sisir Gula,6,4,2
+2026-05-29,toko,Slice Sisir Cokju,8,8,0
+2026-05-29,toko,Vanilla Oreo,5,3,2
+2026-05-29,toko,Roti Gembong,3,2,1
+2026-05-29,mobil,Abon Saos Tomat,24,22,2
+2026-05-29,mobil,Coklat,30,30,0
+2026-05-29,mobil,Coklat Keju,33,32,1
+29/05/2026,mobil,Kacang Keju,4,3,1
+2026-05-29,mobil,Kacang Coklat,21,20,1
+2026-05-29,mobil,Kacang Merah,14,13,1
+2026-05-29,mobil,Durian,7,6,1
+2026-05-29,mobil,Cream Mocca,5,4,1
+2026-05-29,mobil,Donat Mesis Coklat,12,9,3
+2026-05-29,mobil ,Donat Mesis Rainbow,11,9,2
+2026-05-29,mobil,Slice Sisir Gula,25,22,3
+2026-05-29,mobil,Slice Sisir Cokju,15,12,3
+2026-05-29,mobil,vanilla oreo,5,3,2
+2026-05-29,mobil,Roi Gembong,6,4,2
+2026-05-30,toko ,Coklat,4,2,2
+2026-05-30,toko,Coklat Keju,4,2,2
+2026-05-30,toko,Kacng Keju,6,6,0
+2026-05-30,toko,Kacang Coklat,4,1,3
+2026-05-30,toko,Kacang Hijau,8,6,2
+2026-05-30,toko,Kacang Merah,6,3,3
+2026-05-30,toko,Nanas,4,2,2
+2026-05-30,tk,Durian,3,1,2
+2026-05-30,TOKO, Blueberry ,4,2,2
+2026-05-30,toko, Srikaya ,5,2,3
+2026-05-30,tk,Sosis Keju,6,3,3
+2026-05-30,toko,Donat Mesis Rainbow,3,1,2
+2026-05-30,TOKO,donat keju,4,3,1
+2026-05-30,toko,Vanilla Oreo,3,1,2
+2026-05-30,toko,Roll Abon Sapi Mayo,3,2,1
+2026-05-30,toko,Burger Daging,5,3,2
+2026-05-30,toko , Roti Gembong ,2,1,1
+2026-05-30,mobil,Coklat,7,4,3
+2026-05-30,mobil,COKLAT KEJU,14,12,2
+2026-05-30,mobil,Kacang Keju,9,6,3
+2026-05-30,mobil,Kacang Coklat,13,11,2
+2026-05-30,MOBIL,Kacang Hijau,11,9,2
+2026-05-30,mobil,Kacang Merah,6,4,2
+2026-05-30,mobil,Nanas,5,4,1
+2026-05-30,mobil,Durian,4,2,2
+2026-05-30,mobil,Blueberry,3,1,2
+2026-05-30,mobil,Srikaya,8,5,3
+2026-05-30,mobil ,Sosis Keju,4,2,2
+2026-05-30,MOBIL,Donat Mesis Rainbow,5,4,1
+2026-05-30,mobil,Donat  Keju,4,3,1
+2026-05-30,mobil,Vanilla Oreo,1,1,0
+2026-05-30,mobil,roll abon sapi mayo,4,2,2
+2026-05-30,mobil,Burger Daging,2,2,0
+2026-05-30,mobil,Roti Gembong,2,2,0
+31/05/2026,toko,Coklat,7,5,2
+2026-05-31,toko,Coklat Keju,9,7,2
+2026-05-31,toko,Kacang Keju,3,1,2
+2026-05-31,toko,Kacang Coklat,6,5,1
+2026-05-31,toko,Kacang Ori,2,1,1
+2026-05-31,toko,Kacang Merah,3,1,2
+31/05/2026,toko,DURIAN,5,4,1
+2026-05-31,TOKO,kelapa,5,2,3
+2026-05-31,toko,CumCum Fla,7,6,1
+2026-05-31,toko,Donat Mesis Rainbow,4,3,1
+2026-05-31,tk,Slice Sisir Keju,3,2,1
+2026-05-31,toko,Slice Sisir Mesis Coklat,3,2,1
+2026-05-31,toko,Roti Goreng Ayamsuir,8,5,3
+2026-05-31,toko,Roti Gembong,4,2,2
+2026-05-31,mobil,Coklat,17,15,2
+2026-05-31,mobil,Coklat Keju,11,9,2
+2026-05-31,mobil,Kacang Keju,7,4,3
+2026-05-31,mobil,Kacang Coklat,14,13,1
+2026-05-31,mobil,Kacang Ori,4,4,0
+2026-05-31,mobil,Kacang Merah,5,3,2
+2026-05-31,mobil,Durian,5,3,2
+2026-05-31,mobil,Kelapa,5,3,2
+2026-05-31,mobil, CumCum Fla ,4,1,3
+2026-05-31,mobil,Donat Mesis Rainbow,6,3,3
+2026-05-31,mobil,Slice  Sisir  Keju,4,3,1
+2026-05-31,mobil,Slice Sisir Mesis Coklat,4,4,0
+2026-05-31,mobil,Roti Goreng Ayamsuir,6,5,1
+2026-05-31,mobil,Roti Gembong,2,1,1
+2026-06-01,Toko,Coklat,11,10,1
+2026-06-01,toko,Coklat  Keju,11,9,2
+2026-06-01,toko,Kacang Keju,4,3,1
+2026-06-01,TOKO,Kacang Coklat,15,12,3
+2026-06-01,toko,Kacang Ori,8,5,3
+2026-06-01,toko,Kacang Hijau,9,8,1
+01/06/2026,toko,Kacang Merah,14,11,3
+2026-06-01,toko,Nanas,7,5,2
+2026-06-01,toko,Durian,6,4,2
+2026-06-01,toko,Blueberry,4,2,2
+2026-06-01,TOKO,cumcum fla,7,7,0
+2026-06-01,toko,Donat Mesis Cokelat,7,7,0
+2026-06-01,toko ,Slice Sisir Cokju,4,1,3
+2026-06-01,toko,Vanilla Oreo,7,4,3
+2026-06-01,toko,Roll Abon Sapi Mayo,4,2,2
+2026-06-01,mobil,Coklat,22,20,2
+01/06/2026,mobil,Coklat Keju,31,30,1
+2026-06-01,mobil,Kacang Keju,11,9,2
+2026-06-01,mobil,Kacang Cokelat,37,35,2
+2026-06-01,mobil,Kacang Ori,9,8,1
+2026-06-01,mobil,Kacang Hijau,13,12,1
+2026-06-01,mobil,Kacang Merah,14,14,0
+2026-06-01,mobil,Nanas,14,14,0
+2026-06-01,mobil,Durian,11,9,2
+2026-06-01,mobil,Blueberry,13,10,2
+2026-06-01,mobil,CumCum Fla,8,6,2
+2026-06-01,mobil,Donat Mesis Coklat,11,10,1
+2026-06-01,mobil,Donat Mesis Rainbow,5,5,0
+2026-06-01,Mobil,Slice Sisir Cokju,10,8,2
+2026-06-01,mobil,Vanilla Oreo,12,10,2
+2026-06-01,mobil,ROLL ABON SAPI MAYO,3,2,1
+2026-06-02,TOKO,Boy,17,14,3
+2026-06-02,toko,Coklat,17,14,3
+2026-06-02,toko ,Coklat Keju,25,22,3
+2026-06-02,toko,Kacang Coklat,27,26,1
+2026-06-02,toko,Nanas,13,12,1
+2026-06-02,TOKO,Durian,9,8,1
+2026-06-02,toko,Strawberry,7,5,2
+2026-06-02,toko,CumCum Fla,11,9,2
+2026-06-02,toko,Donat Mesis Coklat,12,9,3
+2026-06-02,toko,Slice Sisir Keju,9,7,2
+2026-06-02,toko,slice sisir cokju,15,12,3
+2026-06-02,toko, Roti Goreng Ayamsuir ,8,6,2
+2026-06-02,mobil,boy,25,22,3
+2026-06-02,mobil,Coklat,43,41,2
+2026-06-02,mobil,Coklat Keju,40,38,2
+2026-06-02,mobil,Kacang Coklat,57,55,2
+2026-06-02,mobil,Nanas,29,26,3
+2026-06-02,mobil,Durian,23,22,1
+2026-06-02,mobil,Strawberry,29,26,3
+02/06/2026,mobil,CumCum Fla,17,16,1
+2026-06-02,mobil,Donat Mesis Coklat,29,28,1
+2026-06-02,mobil, Slice Sisir Keju ,14,13,1
+2026-06-02,mobil,Slice Sisir Cokju,22,21,1
+2026-06-02,mobil ,Roti Goreng Ayamsuir,14,11,3
+2026-06-03,toko,Abon Saos Tomat,5,3,2
+2026-06-03,toko,Coklat,14,11,3
+2026-06-03,toko,Coklat Keju,14,14,0
+2026-06-03,toko,Keju Susu,10,8,2
+2026-06-03,toko,Kacang Keju,6,5,1
+03/06/2026,toko,kacang coklat,12,10,2
+2026-06-03,toko,Nanas,6,5,1
+2026-06-03,toko,Durian,8,7,1
+2026-06-03,toko , Cream Susu Dancow ,10,8,2
+2026-06-03,toko,Sosis Keju,1,1,0
+2026-06-03,toko,Donat Mesis Rainbow,5,5,0
+2026-06-03,toko,Donat Keju,9,8,1
+2026-06-03,TOKO,Slice Sisir Gula,8,6,2
+2026-06-03,toko,Slic Sisir Cokju,5,4,1
+2026-06-03,toko ,Vanilla Oreo,8,6,2
+2026-06-03,TOKO,Burger Daging,3,2,1
+2026-06-03,mobil,Abon Saos Tomat,4,4,0
+2026-06-03,mobil,Coklat,20,19,1
+03/06/2026,mobil,Coklat Keju,20,17,3
+2026-06-03,mobil,Keju Susu,12,10,2
+2026-06-03,mobil,Kacang Keju,17,15,2
+2026-06-03,mobil,Kacang Coklat,33,32,1
+2026-06-03,mobil,Nanas,15,13,2
+2026-06-03,mobil,Durian,18,17,1
+2026-06-03,mobil,Cream Susu Dancow,7,7,0
+2026-06-03,mobil,Cream Mocca,7,6,1
+2026-06-03,mobil,Sosis Keju,18,17,1
+2026-06-03,mobil,Donat Mesis Rainbow,13,12,1
+2026-06-03,mobil,Donat Keju,10,9,1
+03/06/2026,mobil,Slice Sisir Gula,16,15,1
+2026-06-03,mobil,Slice Sisir Cokju,14,13,1
+2026-06-03,mobil,Vanilla Oreo,11,10,1
+2026-06-03,mobil,Burger Daging,9,7,2
+2026-06-04,TOKO,Abon Saos Tomat,5,5,0
+2026-06-04,toko,Coklat,17,14,3
+2026-06-04,toko ,Coklat Keju,8,8,0
+2026-06-04,toko,Kacang Coklat,12,12,0
+2026-06-04,toko,Kacang Merah,5,2,3
+2026-06-04,toko ,Kelapa,12,9,3
+04/06/2026,toko,Slice Sisir Mesis Coklat,12,9,3
+2026-06-04,toko,Roti Goreng Ayamsuir,9,8,1
+2026-06-04,toko,Burger Daging,4,2,2
+2026-06-04,mobil,Abon Saos Tomat,26,24,2
+2026-06-04,mobil,Coklat,33,30,3
+2026-06-04,mobil,Coklat Keju,23,20,3
+2026-06-04,mobil,Kaang Coklat,25,25,0
+2026-06-04,mobil,Kacang Merah,7,6,1
+2026-06-04,mobil,Kelapa,16,14,2
+2026-06-04,mobil,Slice Sisir Mesis Coklat,9,8,1
+2026-06-04,mobil,Roti Goreng Ayamsuir,17,14,3
+2026-06-04,mobil,Burger  Daging,6,5,1
+2026-06-05,toko,Abon Saos Tomat,4,3,1
+2026-06-05,toko,Boy,5,3,2
+2026-06-05,toko,Coklat,11,10,1
+2026-06-05,toko,Coklat Keju,19,17,2
+2026-06-05,toko,Kacang Coklat,19,16,3
+2026-06-05,toko,Kacang Hijau,9,6,3
+2026-06-05,toko,strawberry,8,5,3
+2026-06-05,toko,Cream Mocca,6,6,0
+2026-06-05,toko,Sosis Keju,7,6,1
+2026-06-05,toko,Donat Mesis Coklat,2,1,1
+2026-06-05,toko,Donat Mesis Rainbow,9,8,1
+2026-06-05,toko,Donat Keju,10,9,1
+2026-06-05,toko ,SLICE SISIR GULA,7,5,2
+2026-06-05,toko,Roll Abon Sapi Mayo,2,1,1
+05/06/2026,mobil,Abon Saos Tomat,13,12,1
+2026-06-05,mobil,Boy,11,11,0
+2026-06-05,mobl,Coklat,21,20,1
+05/06/2026,mobil,Coklat Keju,39,36,3
+2026-06-05,mobil,Kacang Coklat,33,33,0
+2026-06-05,mobil,Kacang Hijau,18,16,2
+2026-06-05,MOBIL,Strawberry,13,10,3
+2026-06-05,mobil,Cream Mocca,12,10,2
+2026-06-05,Mobil,Sosis Keju,14,12,2
+2026-06-05,mobil,Donat Mesis Coklat,9,8,1
+2026-06-05,mobil,Donat Mesis Rainbow,23,20,3
+2026-06-05,mobil,DONAT KEJU,19,16,3
+2026-06-05,mobil,Slice Sisir Gula,10,8,2
+2026-06-05,mobil,Roll Abon Sapi Mayo,7,6,1
+2026-06-06,toko,Boy,5,3,2
+2026-06-06,toko,Butter Mesis,4,3,1
+2026-06-06,toko,Coklat,14,11,3
+2026-06-06,toko,Coklat Keju,6,5,1
+2026-06-06,toko,Keju Susu,4,3,1
+2026-06-06,toko,Kacang Coklat,4,1,3
+2026-06-06,toko,Kacang Ori,4,2,2
+2026-06-06,toko,DURIAN,3,2,1
+2026-06-06,Toko,Blueberry,3,2,1
+2026-06-06,toko,Kelapa,3,3,0
+2026-06-06,toko, Sosis Keju ,8,7,1
+2026-06-06,toko,Donat Mesis Rainbow,6,4,2
+2026-06-06,toko ,Slice Sisir Gula,6,3,3
+2026-06-06,toko,Roti Gembong,1,1,0
+2026-06-06,mobil,Boy,6,5,1
+2026-06-06,mobil,Butter Mesis,9,8,1
+2026-06-06,mobil,Coklat,17,14,3
+2026-06-06,MOBIL,Coklat Keju,8,7,1
+2026-06-06,mobil,Keju Susu,5,3,2
+2026-06-06,mobil,Kacang Coklat,9,7,2
+2026-06-06,mobil,Kacang Ori,7,6,1
+2026-06-06,mobil,Durian,11,8,3
+2026-06-06,mobil,Blueberry,3,3,0
+2026-06-06,mobil,Kelapa,7,4,3
+2026-06-06,MOBIL, Sosis Keju ,13,11,2
+2026-06-06,mobil,donat mesis rainbow,3,2,1
+2026-06-06,mobil,Slice Sisir Gula,7,6,1
+2026-06-06,mobil,roti gembong,6,3,3
+07/06/2026,toko,Coklat,8,4,3
+2026-06-07,toko,Coklat Keju,10,8,2
+2026-06-07,toko,Kacang Coklat,7,6,1
+2026-06-07,toko,Kacang Merah,4,3,1
+2026-06-07,toko,Nanas,4,1,3
+2026-06-07,toko,Durian,1,1,0
+2026-06-07,toko,Blueberry,3,1,2
+2026-06-07,toko,Sosis Keju,5,4,1
+2026-06-07,toko,CUMCUM FLA,3,2,1
+2026-06-07,toko,Donat Mesis Coklat,4,1,3
+2026-06-07,toko,Donat Mesis Rainbow,5,4,1
+2026-06-07,toko,Roti Goreng Ayamsuir,6,3,3
+2026-06-07,mobil,Coklat,5,3,2
+2026-06-07,mobil,Coklat  Keju,12,12,0
+2026-06-07,mobil ,Kacang Coklat,5,3,2
+2026-06-07,mobil,Kacang Merah,5,3,2
+2026-06-07,mobil,Nanas,6,5,1
+07/06/2026,Mobil,Durian,2,2,0
+2026-06-07,mobil,Blueberry,3,3,0
+2026-06-07,mobil,kelapa,5,3,2
+2026-06-07,mobil,Sosis Keju,4,2,2
+2026-06-07,MOBIL,CumCum Fla,3,3,0
+2026-06-07,mobil,Donat Mesis Coklat,7,4,3
+2026-06-07,mobil,Donat Mesis Rainbow,2,2,0
+2026-06-07,mobil,roti goreng ayamsuir,8,5,3
+2026-06-08,Toko,Boy,7,5,2
+2026-06-08,toko,Coklat,18,16,2
+2026-06-08,TOKO,Coklat Keju,18,15,3
+2026-06-08,tk,Keju Suu,6,4,2
+2026-06-08,toko,Kacang Coklat,11,11,0
+2026-06-08,toko,Blueberry,6,4,2
+2026-06-08,toko,Strawberry,6,5,1
+2026-06-08,toko,Srikaya,3,3,0
+08/06/2026,toko ,Cream Susu Dancow,8,5,3
+2026-06-08,toko,CumCum Fla,11,10,1
+2026-06-08,toko,Donat Mesis Raibow,3,2,1
+2026-06-08,toko,Donat Keju,7,4,3
+2026-06-08,toko, Slice Sisir Mesis Coklat ,5,4,1
+2026-06-08,toko,Slice Sisir Gula,6,5,1
+2026-06-08,toko,Roti Goreng Ayamsuir,7,5,2
+2026-06-08,TOKO,Roll Abon Sapi Mayo,3,2,1
+2026-06-08,toko,Roti Gembong,3,1,2
+2026-06-08,mobil,Boy,16,15,1
+2026-06-08,mobil,Coklat,43,40,3
+2026-06-08,mobil,Coklat Keju,34,33,1
+2026-06-08,mobil,Keju Susu,8,7,1
+2026-06-08,mobil,Kacang Coklat,24,23,1
+2026-06-08,mobil,Blueberry,18,16,2
+2026-06-08,mobil,Strawberry,15,13,2
+2026-06-08,mobl,Srikaya,9,6,3
+2026-06-08,mobil,Cream Susu Dancow,12,11,1
+2026-06-08,mobil ,CumCum Fla,17,16,1
+2026-06-08,mobil,Donat Mesis Rainbow,8,6,2
+2026-06-08,mobil,Donat Keju,14,14,0
+08/06/2026,mobl,Slice Sisir Mesis Coklat,11,10,1
+2026-06-08,mobil,Slice Sisir Gula,9,9,0
+2026-06-08,mobil,Roti Goreng Ayamsuir,15,14,1
+2026-06-08,mobil,Roll Abon Sapi Mayo,6,6,0
+2026-06-08,mobil,Roti Gembong,9,8,1
+2026-06-09,toko,Coklat,16,14,2
+2026-06-09,toko,Coklat Keju,10,9,1
+2026-06-09,toko,Kacang Coklat,18,16,2
+2026-06-09,toko,Cream Mocca,5,5,0
+2026-06-09,toko,Donat Mesis Coklat,8,5,3
+2026-06-09,toko,Donat Mesis Rainbow,4,4,0
+2026-06-09,Toko,Donat Keju,4,3,1
+2026-06-09,toko,Slice Sisir Gula,6,5,1
+2026-06-09,toko,Roti Gembong,4,4,0
+2026-06-09,mobil,Coklat,34,31,3
+2026-06-09,mobil,Coklat Keju,19,18,1
+2026-06-09,mobil,Kacang Coklat,31,30,1
+2026-06-09,mobil,Cream Mocca,12,12,0
+2026-06-09,mobil,Donat Mesis Coklat,9,7,2
+2026-06-09,mobil,Donat Mesis Rainbow,8,6,2
+09/06/2026,mobil ,Donat Keju,11,9,2
+2026-06-09,mobil,Slice  Sisir  Gula,5,4,1
+2026-06-09,mobil,Roti Gembong,12,9,3
+2026-06-10,toko,Abon Saos Tomat,8,6,2
+2026-06-10,toko,Coklat,16,15,1
+2026-06-10,toko,Coklat Keju,18,15,3
+2026-06-10,toko,keju susu,11,8,3
+2026-06-10,toko,Kacang Coklat,14,13,1
+2026-06-10,toko,kacang merah,6,4,2
+2026-06-10,toko,Nanas,9,7,2
+2026-06-10,toko,Strawberry,11,9,2
+10/06/2026,toko,Srikaya,7,4,3
+2026-06-10,toko,Slice Sisir Keju,7,5,2
+2026-06-10,toko,Roll Abon Sapi Mayo,4,2,2
+2026-06-10,toko,Burger Daging,6,4,2
+2026-06-10,mobil,Abon Saos Tomat,11,8,3
+2026-06-10,mobil,Coklat,21,20,1
+10/06/2026,mobil,Coklat Keju,34,32,2
+2026-06-10,mobil,Keju Susu,13,12,1
+2026-06-10,mobil,Kacang Coklat,35,32,3
+2026-06-10,mobil,kacang merah,13,13,0
+10/06/2026,mobil,Nanas,21,20,1
+2026-06-10,mobil,Strawberry,17,17,0
+10/06/2026,mobil,Srikaya,10,7,3
+2026-06-10,mobil,Slice Sisir Keju,24,22,2
+2026-06-10,mobil,Roll Abon Sapi Mayo,9,7,2
+2026-06-10,mobil,Burger Daging,5,4,1
+2026-06-11,toko,Butter Mesis,8,6,2
+2026-06-11,toko,Coklat,22,19,3
+2026-06-11,toko ,Coklat Keju,14,13,1
+2026-06-11,toko, Keju Susu ,9,6,3
+2026-06-11,toko,Kacang Coklat,10,9,1
+2026-06-11,Toko,Kacang Ori,8,7,1
+2026-06-11,toko, Nanas ,6,4,2
+2026-06-11,toko,Cream Mocca,6,4,2
+2026-06-11,toko,CumCum Fla,15,12,3
+2026-06-11,toko ,Donat Mesis Rainbow,5,3,2
+2026-06-11,toko,Slice Sisir Mesis Coklat,5,3,2
+2026-06-11,toko,Slice Sisir Gula,7,5,2
+2026-06-11,tk,Burger Daging,5,5,0
+11/06/2026,mobil,Butter Mesis,12,12,0
+2026-06-11,mobil,Coklat,39,39,0
+2026-06-11,mobl,Coklat Keju,24,23,1
+2026-06-11,mobil,keju susu,13,11,2
+2026-06-11,mobil,Kacang  Coklat,21,19,2
+2026-06-11,mobil,Kacang Ori,22,20,2
+2026-06-11,mobil,NANAS,24,21,3
+2026-06-11,mobil,Cream Mocca,6,5,1
+2026-06-11,mobil,CumCum  Fla,15,12,3
+2026-06-11,mobil,Donat Mesis Rainbow,10,10,0
+11/06/2026,mobil,Slice Sisir Mesis Coklat,17,15,2
+2026-06-11,mobil,Slice Sisir Gula,20,19,1
+2026-06-11,mobil,Burger Daging,9,8,1
+2026-06-12,toko,Coklat,11,10,1
+2026-06-12,toko,Coklat Keju,12,10,2
+2026-06-12,toko,Keju Susu,12,9,3
+2026-06-12,toko,Kacang Keju,3,2,1
+2026-06-12,toko,Kacang Coklat,13,11,2
+2026-06-12,toko,kacang ori,11,8,3
+2026-06-12,toko,Blueberry,5,3,2
+2026-06-12,toko,Sosis Keju,9,6,3
+2026-06-12,toko,CumCum Fla,6,6,0
+2026-06-12,toko,Donat Keju,12,10,2
+2026-06-12,Mobil,Coklat,25,25,0
+2026-06-12,mobil,Coklat Keju,29,29,0
+2026-06-12,mobil,Keju Susu,19,16,3
+2026-06-12,mobil,Kacang Keju,11,10,1
+2026-06-12,mobil,Kacang  Coklat,23,23,0
+2026-06-12,MOBIL,kacang ori,8,6,2
+2026-06-12,mobil,Blueberry,17,15,2
+2026-06-12,mobil,sosis keju,9,9,0
+2026-06-12,mobil,cumcum fla,25,22,3
+2026-06-12,mobil,Donat Keju,13,11,2
+2026-06-13,toko,Abon Saos Tomat,3,2,1
+2026-06-13,toko,BOY,9,7,2
+2026-06-13,toko, Butter Mesis ,5,4,1
+2026-06-13,toko,Coklat,8,5,3
+2026-06-13,toko ,Coklat Keju,9,7,2
+2026-06-13,TOKO,Kacang Coklat,8,7,1
+2026-06-13,toko,Kacang Merah,3,2,1
+2026-06-13,toko,Durian,3,2,1
+2026-06-13,toko,Strawberry,3,3,0
+2026-06-13,toko,Cream Susu Dancow,2,1,1
+2026-06-13,tk,Donat Mesis Rainbow,4,2,2
+2026-06-13,toko,Slice Sisir Mesis Coklat,11,8,3
+2026-06-13,toko ,Slice Sisir Gula,3,1,2
+2026-06-13,mobl,Abon  Saos  Tomat,7,6,1
+2026-06-13,mobil ,Boy,10,10,0
+2026-06-13,mobl,Butter Mesis,6,4,2
+2026-06-13,mobil,Coklat,14,13,1
+2026-06-13,mobil,Coklat Keju,12,9,3
+2026-06-13,mobil,Kacang Coklat,10,9,1
+2026-06-13,mobil,kacang merah,5,2,3
+2026-06-13,mobil,Durian,5,3,2
+2026-06-13,mobil,Strawberry,13,10,3
+2026-06-13,mobl,Cream Susu Dancow,6,4,2
+2026-06-13,mobil,Donat Mesis Rainbow,8,6,2
+2026-06-13,mobil,Slice Sisir Mesis Coklat,9,6,3
+13/06/2026,mobil,Slice Sisir Gula,8,8,0
+2026-06-14,toko,Butter Mesis,3,2,1
+2026-06-14,toko,Coklat,5,4,1
+2026-06-14,toko,COKLAT KEJU,12,10,2
+2026-06-14,toko,KEJU SUSU,2,1,1
+2026-06-14,toko,Kacang Coklat,5,4,1
+2026-06-14,toko,Durian,2,1,1
+2026-06-14,toko, Cream Susu Dancow ,6,5,1
+2026-06-14,toko,Donat Keju,1,1,0
+2026-06-14,toko,Slice Sisir Cokju,9,7,2
+14/06/2026,toko,Vanilla Oreo,5,4,1
+2026-06-14,mobil,Butter Mesis,5,5,0
+2026-06-14,mobil,Coklat,9,7,2
+2026-06-14,mobil,Coklat Keju,11,8,3
+2026-06-14,mobil,Keju  Susu,3,3,0
+2026-06-14,mobl,kacang coklat,3,2,1
+2026-06-14,Mobil,Durian,6,4,2
+2026-06-14,mobil,Strawberry,4,3,1
+2026-06-14,mobil,Srikaya,2,1,1
+2026-06-14,mobil,Cream Susu Dancow,10,7,3
+2026-06-14,mobil,Donat Keju,5,3,2
+14/06/2026,mobl,Slice Sisir Cokju,3,2,1
+2026-06-14,mobil,Vanilla Oreo,11,9,2
+14/06/2026,mobil, Burger Daging ,3,1,2
+2026-06-15,TOKO,Coklat,9,8,1
+2026-06-15,toko,Coklat Keju,15,15,0
+2026-06-15,toko,Keju Susu,7,4,3
+2026-06-15,toko,Kacang Keju,5,2,3
+2026-06-15,toko,Kacang Coklat,11,9,2
+2026-06-15,toko,Durian,9,6,3
+2026-06-15,toko,Blueberry,1,1,0
+2026-06-15,toko,Cream Mocca,8,6,2
+2026-06-15,toko,Donat Mesis Coklat,11,8,3
+2026-06-15,toko ,Slice Sisir Mesis Coklat,12,9,3
+2026-06-15,toko,Slice Sisir Cokju,11,9,2
+2026-06-15,mobil,Coklat,33,33,0
+2026-06-15,mobil,Coklat Keju,44,41,3
+2026-06-15,mobil,Keju Susu,17,17,0
+2026-06-15,mobl,Kacang Keju,21,18,3
+2026-06-15,mobil,Kacang Cokelat,22,21,1
+15/06/2026,mobil,Durian,19,17,2
+2026-06-15,mobil,Blueberry,11,10,1
+2026-06-15,mobil,Cream Mocca,16,14,2
+15/06/2026,mobil,Donat  Mesis  Coklat,23,22,1
+2026-06-15,mobil,Slice Sisir Mesis Coklat,15,13,2
+2026-06-15,mobil,Slice Sisir Cokju,24,23,1
+2026-06-16,toko,Coklat,9,7,2
+2026-06-16,toko,Coklat Keju,8,8,0
+2026-06-16,toko,Kacang Coklat,10,7,3
+16/06/2026,toko,Nanas,6,3,3
+2026-06-16,toko,Blueberry,1,1,0
+2026-06-16,toko,Strawberry,5,4,1
+2026-06-16,toko,Srikaya,6,4,2
+2026-06-16,toko,Sosis Keju,4,3,1
+16/06/2026,toko,cumcum fla,5,4,1
+2026-06-16,toko,Donat Mesis Rainbow,5,3,2
+2026-06-16,toko,Donat Keju,2,1,1
+2026-06-16,toko,Slice Sisir Keju,2,1,1
+2026-06-16,toko,Slice Sisir Cokju,5,4,1
+2026-06-16,tk,Roti Goreng Ayamsuir,4,2,2
+16/06/2026,toko,Burger Daging,5,2,3
+2026-06-16,mobil,Coklat,16,14,2
+2026-06-16,mobil,Coklat Keju,22,21,1
+2026-06-16,mobil,Kacang Coklat,30,28,2
+2026-06-16,mobil,Nanas,20,19,1
+2026-06-16,mobil,Blueberry,4,3,1
+2026-06-16,mobil,Strawberry,11,10,1
+2026-06-16,mobil,Srikaya,8,6,2
+2026-06-16,mobil,Sosis Keju,10,9,1
+2026-06-16,mobil,cumcum fla,17,15,2
+2026-06-16,mobil,Donat Mesis Rainbow,10,9,1
+2026-06-16,mobil,Donat Keju,7,5,2
+2026-06-16,mobil,Slice Sisir Keju,7,5,2
+2026-06-16,mobil,Slice Sisir Cokju,10,9,1
+2026-06-16,mobil,Roti Goreng Ayamsuir,9,9,0
+2026-06-16,mobil,Burger Daging,7,5,2
+2026-06-17,toko,Abon Saos Tomat,6,6,0
+2026-06-17,toko,Boy,6,4,2
+2026-06-17,toko ,Coklat,15,14,1
+2026-06-17,TOKO,Coklat Keju,20,19,1
+2026-06-17,toko ,Kacang Keju,6,4,2
+2026-06-17,toko,Kacang Coklat,11,11,0
+2026-06-17,toko,Kacang Hijau,12,9,3
+2026-06-17,toko, Kacang Merah ,8,5,3
+2026-06-17,Toko,Cream Susu Dancow,10,7,3
+2026-06-17,toko,CumCum Fla,5,4,1
+17/06/2026,toko,Slice Sisir Mesis Coklat,5,5,0
+2026-06-17,toko,Slice Sisir Cokju,8,7,1
+2026-06-17,TOKO,Roti Goreng Ayamsuir,5,4,1
+2026-06-17,toko,Roll Abon Spi Mayo,5,4,1
+2026-06-17,mobil,Abon Saos Tomat,13,12,1
+2026-06-17,mobil,Boy,18,17,1
+2026-06-17,mobil,Coklat,25,23,2
+2026-06-17,mobil,Coklat Keju,37,34,3
+2026-06-17,mobil,Kacang Keju,14,12,2
+2026-06-17,mobil,Kacang Coklat,31,29,2
+2026-06-17,mobil,Kacang Hijau,21,19,2
+2026-06-17,mobil,Kacang Merah,11,11,0
+2026-06-17,mobil,Cream Susu Dancow,12,12,0
+2026-06-17,mobil,CumCum Fla,14,14,0
+2026-06-17,mobil,Slice Sisir Mesis Cokelat,13,13,0
+2026-06-17,mobil,Slice Sisir Cokju,9,8,1
+2026-06-17,mobil,Roti Goreng Ayamsuir,15,15,0
+2026-06-17,mobil,Roll Abon Sapi Mayo,13,12,1
+2026-06-18,toko,Boy,7,5,2
+2026-06-18,TOKO,Cokelat,21,19,2
+2026-06-18,toko,Coklat Keju,12,9,3
+2026-06-18,toko,Keju Susu,4,3,1
+2026-06-18,toko,Kacag Coklat,15,13,2
+2026-06-18,toko,Kacang Ori,9,8,1
+2026-06-18,toko,Kacang Merah,9,8,1
+2026-06-18,toko,Durian,8,7,1
+2026-06-18,toko,Blueberry,13,12,1
+2026-06-18,toko,Srikaya,6,6,0
+18/06/2026,toko,Donat Mesis Coklat,8,5,3
+2026-06-18,toko,Donat Keju,9,7,2
+2026-06-18,toko,Roti Goreng Ayamsuir,8,6,2
+2026-06-18,toko,Vanilla Oreo,11,10,1
+2026-06-18,toko,Roti Gembong,2,1,1
+2026-06-18,Mobil,Boy,20,18,2
+2026-06-18,mobil,Coklat,50,47,3
+2026-06-18,mobil,Coklat Keju,22,21,1
+2026-06-18,mobil,Keju Susu,11,9,2
+2026-06-18,mobil,Kacang Coklat,43,41,2
+18/06/2026,mobil,Kacang Ori,16,15,1
+2026-06-18,mobil,Kacang Merah,20,20,0
+2026-06-18,mobil,Durian,15,14,1
+18/06/2026,mobil,Blueberry,23,23,0
+2026-06-18,mobil,Srikaya,19,18,1
+2026-06-18,Mobil,Donat Mesis Coklat,13,13,0
+2026-06-18,mobil,Donat Keju,24,22,2
+2026-06-18,mobil,ROTI GORENG AYAMSUIR,15,13,2
+2026-06-18,mobil,VANILLA OREO,23,22,1
+2026-06-18,mobil, Roti Gembong ,8,5,3
+2026-06-19,toko,Boy,9,8,1
+2026-06-19,tk,Coklat,13,13,0
+2026-06-19,toko,Coklat Keju,22,22,0
+2026-06-19,toko,Kacang Keju,8,6,2
+2026-06-19,toko,Kacang Coklat,12,9,3
+2026-06-19,toko,Nanas,5,4,1
+2026-06-19,toko,Strawberry,9,7,2
+2026-06-19,toko,CumCum Fla,8,5,3
+2026-06-19,toko,Donat Mesis Coklat,6,5,1
+2026-06-19,toko,Donat Keju,10,9,1
+2026-06-19,toko,Slice Sisir Keju,14,12,2
+2026-06-19,toko,Slice Sisir Gula,8,6,2
+2026-06-19,TOKO,Slice Sisir Cokju,6,5,1
+2026-06-19,toko,Roti Goreng Ayamsuir,7,7,0
+2026-06-19,toko,Vanilla Oreo,6,5,1
+2026-06-19,toko,Burger Daging,4,2,2
+2026-06-19,mobil,Boy,23,23,0
+2026-06-19,mobil,Coklat,24,23,1
+2026-06-19,mobil,Coklat Keju,33,31,2
+2026-06-19,mobil,Kacang  Keju,19,16,3
+2026-06-19,mobil,Kacang  Coklat,35,34,1
+2026-06-19,mobil,nanas,12,9,3
+2026-06-19,mobil,STRAWBERRY,15,15,0
+2026-06-19,mobil,CumCum Fla,22,22,0
+2026-06-19,mobil,Donat Mesis Coklat,18,17,1
+2026-06-19,mobil ,Donat Keju,6,4,2
+2026-06-19,mobil,Slice Sisir Keju,20,18,2
+2026-06-19,mobil,Slice Sisir Gula,26,23,3
+2026-06-19,mobil,Slice Sisir Cokju,18,15,3
+2026-06-19,MOBIL,Roti Goreng Ayamsuir,28,27,1
+2026-06-19,mobil,Vanilla Oreo,19,17,2
+2026-06-19,mobil,Burger Daging,6,3,3
+2026-06-20,toko,Coklat,4,3,1
+2026-06-20,toko,Cokelat Keju,10,9,1
+2026-06-20,toko,Kacang Keju,4,2,2
+2026-06-20,toko,Kacang Coklat,9,7,2
+2026-06-20,toko,Kacang Merah,7,6,1
+2026-06-20,toko,Cream Susu Dancow,3,1,2
+2026-06-20,toko,Donat  Mesis  Rainbow,2,1,1
+20/06/2026,toko,DONAT KEJU,5,3,2
+2026-06-20,toko,Slice Sisir Keju,2,1,1
+2026-06-20,toko,Slice Sisir Cokju,7,4,3
+2026-06-20,mobil,Coklat,8,5,3
+2026-06-20,mobl,Coklat Keju,12,12,0
+2026-06-20,mobil,Kacang Keju,5,4,1
+2026-06-20,mobl,Kacang Coklat,15,12,3
+20/06/2026,MOBIL,kacang merah,4,3,1
+2026-06-20,mobil,Cream Susu Dancow,2,2,0
+2026-06-20,mobil,Donat Mesis Rainbow,1,1,0
+2026-06-20,mobil,Donat Keju,7,4,3
+2026-06-20,mobil,Slice Sisir Keju,7,5,2
+2026-06-20,mobil, Slice Sisir Cokju ,11,8,3
+2026-06-21,toko,Cokelat,10,9,1
+2026-06-21,toko,Coklat Keju,7,7,0
+2026-06-21,toko,Kacang Coklat,6,3,3
+2026-06-21,toko,kacang merah,2,1,1
+2026-06-21,toko,Cream Mocca,3,2,1
+2026-06-21,mobil,Coklat,10,8,2
+2026-06-21,mobil,Coklat Keju,9,6,3
+2026-06-21,mobil,Kacang Coklat,10,8,2
+2026-06-21,mobil,Kacang Merah,8,6,2
+2026-06-21,mobl,Cream Mocca,3,2,1
+2026-06-21,mobil,Roti Goreng Ayamsuir,7,4,3
+2026-06-22,Toko,Abon Saos Tomat,13,11,1
+2026-06-22,toko,Coklat,10,9,1
+2026-06-22,toko,Coklat Keju,11,11,0
+2026-06-22,toko,Kacang Keju,6,5,1
+2026-06-22,toko,Kacang Coklat,6,5,1
+2026-06-22,Toko,NANAS,13,11,2
+2026-06-22,toko,Durian,8,5,3
+2026-06-22,toko,Srikaya,4,3,1
+2026-06-22,toko,Cream Susu Dancow,4,3,1
+2026-06-22,toko,Donat Mesis Rainbow,8,6,2
+2026-06-22,toko,Donat Keju,6,3,3
+2026-06-22,toko,Slice Sisir Cokju,7,6,1
+2026-06-22,toko, Roti Goreng Ayamsuir ,5,3,2
+2026-06-22,toko ,Vanilla Oreo,10,8,2
+2026-06-22,toko,Roll Abon Sapi Mayo,7,4,3
+2026-06-22,toko,Roti Gembong,4,2,2
+2026-06-22,mobil,Abon Saos Tomat,15,14,1
+2026-06-22,mobil,Coklat,14,13,1
+2026-06-22,mobil,Coklat Keju,29,27,2
+2026-06-22,mobil,Kacang Keju,14,13,1
+2026-06-22,mobil,KACANG COKLAT,18,18,0
+2026-06-22,mobil,Nanas,6,6,0
+2026-06-22,mobil,Durian,14,13,1
+2026-06-22,mobil,Srikaya,9,6,3
+2026-06-22,mobil,Cream Susu Dancow,10,7,3
+2026-06-22,mobil,Donat Mesis Rainbow,14,11,3
+22/06/2026,mobil,Donat Keju,7,6,1
+2026-06-22,mobil,Slice Sisir Cokju,12,11,1
+2026-06-22,mobil,Roti Goreng Ayamsuir,17,15,2
+2026-06-22,mobil, Vanlla Oreo ,9,7,2
+2026-06-22,mobl,Roll Abon Sapi Mayo,12,9,3
+2026-06-22,mobil,Roti Gembong,4,2,2
+2026-06-23,TOKO,Coklat,22,21,1
+23/06/2026,toko,Coklat Keju,16,15,1
+2026-06-23,toko,Kacang Coklat,18,16,2
+2026-06-23,Toko,Kacang Ori,9,7,2
+23/06/2026,toko,Kacang Merah,4,4,0
+2026-06-23,toko,Nanas,4,3,1
+2026-06-23,toko,Strawberry,10,9,1
+2026-06-23,TOKO,Srikaya,8,6,2
+2026-06-23,toko,Donat Mesis Coklat,6,4,2
+2026-06-23,toko,Donat Keju,11,10,1
+2026-06-23,toko,Slice Sisir Keju,14,13,1
+2026-06-23,toko,Slice Sisir Gula,6,4,2
+2026-06-23,toko,Slice Sisir Cokju,5,4,1
+2026-06-23,mobil,Coklat,26,25,1
+2026-06-23,mobil,Coklat Keju,37,35,2
+23/06/2026,mobil,Kacang Coklat,46,43,3
+2026-06-23,mobil,Kacang Ori,16,15,1
+2026-06-23,mobil,Kacang Merah,10,9,1
+2026-06-23,mobil,Nanas,22,19,3
+2026-06-23,mobil,Strawberry,11,11,0
+2026-06-23,mobl,Srikaya,21,18,3
+2026-06-23,mobil,Donat Mesis Coklat,19,16,3
+2026-06-23,mobil,donat keju,14,12,2
+2026-06-23,mobil,SLICE SISIR KEJU,23,21,2
+2026-06-23,mobil,Slice Sisir Gula,22,20,2
+2026-06-23,mobil,Slice Sisir Cokju,16,13,3
+2026-06-23,mobil,Burger Dagng,6,6,0
+2026-06-24,toko,Abon Saos Tomat,5,3,2
+2026-06-24,toko,Boy,2,2,0
+2026-06-24,toko,Butter Mesis,4,1,3
+2026-06-24,toko,Cokelat,14,13,1
+2026-06-24,toko,coklat keju,12,11,1
+24/06/2026,toko,kacang keju,5,2,3
+2026-06-24,toko,Kacang Coklat,11,9,2
+2026-06-24,toko,Kacang Merah,10,8,2
+2026-06-24,toko,Nanas,8,7,1
+2026-06-24,toko,Durian,8,5,3
+2026-06-24,toko,Cream Susu Dancow,5,4,1
+2026-06-24,toko,Cream Mocca,14,12,2
+24/06/2026,toko,Slice Sisir Keju,6,5,1
+2026-06-24,toko,Roll Abon Sapi Mayo,4,1,3
+2026-06-24,toko,Roti Gembong,2,1,1
+2026-06-24,mobl,Abon Saos Tomat,7,7,0
+2026-06-24,mobil,Boy,10,10,0
+2026-06-24,mobil,Butter Mesis,5,4,1
+2026-06-24,mobil,Coklat,35,32,3
+2026-06-24,mobl,Coklat Keju,40,39,1
+2026-06-24,mobil,kacang keju,9,6,3
+2026-06-24,mobil,Kacang Colat,24,22,2
+2026-06-24,mobil,Kacang Ori,20,18,2
+2026-06-24,mobil,Kacang Merah,11,10,1
+2026-06-24,mobil,Nanas,15,13,2
+2026-06-24,mobil,Durian,9,6,3
+2026-06-24,mobil,Cream Susu Dancow,6,6,0
+2026-06-24,mobil,Cream Mocca,18,16,2
+2026-06-24,mobil,Slice  Sisir  Keju,12,10,2
+2026-06-24,mobl,Roll Abon Sapi Mayo,5,4,1
+2026-06-24,mobil,Roti Gembong,5,4,1
+2026-06-25,toko,Boy,5,2,3
+2026-06-25,Toko,Butter Mesis,6,4,2
+2026-06-25,toko,Coklat,12,12,0
+2026-06-25,toko,Cokelat Keju,21,20,1
+2026-06-25,toko ,Kacang Coklat,18,15,3
+2026-06-25,toko,Kacang  Ori,10,8,2
+2026-06-25,toko,KACANG MERAH,8,7,1
+2026-06-25,toko,Nanas,6,4,2
+2026-06-25,toko,DURIAN,3,2,1
+2026-06-25,toko,Cream Susu Dancow,6,4,2
+2026-06-25,toko,Sosis Keju,6,3,3
+25/06/2026,toko,Slice Sisir Mesis Coklat,8,6,2
+2026-06-25,toko,Slice Sisir Cokju,7,5,2
+2026-06-25,toko,Roti Gembong,3,2,1
+2026-06-25,mobil,Boy,14,13,1
+2026-06-25,mobil,Butter Mesis,19,17,2
+2026-06-25,mobil,Coklat,28,26,2
+2026-06-25,mobil,Coklat Keju,35,35,0
+2026-06-25,mobil,Kacang Coklat,32,32,0
+2026-06-25,mobil,Kacang Ori,20,19,1
+2026-06-25,mobil,Kacang Merah,9,8,1
+2026-06-25,mobil,Nanas,7,5,2
+2026-06-25,mobil,Durian,7,6,1
+2026-06-25,mobil,Cream Susu Dancow,9,8,1
+2026-06-25,mobil,Sosis Keju,8,7,1
+2026-06-25,mobil,Slice Sisir Mesis Coklat,12,11,1
+2026-06-25,mobil,Slice Sisir Coku,14,13,1
+2026-06-25,mobil,Roti  Gembong,7,4,3
+2026-06-26,toko,Coklat,13,13,0
+2026-06-26,TOKO,Coklat Keju,10,9,1
+2026-06-26,toko,Kacang Coklat,13,13,0
+2026-06-26,toko,Kacang Merah,6,4,2
+2026-06-26,toko,Durian,9,8,1
+2026-06-26,toko,Blueberry,11,9,2
+2026-06-26,toko,Kelapa,10,8,2
+2026-06-26,toko,Sosis Keju,7,6,1
+2026-06-26,toko,Donat Keju,3,2,1
+2026-06-26,toko,Slice Sisir Keju,8,5,3
+2026-06-26,toko,Slice Sisir Gula,13,10,3
+2026-06-26,toko,Roti Goreng Ayamsuir,4,3,1
+2026-06-26,toko,Vanilla Oreo,8,5,3
+2026-06-26,toko,Roti Gembong,2,1,1
+2026-06-26,mobil,Coklat,35,32,3
+26/06/2026,mobil,Coklat  Keju,30,28,2
+2026-06-26,mobil,Kacang Coklat,24,24,0
+2026-06-26,mobil,Kacang Merah,11,11,0
+2026-06-26,mobil,Durian,14,13,1
+2026-06-26,mobil,Blueberry,10,8,2
+2026-06-26,mobil,Kelapa,19,17,2
+2026-06-26,mobil,Sosis Keju,25,24,1
+2026-06-26,mobil,Donat Keju,13,11,2
+2026-06-26,mobil,Slice Sisir Keju,7,6,1
+2026-06-26,mobil ,Slice Sisir Gula,18,18,0
+2026-06-26,mobl, Roti Goreng Ayamsuir ,11,10,1
+2026-06-26,mobil,Vanilla Oreo,19,18,1
+26/06/2026,mobil,Roti Gembong,8,7,1
+2026-06-27,toko,Coklat,14,11,3
+27/06/2026,toko,Coklat Keju,2,1,1
+2026-06-27,toko ,Kacang Keju,5,5,0
+2026-06-27,toko,Kacang Coklat,9,8,1
+2026-06-27,toko,Nanas,7,4,3
+2026-06-27,toko,Strawberry,6,3,3
+27/06/2026,toko, Srikaya ,3,1,2
+2026-06-27,toko,Kelapa,4,4,0
+2026-06-27,toko,Cream Susu Dacow,3,3,0
+2026-06-27,mobil,Coklat,11,8,3
+2026-06-27,mobl,Coklat Keju,7,6,1
+2026-06-27,mobil,Kacang Keju,3,1,2
+2026-06-27,mobil,Kacang Coklat,5,3,1
+2026-06-27,mobil,Nanas,3,2,1
+2026-06-27,mobil,Blueberry,3,1,2
+27/06/2026,mobil,Srikaya,4,3,1
+2026-06-27,mobil ,Kelapa,4,2,2
+2026-06-27,mobil,Cream Susu Dancow,3,2,1
+2026-06-28,toko,Boy,2,1,1
+2026-06-28,toko,Coklat,8,5,3
+2026-06-28,toko,Coklat Keju,3,2,1
+28/06/2026,toko,Kacang Keju,3,1,2
+2026-06-28,toko,Kacang Coklat,8,6,2
+2026-06-28,toko,Kacang Hijau,5,4,1
+2026-06-28,toko,Cream  Mocca,3,2,1
+2026-06-28,toko,Sosis Keju,4,1,3
+2026-06-28,toko,Donat Keju,5,4,1
+2026-06-28,toko,Slice Sisir Cokju,3,2,1
+2026-06-28,toko,Roti Goreng Ayamsuir,3,2,1
+28/06/2026,toko,Roll Abon Sapi Mayo,3,2,1
+2026-06-28,mobil,Boy,4,2,2
+2026-06-28,mobil,Coklat,9,7,2
+28/06/2026,mobil,Coklat Keju,10,8,2
+2026-06-28,mobil,Kacang Coklat,4,3,1
+28/06/2026,mobil,KACANGHIJAU,3,2,1
+28/06/2026,mobil,Blueberry,4,3,1
+2026-06-28,mobil,CREAM MOCCA,7,4,3
+2026-06-28,mobil,Donat Mesis Coklat,4,1,3
+2026-06-28,mobil,Donat Keju,6,5,1
+2026-06-28,mobil ,Slice Sisir Cokju,5,3,2
+2026-06-28,mobil,Roll Abon Sapi Mayo,4,3,1
+2026-06-29,toko,Coklat,18,15,3
+2026-06-29,tk,Coklat Keju,5,4,1
+2026-06-29,toko,Kacang Keju,3,1,2
+2026-06-29,toko,Kacang Coklat,4,4,0
+29/06/2026,toko,Nanas,5,2,3
+2026-06-29,toko,Durian,3,2,1
+2026-06-29,toko,Strawberry,7,7,0
+29/06/2026,toko,Sosis Keju,6,5,1
+2026-06-29,toko,CumCum Fla,9,8,1
+2026-06-29,toko,Slice Sisir Keju,10,8,2
+2026-06-29,mobil,Coklat,33,32,1
+2026-06-29,mobil ,Coklat Keju,20,17,3
+2026-06-29,mobil,Keju Susu,6,6,0
+29/06/2026,mobil,Kacang Keju,11,8,3
+2026-06-29,mobil,Kacang Coklat,18,16,2
+2026-06-29,mobil,Nanas,11,8,3
+2026-06-29,mobil,Durian,13,13,0
+2026-06-29,mobil,Strawberry,10,10,0
+2026-06-29,mobil,Sosis Keju,15,15,0
+2026-06-29,mobil,CumCum Fla,15,12,3
+2026-06-29,mobil,Slice Sisir Keju,12,12,0
+2026-06-30,toko,ABON SAOS TOMAT,5,2,3
+2026-06-30,toko,BOY,5,5,0
+30/06/2026,toko ,Butter Mesis,6,6,0
+2026-06-30,toko,Coklat,12,11,1
+30/06/2026,toko,Coklat Keju,10,9,1
+2026-06-30,toko,Kacang Coklat,11,8,3
+2026-06-30,toko,Cream Susu Dancow,2,1,1
+2026-06-30,toko,Donat Mesis Coklat,11,10,1
+2026-06-30,toko,Slice Sisir Mesis Coklat,9,6,3
+2026-06-30,toko,Roti Goreng Ayamuir,10,9,1
+2026-06-30,toko,Vanilla Oreo,7,6,1
+2026-06-30,toko,Burger Daging,4,2,2
+2026-06-30,mobil,Abon Saos Tomat,6,6,0
+2026-06-30,mobil,Boy,14,14,0
+2026-06-30,MOBIL,Butter Mesis,18,15,3
+2026-06-30,mobil,Coklat,34,32,2
+2026-06-30,mobl,Coklat  Keju,18,16,2
+2026-06-30,mobil,Kacang Coklat,21,20,1
+2026-06-30,mobil,Cream  Susu  Dancow,19,16,3
+2026-06-30,mobil,Donat Mesis Coklat,19,17,2
+2026-06-30,mobl,Slice Sisir Mesis Coklat,10,9,1
+2026-06-30,mobil,Roti Goreng Ayamsuir,15,13,2
+30/06/2026,mobil,Vailla Oreo,18,16,2
+2026-06-30,mobil,Burger Daging,4,3,1
+2026-07-01,toko,Boy,8,6,2
+2026-07-01,toko,Coklat,9,7,2
+2026-07-01,toko,Coklat Keju,13,11,2
+2026-07-01,toko,kacang keju,6,4,2
+2026-07-01,TOKO,Kacang Coklat,15,14,1
+2026-07-01,toko,Nanas,8,6,2
+2026-07-01,toko,CumCum Fla,6,4,2
+2026-07-01,toko,Donat Mesis Coklat,10,9,1
+2026-07-01,toko,Slice Sisir Cokju,8,6,2
+2026-07-01,toko,Roti Goreng Ayamsuir,11,8,3
+2026-07-01,toko,Vanilla Oreo,11,9,2
+2026-07-01,mobil,Boy,22,19,3
+2026-07-01,mobil,Coklat,19,19,0
+2026-07-01,mobil,Coklat Keju,41,41,0
+2026-07-01,mobil,Kacang Keju,15,14,1
+2026-07-01,mobil,Kacang Coklat,38,37,1
+2026-07-01,mobil,nanas,15,13,2
+2026-07-01,mobil,CumCum Fla,23,21,2
+2026-07-01,mobil ,DONAT MESIS COKLAT,19,17,2
+2026-07-01,mobil,Slice Sisir Cokju,14,12,2
+2026-07-01,mobil,Roti Goreng Ayamsuir,20,19,1
+2026-07-01,mobil,Vanilla Oreo,23,20,3
+2026-07-02,toko,Coklat,8,7,1
+2026-07-02,toko,Coklat Keju,16,14,2
+02/07/2026,toko,Kacang Keju,11,10,1
+2026-07-02,toko ,Kacang Coklat,16,16,0
+2026-07-02,TOKO,Durian,4,4,0
+2026-07-02,toko,Cream Susu Dancow,3,1,2
+2026-07-02,toko,CumCum Fla,9,8,1
+2026-07-02,toko,Donat Mesis Rainbow,3,3,0
+2026-07-02,toko,Slice Sisir Mesis Cokelat,6,5,1
+2026-07-02,Toko,Roll Abon Sapi Mayo,5,2,3
+2026-07-02,toko,burger daging,4,2,2
+2026-07-02,toko,Roti Gembong,8,7,1
+2026-07-02,mobil,Coklat,27,25,2
+2026-07-02,mobil,Coklat Keju,20,17,3
+2026-07-02,mobil,Kacang Keju,18,16,2
+2026-07-02,mobil,Kacang Coklat,35,33,2
+2026-07-02,mobil,Durian,15,13,2
+2026-07-02,mobil,Cream Susu Dancow,6,6,0
+2026-07-02,mobil,Cream Mocca,19,18,1
+2026-07-02,mobil,CumCum Fla,21,20,1
+2026-07-02,mobil,Donat Mesis Rainbow,17,16,1
+2026-07-02,mobil,Slice Sisir Mesi Coklat,15,14,1
+2026-07-02,mobil,Roll Abon Sapi Mayo,6,6,0
+2026-07-02,mobil,Burger  Daging,5,5,0
+2026-07-02,mobil,Roti Gembong,12,9,3
+2026-07-03,tk,Abon Saos Tomat,9,6,3
+2026-07-03,toko,BOY,5,3,2
+2026-07-03,toko,Coklat,15,13,2
+2026-07-03,toko,Coklat Keju,6,6,0
+2026-07-03,toko,Kacang Coklat,10,7,3
+2026-07-03,toko,Kelapa,7,5,1
+2026-07-03,toko,Cream Mocca,9,6,3
+2026-07-03,toko, Slice Sisir Mesis Coklat ,5,2,2
+2026-07-03,toko,Slice Sisir Gula,4,2,2
+2026-07-03,toko,Slice Sisir Cokju,3,3,0
+2026-07-03,Toko,ROTI GORENG AYAMSUIR,3,2,1
+2026-07-03,toko,Burger Dagig,6,3,3
+2026-07-03,toko,Roti Gembong,1,1,0
+2026-07-03,mobil ,Abon Saos Tomat,9,9,0
+2026-07-03,mobil,Boy,13,10,3
+2026-07-03,mobil,Coklat,19,18,1
+2026-07-03,mobil,Coklat Keju,33,32,1
+2026-07-03,mobil,Kacang Coklat,29,26,3
+2026-07-03,mobil,Kelapa,14,13,1
+2026-07-03,mobil,Cream Mocca,9,9,0
+2026-07-03,mobil,Slice Sisir Mesis Coklat,6,5,1
+2026-07-03,mobil,Slice Sisir Gula,10,8,2
+2026-07-03,mobil,Slice Sisir Cokju,10,9,1
+2026-07-03,mobil,Roti Goreng Ayamsuir,13,12,1
+2026-07-03,mobil, Burger Daging ,11,10,1
+2026-07-03,mobil,Roti Gembong,10,8,2
+2026-07-04,toko,COKLAT,5,4,1
+2026-07-04,toko,Coklat Keju,4,1,3
+2026-07-04,toko,Keju  Susu,2,1,1
+2026-07-04,toko,Kacang Coklat,8,6,2
+2026-07-04,toko,Kacang Ori,7,5,2
+2026-07-04,toko,Kacang Merah,3,2,1
+2026-07-04,toko,Strawberry,2,1,1
+2026-07-04,toko,Sosis Keju,5,4,1
+2026-07-04,toko,Donat Mesis Coklat,1,1,0
+2026-07-04,toko,Donat Mesis Rainbow,6,4,2
+2026-07-04,toko,Slice Sisir Keju,4,3,1
+2026-07-04,mobil,Coklat,14,11,3
+2026-07-04,mobil ,Coklat Keju,8,7,1
+2026-07-04,mobil,Keju Susu,9,6,3
+2026-07-04,mobil, Kacang Coklat ,10,9,1
+2026-07-04,mobil,Kacang Ori,6,6,0
+2026-07-04,mobil,Kacng Merah,5,4,1
+2026-07-04,mobil,Strawberry,5,3,2
+2026-07-04,mobil,Sosis Keju,4,4,0
+2026-07-04,mobil,Donat Mesis Coklat,2,2,0
+04/07/2026,mobil,DONAT MESIS RAINBOW,6,5,1
+2026-07-04,mobil, Slice Sisir Keju ,2,2,0
+2026-07-05,toko,Abon Saos Tomat,4,2,2
+2026-07-05,toko,Coklat,10,8,2
+2026-07-05,toko,coklat keju,12,9,3
+2026-07-05,toko,Kacang Coklat,7,6,1
+2026-07-05,toko,Kacang Merah,5,2,3
+2026-07-05,Toko,Strawberry,5,3,2
+2026-07-05,toko,Cream Susu Dancow,5,3,1
+2026-07-05,toko,Cream Mocca,3,1,2
+2026-07-05,TOKO,BURGER DAGING,3,1,2
+2026-07-05,tk,Roti Gembong,2,2,0
+2026-07-05,mobil,Abon Saos Tomat,5,4,1
+2026-07-05,mobil,Coklat,9,8,1
+2026-07-05,mobil,Coklat Keju,9,8,1
+2026-07-05,mobil,Kacang Coklat,19,16,3
+2026-07-05,mobil,kacang merah,6,4,2
+2026-07-05,mobil,Nanas,5,3,2
+2026-07-05,mobil,Blueberry,3,1,2
+2026-07-05,mobil,Strawberry,8,8,0
+2026-07-05,mobil,Cream Susu Dancow,6,3,3
+2026-07-05,mobil, Cream Mocca ,3,3,0
+2026-07-05,mobil, Burger Daging ,3,1,2
+2026-07-05,mobil,Roti Gembong,3,1,2
+2026-07-06,toko,Abon Saos Tomat,11,8,3
+2026-07-06,toko,Boy,10,9,1
+2026-07-06,toko,Coklat,11,10,1
+2026-07-06,toko,Coklat Keju,25,23,2
+2026-07-06,TOKO,Kacang Keju,9,7,2
+2026-07-06,toko,Kacang Coklat,15,13,2
+06/07/2026,toko,Kacang Ori,8,7,1
+2026-07-06,Toko,Durian,5,4,1
+2026-07-06,toko,Blueberry,5,2,3
+2026-07-06,toko,Sosis Keju,4,4,0
+2026-07-06,toko,CumCum Fla,6,3,3
+2026-07-06,toko,Donat Mesis Coklat,5,3,2
+2026-07-06,toko,Slice Sisir Keju,8,5,3
+2026-07-06,toko,Slice Sisir Mesis Cokelat,10,9,1
+2026-07-06,toko,Roti Gembong,6,5,1
+2026-07-06,mobil,Abon Saos Tomat,15,13,2
+2026-07-06,mobil,Boy,12,12,0
+2026-07-06,mobil,Coklat,29,27,2
+2026-07-06,mobil,Coklat Keju,37,36,1
+2026-07-06,mobil,Kacang Keju,21,18,3
+2026-07-06,mobil,Kacang Coklat,34,32,2
+2026-07-06,mobil,Kacang Ori,6,6,0
+2026-07-06,mobil,Durian,10,10,0
+2026-07-06,mobil,BLUEBERRY,12,12,0
+2026-07-06,mobil,Sosis Keju,19,16,3
+2026-07-06,mobil,CumCum Fla,20,18,2
+2026-07-06,mobil,Donat Mesis Coklat,15,15,0
+2026-07-06,mobil,Slice Sisir Keju,15,15,0
+2026-07-06,mobil,Slice Sisir Mesis Coklat,20,19,1
+2026-07-06,mobil,Roti Gembong,10,10,0
+2026-07-07,toko,Boy,3,2,1
+2026-07-07,toko,Coklat,9,6,3
+2026-07-07,toko,Coklat Keju,6,5,1
+2026-07-07,toko,Kacang  Keju,6,3,3
+2026-07-07,toko ,Kacang Coklat,17,16,1
+2026-07-07,toko,Kacang Ori,6,5,1
+2026-07-07,toko,Kacang Hijau,5,5,0
+2026-07-07,toko,Srikaya,3,1,2
+2026-07-07,toko,CumCum Fla,4,2,2
+2026-07-07,toko,Slice Sisir Keju,12,9,3
+2026-07-07,toko,Slice Sisir Mesis Cokelat,8,6,2
+2026-07-07,tk,Slice Sisir Cokju,4,3,1
+2026-07-07,toko,ROTI GORENG AYAMSUIR,6,4,2
+2026-07-07,toko,Roll Abon Sapi Mayo,5,2,3
+2026-07-07,toko,Roti Gembong,6,5,1
+2026-07-07,mobil,Boy,12,12,0
+2026-07-07,mobil,Coklat,22,20,2
+2026-07-07,mobil,Coklat Keju,19,17,2
+2026-07-07,mobil,Kacang Keju,9,7,2
+2026-07-07,mobil,Kacang Coklat,27,24,3
+2026-07-07,mobil,Kacang Ori,17,15,2
+2026-07-07,mobil,Kacang Hijau,16,15,1
+2026-07-07,mobil,Srikaya,6,4,2
+2026-07-07,mobil,CumCum Fla,8,6,2
+2026-07-07,mobil,Slice Sisir Keju,10,8,2
+2026-07-07,mobil,Slice Sisir Mesis Coklat,20,18,2
+2026-07-07,mobil,Slice Sisir Cokju,16,13,3
+2026-07-07,mobil,Roti Goreng Ayamsuir,21,19,2
+2026-07-07,mobil,Roll Abon Sapi Mayo,7,7,0
+2026-07-07,mobil,Roti Gembong,7,7,0
+2026-07-08,TOKO,Butter Mesis,6,3,3
+2026-07-08,toko,Coklat,18,18,0
+2026-07-08,toko,Coklat Keju,23,21,2
+2026-07-08,toko,Kacang Keju,12,9,3
+2026-07-08,toko,Kacang Coklat,18,16,2
+2026-07-08,toko ,Kacang Hijau,7,6,1
+2026-07-08,Toko, Nanas ,13,12,1
+2026-07-08,tk,Srikaya,6,5,1
+2026-07-08,toko,Kelapa,8,7,1
+2026-07-08,toko,Cream Susu Dancow,9,8,1
+2026-07-08,toko,Sosis Keju,7,6,1
+2026-07-08,toko,Donat Mesis Rainbow,8,7,1
+2026-07-08,toko,Slice Sisir Keju,7,5,2
+2026-07-08,toko,Roti Goreng Ayamsuir,6,6,0
+2026-07-08,toko,Roll Abon Sapi Mayo,7,5,2
+2026-07-08,Mobil,Butter Mesis,13,10,3
+2026-07-08,mobil,Cokelat,43,41,2
+2026-07-08,mobil,Coklat Keju,40,38,2
+2026-07-08,mobil,Kacang Keju,23,21,2
+08/07/2026,mobil,Kacang Coklat,41,38,3
+2026-07-08,mobil,Kacang  Hijau,18,15,3
+2026-07-08,mobil,Nanas,24,22,2
+2026-07-08,mobil,Srikaya,24,22,2
+08/07/2026,mobil,kelapa,23,21,2
+2026-07-08,mobil,cream susu dancow,19,18,1
+2026-07-08,mobil,Sosis Keju,8,8,0
+2026-07-08,mobil,Donat Mesis Rainbow,32,30,2
+2026-07-08,mobil,Slice Sisir Keju,36,35,1
+2026-07-08,mobil,Roti Goreng Ayamsuir,21,18,3
+2026-07-08,mobil,Roll Abon Sapi Mayo,8,5,3
+2026-07-09,toko,Butter Mesis,4,3,1
+2026-07-09,toko ,Coklat,17,17,0
+2026-07-09,toko,Coklat Keju,11,11,0
+2026-07-09,toko,Kacang  Keju,9,6,3
+09/07/2026,toko,Kacang Coklat,13,13,0
+2026-07-09,toko,Kacang Hijau,7,5,2
+2026-07-09,toko,Kacang Merah,14,11,3
+09/07/2026,toko,Nanas,9,7,2
+2026-07-09,toko,Durian,9,7,2
+2026-07-09,toko,Blueberry,8,5,3
+2026-07-09,toko,Strawberry,8,8,0
+2026-07-09,toko,Srikaya,6,5,1
+2026-07-09,toko,Donat Mesis Rainbow,3,2,1
+2026-07-09,tk,Donat Keju,6,6,0
+2026-07-09,toko,Slice Sisir Mesis Coklat,7,4,3
+2026-07-09,TOKO,Roti Goreng Ayamsuir,4,3,1
+2026-07-09,mobil,Butter Mesis,10,8,2
+2026-07-09,MOBIL,Coklat,39,37,2
+2026-07-09,mobil,Coklat Keju,33,30,3
+2026-07-09,mobil,Kacang Keju,16,14,2
+2026-07-09,mobil,Kacang Coklat,38,37,1
+2026-07-09,mobil,Kacang Hijau,14,12,2
+09/07/2026,mobil,Kacang Merah,25,22,3
+2026-07-09,mobil,Nanas,11,9,2
+2026-07-09,mobil,Durian,17,15,2
+2026-07-09,mobil,Blueberry,12,9,3
+2026-07-09,mobil,Strawberry,10,9,1
+2026-07-09,mobil,Srikaya,8,8,0
+2026-07-09,mobil,Donat Mesis Rainbow,13,10,3
+2026-07-09,mobil,Donat Keju,19,17,2
+2026-07-09,mobil,Slice Sisir Mesis Coklat,10,9,1
+2026-07-09,mobil,Roti Goreng Ayamsuir,12,10,2
+2026-07-10,toko,Boy,6,4,2
+2026-07-10,toko,Coklat,18,18,0
+2026-07-10,TOKO,Coklat Keju,14,11,3
+2026-07-10,toko,Keju Susu,2,2,0
+2026-07-10,Toko,Kacang Keju,6,4,2
+2026-07-10,toko ,Kacang Coklat,12,9,3
+2026-07-10,toko,Kacang Ori,10,7,3
+2026-07-10,toko,Kacang Merah,7,5,2
+2026-07-10,toko,Nanas,9,6,3
+2026-07-10,toko,Durian,15,15,0
+2026-07-10,toko,Donat Mesis Coklat,8,7,1
+2026-07-10,toko,Slice Sisir Keju,7,5,2
+2026-07-10,toko,Slice Sisir Gula,5,5,0
+2026-07-10,toko,Roti Goreng Ayamsuir,12,9,3
+2026-07-10,toko,Burger Daging,3,2,1
+2026-07-10,mobil,Boy,11,10,1
+10/07/2026,mobil,coklat,38,37,1
+2026-07-10,mobil,Coklat Keju,31,28,3
+2026-07-10,mobil,Keju Susu,16,13,3
+2026-07-10,mobil, Kacang Keju ,15,13,2
+2026-07-10,mobil,KACANGCOKLAT,30,29,1
+2026-07-10,mobl,Kacang Ori,25,23,2
+2026-07-10,mobil,Kacang Merah,12,10,2
+2026-07-10,mobil,Nanas,22,21,1
+10/07/2026,mobil,durian,28,27,1
+2026-07-10,mobil,Donat Mesis Coklat,11,10,1
+2026-07-10,mobil,Slice Sisir Keju,15,12,3
+2026-07-10,Mobil,SLICESISIR GULA,8,5,3
+2026-07-10,mobl,ROTI GORENG AYAMSUIR,12,12,0
+2026-07-10,mobil,Roll Abon Sapi Mayo,14,12,2
+2026-07-10,mobil,Burger Daging,6,3,3
+2026-07-11,toko,Abon Saos Tmat,4,1,3
+11/07/2026,toko,Boy,3,1,2
+2026-07-11,toko,Coklat Keju,5,4,1
+2026-07-11,Toko,Keju Susu,3,2,1
+2026-07-11,toko,Kacang  Keju,3,2,1
+2026-07-11,tk,kacang coklat,6,4,2
+2026-07-11,toko,Kacang Merah,3,2,1
+2026-07-11,toko,Srikaya,5,4,1
+2026-07-11,toko,Kelapa,5,2,3
+2026-07-11,toko,Sosis Keju,5,2,3
+2026-07-11,toko,Donat Mesis Coklat,4,2,2
+2026-07-11,Toko,Slice  Sisir  Cokju,6,5,1
+2026-07-11,toko,Roti Goreng Ayamsuir,7,5,2
+2026-07-11,mobil,Abon Saos Tomat,4,3,1
+11/07/2026,mobil,Boy,4,2,2
+2026-07-11,mobil,Coklat,7,5,2
+2026-07-11,mobil,Cokelat Keju,4,3,1
+2026-07-11,mobl,Keju Susu,4,3,1
+2026-07-11,mobil, Kacang Keju ,6,4,2
+2026-07-11,mobl,Kacang Coklat,11,9,2
+2026-07-11,mobil,Kacang Merah,3,3,0
+2026-07-11,mobil,Srikaya,5,5,0
+2026-07-11,mobil, Kelapa ,2,1,1
+2026-07-11,mobil ,Sosis Keju,4,2,2
+2026-07-11,mobil,Donat Mesis Coklat,2,1,1
+2026-07-11,mobil,Slice Sisir Mesis Coklat,3,1,2
+2026-07-11,mobil,Slice Sisir Cokju,4,3,1
+2026-07-11,mobil,Roti Goreng Ayamsuir,9,8,1
+2026-07-12,toko,Coklat,11,11,0
+2026-07-12,toko,Cokelat Keju,7,7,0
+2026-07-12,toko,Kacang Coklat,10,7,3
+2026-07-12,toko,Kacang Hijau,9,6,3
+2026-07-12,toko,Donat Mesis Rainbow,3,1,2
+2026-07-12,toko,Vanilla Oreo,9,6,3
+2026-07-12,toko,Roll Abon Sapi Mayo,3,1,2
+12/07/2026,toko,Burger Daging,6,4,2
+2026-07-12,mobil,Coklat,9,6,3
+2026-07-12,mobil,Coklat Keju,9,6,3
+2026-07-12,mobil,Kacang Coklat,12,9,3
+2026-07-12,mobil,Kacang Hijau,8,8,0
+2026-07-12,mobil,Donat Mesis Rainbow,6,4,2
+12/07/2026,mobil,Vanilla Oreo,7,4,3
+2026-07-12,mobil,Roll Abon Sapi Mayo,5,4,1
+2026-07-12,MOBIL,Burger Daging,8,6,2
+2026-07-14,toko,Abon Saos Tomat,4,4,0
+2026-07-14,toko,Boy,9,7,2
+2026-07-14,toko,Coklat,10,7,3
+2026-07-14,toko,Coklat Keju,5,4,1
+2026-07-14,toko,Kacang Coklat,14,14,0
+2026-07-14,toko,Kacang Hijau,12,10,2
+2026-07-14,toko,Kaang Merah,9,6,3
+2026-07-14,toko,Durian,9,6,3
+2026-07-14,toko,Blueberry,7,4,3
+2026-07-14,toko,Cream Mocca,10,7,3
+2026-07-14,TOKO,CumCum Fla,6,4,2
+2026-07-14,toko ,Donat Mesis Coklat,7,4,3
+14/07/2026,toko,Donat Mesis Rainbow,8,8,0
+2026-07-14,Toko,Slice Sisir Mesis Cokelat,6,5,1
+2026-07-14,Toko,Slice Sisir Gula,7,4,3
+2026-07-14,toko,Slice Sisir Cokju,7,4,3
+2026-07-14,toko,Roti Goreng Ayamsuir,9,8,1
+2026-07-14,toko,Vanilla Oreo,4,3,1
+2026-07-14,toko,Roti Gembong,1,1,0
+2026-07-14,mobil,Abon Saos Tomat,9,7,2
+2026-07-14,mobil,Boy,20,17,3
+2026-07-14,mobil,Coklat,32,31,1
+14/07/2026,mobil,Coklat Keju,26,26,0
+2026-07-14,mobil,Kacang Coklat,32,30,2
+2026-07-14,mobil,Kacang Hijau,14,12,2
+2026-07-14,mobil,Kacang  Merah,14,13,1
+2026-07-14,mobil,durian,8,6,2
+14/07/2026,mobil,Blueberry,11,9,2
+2026-07-14,mobil, Cream Mocca ,8,7,1
+2026-07-14,mobil,CumCum Fla,11,9,2
+2026-07-14,mobil,donat mesis coklat,9,7,2
+2026-07-14,mobil,Donat Mesis Rainbow,12,10,2
+2026-07-14,mobil,Slice Sisir Mesis Coklat,10,9,1
+2026-07-14,mobil,Slice Sisir Gula,7,6,1
+2026-07-14,mobil,slice sisir cokju,13,10,3
+2026-07-14,mobil,Roti Goreng Ayamsuir,16,13,3
+2026-07-14,mobil,Vanilla Oreo,7,4,3
+2026-07-14,MOBIL,Roti Gembong,6,3,3
+2026-07-15,toko,Abon Saos Tomat,5,4,1
+2026-07-15,toko,Boy,6,4,2
+15/07/2026,toko,Butter Mesis,5,4,1
+2026-07-15,toko,Coklat,10,9,1
+2026-07-15,toko,Coklat Keju,16,14,2
+2026-07-15,toko,Kacang Coklat,9,6,3
+2026-07-15,toko,Nanas,8,7,1
+2026-07-15,toko,Blueberry,8,6,2
+2026-07-15,toko,CREAM MOCCA,4,2,2
+2026-07-15,toko ,Slice Sisir Mesis Coklat,9,7,2
+2026-07-15,toko,Slice Sisir Cokju,3,3,0
+2026-07-15,TOKO,Vanilla Oreo,3,2,1
+2026-07-15,toko,Roll Abon Sapi Mayo,5,2,3
+2026-07-15,mobil,Abon Saos Tomat,18,17,1
+2026-07-15,mobil,Boy,8,7,1
+2026-07-15,mobil ,Butter Mesis,19,18,1
+2026-07-15,mobil,Coklat,24,22,2
+2026-07-15,MOBIL,Coklat Keju,30,29,1
+2026-07-15,mobil,Kacang  Coklat,30,27,3
+2026-07-15,mobil,Nanas,11,9,2
+15/07/2026,mobil,Bluberry,16,14,2
+2026-07-15,mobil,Cream Mocca,21,19,2
+2026-07-15,mobil,Slice Sisir Mesis Coklat,13,13,0
+2026-07-15,Mobil,Slice Sisir Cokju,13,10,3
+2026-07-15,mobil,vanilla oreo,11,8,3
+2026-07-15,mobil,roll abon sapi mayo,4,3,1
+2026-07-16,tk,Abon Saos Tomat,8,7,1
+2026-07-16,toko,Boy,8,7,1
+2026-07-16,toko,Butter Mesis,12,9,3
+2026-07-16,toko,Coklat,10,8,2
+2026-07-16,toko ,Coklat Keju,10,8,2
+2026-07-16,toko,Keju Susu,9,8,1
+2026-07-16,toko,KACANG COKLAT,13,12,1
+2026-07-16,toko,Durian,11,11,0
+2026-07-16,toko,Blueberry,4,3,1
+2026-07-16,tk,Strawberry,5,4,1
+2026-07-16,toko,Cream Susu Dancow,3,2,1
+2026-07-16,toko,Sosis Keju,10,9,1
+2026-07-16,tk,CumCum Fla,8,8,0
+2026-07-16,toko,Donat Mesis Coklat,13,11,2
+2026-07-16,toko,Slice Sisir Keju,1,1,0
+2026-07-16,toko,Vanilla Oreo,8,7,1
+2026-07-16,toko,Burger Daging,6,4,2
+2026-07-16,mobil,Abon Saos Tomat,13,10,3
+2026-07-16,mobil,Boy,11,9,2
+2026-07-16,mobil,Butter Mesis,15,13,2
+2026-07-16,Mobil,Coklat,30,28,2
+2026-07-16,mobil,Coklat Keju,38,36,2
+2026-07-16,mobil,Keju Susu,15,15,0
+2026-07-16,mobil,Kacang Coklat,32,31,1
+2026-07-16,mobil,Durian,7,7,0
+2026-07-16,mobil,BLUEBERRY,12,11,1
+2026-07-16,mobil,Strawberry,21,19,2
+2026-07-16,mobil,Cream Susu Dancow,8,8,0
+2026-07-16,mobil,Sosis Keju,23,22,1
+2026-07-16,mobil,CUMCUM FLA,17,15,2
+2026-07-16,mobil,Donat Mesis Coklat,15,12,3
+2026-07-16,MOBIL,Slice Sisir Keju,15,12,3
+2026-07-16,MOBIL,Vanilla Oreo,15,14,1
+2026-07-16,mobil,Burger Daging,12,12,0
+2026-07-17,toko,Abon Saos Tomat,6,3,3
+2026-07-17,toko,Coklat,14,13,1
+2026-07-17,toko,Cokelat Keju,13,11,2
+2026-07-17,toko,Keju Susu,3,3,0
+2026-07-17,toko,Kacang Coklat,26,23,3
+2026-07-17,toko,KACANG HIJAU,6,4,2
+2026-07-17,toko, Kacang Merah ,4,2,2
+17/07/2026,tk,Cream Susu Dancow,3,2,1
+2026-07-17,toko,Sosis Keju,7,5,2
+2026-07-17,Toko,Donat Mesis Coklat,8,5,3
+2026-07-17,toko,Donat Mesis Rainbow,10,7,3
+2026-07-17,toko,Donat Keju,10,8,2
+2026-07-17,toko,slice sisir cokju,13,12,1
+2026-07-17,toko,Roti Goreng Ayamsuir,11,10,1
+2026-07-17,toko,Roll Abon Sapi Mayo,4,2,2
+2026-07-17,mobil,Abon Saos Tomat,19,17,2
+2026-07-17,mobil,Coklat,38,35,3
+2026-07-17,mobil,Coklat Keju,37,37,0
+2026-07-17,mobil,Keju Susu,20,18,2
+2026-07-17,mobil,Kacang Coklat,45,43,2
+2026-07-17,mobil,Kacang Hijau,26,25,1
+2026-07-17,mobil,Kacang Merah,18,18,0
+2026-07-17,mobil,Cream Susu Dancow,12,9,3
+2026-07-17,mobil,Sosis Keju,12,10,2
+2026-07-17,mobil,Donat Mesis Coklat,23,22,1
+2026-07-17,mobil,Donat Mesis Rainbow,18,18,0
+2026-07-17,mobil,Donat Keju,20,19,1
+2026-07-17,mobil,Slice Sisir Cokju,18,17,1
+2026-07-17,mobil,Roti Goreng Ayamsuir,18,15,3
+2026-07-17,mobil,Roll Abon Sapi Mayo,11,9,2
+2026-07-18,toko,Boy,3,2,1
+2026-07-18,toko,Coklat,7,5,2
+18/07/2026,toko,Coklat Keju,14,13,1
+2026-07-18,toko,Kacang Coklat,8,8,0
+2026-07-18,toko,Kacang Hijau,2,1,1
+2026-07-18,toko,Kacang Merah,5,4,1
+2026-07-18,toko,Durian,3,1,2
+2026-07-18,toko,Srikaya,9,7,2
+2026-07-18,toko,Kelapa,4,4,0
+2026-07-18,toko,cream susu dancow,7,5,2
+2026-07-18,toko,Slice Sisir Gula,1,1,0
+18/07/2026,toko,Roti Goreng Ayamsuir,9,7,2
+2026-07-18,toko,Burger Daging,4,1,3
+2026-07-18,mobil,Boy,7,4,3
+2026-07-18,mobil,Coklat,13,11,2
+2026-07-18,mobil,Coklat Keju,20,17,3
+2026-07-18,mobil,Kacang Coklat,17,16,1
+2026-07-18,mobil,Kacang Hijau,7,6,1
+2026-07-18,MOBIL,Kacang Merah,9,7,2
+2026-07-18,mobil,Durian,9,7,2
+2026-07-18,mobil,Srikaya,8,5,3
+2026-07-18,mobil,Kelapa,8,6,2
+2026-07-18,mobil,CREAM SUSU DANCOW,4,3,1
+2026-07-18,mobil,Slice Sisir Gula,4,3,1
+2026-07-18,mobil,Roti Goreng Ayamsuir,7,7,0
+2026-07-18,mobil,Burger  Daging,2,2,0
+2026-07-19,toko,Abon Saos Tomat,4,3,1
+2026-07-19,toko,Coklat,1,1,0
+2026-07-19,toko,Coklat Keju,5,2,3
+2026-07-19,toko,Keju Susu,3,1,2
+2026-07-19,toko,Kacang Coklat,7,4,3
+2026-07-19,tk,Kacang Ori,5,2,3
+2026-07-19,toko,Durian,2,2,0
+2026-07-19,toko,Srikaya,1,1,0
+2026-07-19,toko,Cream Susu Dancow,3,2,1
+2026-07-19,toko,Slice Sisir Keju,4,1,3
+2026-07-19,mobil,Abon Saos Tomat,7,4,3
+2026-07-19,Mobil,Coklat,6,5,1
+2026-07-19,MOBIL,Coklat Keju,12,11,1
+2026-07-19,mobil,Keju Susu,6,5,1
+2026-07-19,mobil,Kacang Coklat,10,10,0
+2026-07-19,mobil,Kacang Ori,6,3,3
+2026-07-19,mobil,Durian,8,5,3
+2026-07-19,mobil,Srikaya,5,2,3
+2026-07-19,Mobil,Cream Susu Dancow,3,3,0
+2026-07-19,mobil,Slice Sisir Keju,5,3,2
+2026-07-19,mobil, Roti Gembong ,3,1,2
+2026-07-20,toko,abon saos tomat,8,7,1
+2026-07-20,toko,COKLAT,18,15,3
+2026-07-20,toko,Coklat Keju,20,19,1
+2026-07-20,TOKO,Kacang Coklat,10,10,0
+20/07/2026,toko,Kacang Merah,7,6,1
+2026-07-20,toko,Nanas,9,7,2
+2026-07-20,toko,Srikaya,9,7,2
+2026-07-20,tk,Donat Mesis Rainbow,8,6,2
+2026-07-20,toko,Slice Sisir Mesis Coklat,14,13,1
+2026-07-20,toko ,Roti Goreng Ayamsuir,7,4,3
+2026-07-20,toko,Roll Abon Sapi Mayo,6,3,3
+2026-07-20,mobil,Abon Saos Tomat,22,20,2
+2026-07-20,mobil,Coklat,42,39,3
+2026-07-20,mobil,coklat keju,37,36,1
+2026-07-20,Mobil,Kacang Cokelat,29,26,3
+2026-07-20,mobil,Kacang  Merah,22,22,0
+2026-07-20,mobil,Nanas,29,28,1
+2026-07-20,mobil,Srikaya,16,13,3
+2026-07-20,mobil,Donat Mesis Rainbow,21,19,2
+2026-07-20,mobil,Slice Sisir Mesis Coklat,27,25,2
+2026-07-20,mobil,Roti Goreng Ayamsuir,18,16,2
+2026-07-20,mobil,Roll Abon Sapi Mayo,11,8,3
+21/07/2026,toko,Butter Mesis,12,9,3
+2026-07-21,Toko,Coklat,10,10,0
+2026-07-21,toko,Coklat Keju,14,13,1
+2026-07-21,toko,Kacang Keju,6,5,1
+2026-07-21,toko,KACANG COKLAT,9,7,2
+2026-07-21,toko,Durian,9,6,3
+2026-07-21,toko, Blueberry ,6,4,2
+2026-07-21,toko,Srikaya,4,3,1
+2026-07-21,tk, Kelapa ,9,7,2
+2026-07-21,toko,Cream Susu Dancow,7,5,2
+2026-07-21,toko,Sosis Keju,5,5,0
+2026-07-21,toko,Donat Mesis Rainbow,3,3,0
+2026-07-21,toko,Slice Sisir Keju,8,7,1
+2026-07-21,toko,Slice Sisir Cokju,8,6,2
+2026-07-21,MOBIL,Butter Mesis,20,20,0
+2026-07-21,Mobil,Coklat,26,25,1
+2026-07-21,mobil,Coklat Keju,26,23,3
+2026-07-21,mobil,Kacang Keju,17,14,3
+2026-07-21,mobil,Kacang Coklat,18,17,1
+2026-07-21,mobil,Durian,19,18,1
+2026-07-21,mobil,Blueberry,9,7,2
+2026-07-21,MOBIL,Srikaya,7,4,3
+2026-07-21,mobil, Kelapa ,21,19,2
+2026-07-21,mobil,Cream Susu Dancow,14,14,0
+2026-07-21,mobil, Sosis Keju ,14,12,2
+2026-07-21,mobl,Donat Mesis Rainbow,7,6,1
+2026-07-21,mobil,SLICE SISIR KEJU,14,12,2
+2026-07-21,mobil,Slice Sisir Cokju,12,11,1
+22/07/2026,toko, Abon Saos Tomat ,5,4,1
+2026-07-22,toko,Coklat,14,14,0
+22/07/2026,TOKO,Coklat Keju,21,18,3
+22/07/2026,toko, Kacang Coklat ,15,14,1
+2026-07-22,toko,Kacang Hijau,7,7,0
+2026-07-22,toko,Nanas,7,6,1
+2026-07-22,toko,Durian,6,5,1
+2026-07-22,toko,Sosis Keju,6,4,2
+2026-07-22,toko,CumCum Fla,11,8,3
+2026-07-22,toko,Donat Keju,5,2,3
+2026-07-22,toko,Slice Sisir Mesis Coklat,7,7,0
+2026-07-22,mobil,Abon Saos Tomat,14,12,2
+2026-07-22,mobil,Coklat,18,18,0
+2026-07-22,mobil,Coklat Keju,24,23,1
+2026-07-22,mobil,Kacang Coklat,26,24,2
+2026-07-22,mobil,Kacang Hijau,9,9,0
+2026-07-22,mobil,Nanas,14,11,3
+2026-07-22,mobil,Durian,6,4,2
+2026-07-22,mobil,Sosis Keju,8,6,2
+2026-07-22,mobil,CumCum Fla,7,7,0
+2026-07-22,mobil, Donat Keju ,8,5,3
+2026-07-22,mobil, Slice Sisir Mesis Coklat ,17,15,2
+2026-07-23,toko, Coklat ,18,17,1
+2026-07-23,toko ,Cokelat Keju,22,19,3
+2026-07-23,toko,Keju Susu,11,11,0
+23/07/2026,toko,Kacang Keju,7,6,1
+2026-07-23,toko,Kacang Coklat,14,14,0
+2026-07-23,toko,Kacang  Ori,7,4,3
+2026-07-23,toko,Kacang  Merah,8,7,1
+2026-07-23,toko,Nanas,4,4,0
+2026-07-23,toko,Srikaya,11,9,2
+23/07/2026,toko,CREAM SUSU DANCOW,13,11,2
+2026-07-23,toko,Donat Mesis Rainbow,10,9,1
+2026-07-23,toko,Donat Keju,5,2,3
+2026-07-23,toko,Slice Sisir Keju,10,7,3
+2026-07-23,toko,Slice Sisir Mesis Coklat,8,7,1
+2026-07-23,toko,Vanila Oreo,6,5,1
+2026-07-23,mobil,Coklat,21,18,3
+2026-07-23,mobil,Coklat Keju,22,20,2
+2026-07-23,mobil,Keju Susu,16,14,2
+2026-07-23,mobil ,Kacang Keju,12,10,2
+2026-07-23,mobil,Kacang Coklat,33,30,3
+2026-07-23,Mobil,Kacang Ori,6,4,2
+2026-07-23,mobil,Kacang Merah,12,9,3
+2026-07-23,mobil,Nanas,8,7,1
+2026-07-23,mobil,Srikaya,12,11,1
+2026-07-23,mobil,Cream Susu Dancow,11,9,2
+2026-07-23,mobil,Donat Mesis Rainbow,11,10,1
+2026-07-23,mobl,Donat Keju,13,12,1
+2026-07-23,mobil,Slice Sisir Keju,16,15,1
+2026-07-23,mobil,Slice  Sisir  Mesis  Coklat,13,11,2
+2026-07-23,mobil,Vanilla Oreo,16,13,3
+2026-07-24,tk,Abon Saos Tomat,6,5,1
+2026-07-24,toko,Boy,4,2,2
+2026-07-24,toko,Butter Mesis,9,5,3
+2026-07-24,toko,Coklat,12,12,0
+24/07/2026,toko,Coklat Keju,13,11,2
+2026-07-24,toko,Keju Susu,21,18,3
+2026-07-24,toko,Kacang Keju,6,3,3
+2026-07-24,toko,Kacang Coklat,7,5,2
+2026-07-24,toko,Kacang Hijau,4,4,0
+2026-07-24,toko,Durian,11,9,2
+2026-07-24,toko,CumCum Fla,2,2,0
+2026-07-24,toko,Donat Mesis Rainbow,5,3,2
+2026-07-24,toko,Slice Sisir Keju,4,4,0
+2026-07-24,toko,slice sisir mesis coklat,2,2,0
+2026-07-24,toko,Slice Sisir Gula,8,7,1
+2026-07-24,toko,Roti Goreng Ayamsuir,7,7,0
+2026-07-24,mobil,Abon Saos Tomat,11,11,0
+2026-07-24,mobil,Boy,13,11,2
+2026-07-24,mobil, Butter Mesis ,10,8,2
+2026-07-24,mobil,Coklat,43,43,0
+2026-07-24,mobil,Coklat Keju,26,25,1
+2026-07-24,mobil,keju susu,16,13,3
+24/07/2026,mobl,Kacang Keju,32,30,2
+24/07/2026,mobil,Kacang Coklat,19,18,1
+2026-07-24,mobil,Kacang Hijau,16,15,1
+2026-07-24,mobil,Durian,13,12,1
+2026-07-24,mobil,Cream Susu Dancow,4,4,0
+2026-07-24,MOBIL,CumCum Fla,10,9,1
+2026-07-24,mobil,Donat Mesis Rainbow,20,17,3
+2026-07-24,mobil,Slice Sisir Keju,9,9,0
+2026-07-24,mobil,Slice Sisir Mesis Coklat,16,13,3
+2026-07-24,mobil,Slice Sisir Gula,11,9,2
+2026-07-24,mobil,Roti Goreng Ayamsuir,12,11,1
+2026-07-25,toko,Boy,3,2,1
+2026-07-25,toko,Coklat,3,2,1
+2026-07-25,toko,Coklat Keju,11,8,3
+2026-07-25,toko,Kacang Coklat,4,3,1
+2026-07-25,toko,Kacang Ori,4,1,3
+2026-07-25,toko ,Kacang Hijau,4,1,3
+2026-07-25,TOKO,Kacang Merah,6,4,2
+2026-07-25,toko,Nanas,5,2,3
+2026-07-25,toko, Blueberry ,8,6,2
+2026-07-25,toko ,DONAT KEJU,3,3,0
+2026-07-25,toko,Vanilla Oreo,5,3,2
+2026-07-25,Toko,Roti Gembong,5,3,2
+2026-07-25,mobil ,Boy,6,3,3
+2026-07-25,mobil,Coklat,6,5,1
+2026-07-25,mobil,Coklat Keju,13,12,1
+2026-07-25,mobil,KACANG COKELAT,7,5,2
+2026-07-25,mobil,Kacang Ori,4,2,2
+2026-07-25,mobil,Kacang Hijau,5,2,3
+2026-07-25,mobil,Kacang  Merah,11,9,2
+2026-07-25,mobil,Nanas,3,1,2
+2026-07-25,mobil,Blueberry,4,3,1
+2026-07-25,mobil,Donat Keju,6,4,2
+2026-07-25,mobil,Vanilla Oreo,8,8,0
+2026-07-25,mobil,Roti Gembong,3,3,0
+2026-07-26,toko,Abon Saos Tomat,8,5,3
+2026-07-26,toko,Coklat,5,4,1
+2026-07-26,toko,Coklat Keju,7,5,2
+2026-07-26,toko,Kacang Keju,5,3,2
+2026-07-26,toko,Kacang Coklat,15,13,2
+2026-07-26,toko,Nanas,10,10,0
+2026-07-26,toko, Cream Susu Dancow ,3,1,2
+2026-07-26,toko,Cream Mocca,5,3,2
+2026-07-26,toko,Sosis Keju,8,8,0
+26/07/2026,toko,Donat Mesis Cokelat,4,3,1
+2026-07-26,toko,Slice Sisir Keju,9,8,1
+2026-07-26,toko,Roti Goreng Ayamsuir,8,5,3
+2026-07-26,tk,Burger Daging,5,4,1
+2026-07-26,toko,Roti Gembong,1,1,0
+2026-07-26,mobil,Abon Saos Tomat,4,4,0
+2026-07-26,mobil,Coklat,14,13,1
+2026-07-26,mobil,Coklat Keju,13,12,1
+26/07/2026,mobil,Kacang Keju,7,5,2
+2026-07-26,MOBIL,Kacang Coklat,15,12,3
+2026-07-26,mobil, Nanas ,9,6,3
+2026-07-26,mobil,Cream Susu Dancow,6,4,2
+2026-07-26,mobil,Cream Mocca,5,3,2
+26/07/2026,MOBIL,Sosis Keju,8,5,3
+2026-07-26,MOBIL,Donat Mesis Coklat,5,5,0
+2026-07-26,mobil,Slice Sisir Keju,7,5,2
+2026-07-26,mobil,Roti Goreng Ayamsuir,7,5,2
+2026-07-26,mobil,Burger Daging,3,1,2
+2026-07-26,mobil,Roti Gembong,9,7,2
+2026-07-27,toko ,Abon Saos Tomat,5,2,3
+2026-07-27,toko,Butter Mesis,10,8,2
+2026-07-27,toko,Coklat,15,15,0
+2026-07-27,tk,Coklat Keju,14,13,1
+2026-07-27,toko,Keju Susu,7,4,3
+2026-07-27,toko,kacang keju,5,5,0
+2026-07-27,toko,Kacang Coklat,12,10,2
+2026-07-27,tk,Kacang Ori,7,5,2
+2026-07-27,toko,Blueberry,9,7,2
+2026-07-27,toko,Kelapa,6,6,0
+2026-07-27,toko,Donat Keju,7,5,2
+2026-07-27,toko,Slice Sisir Mesis Coklat,7,7,0
+2026-07-27,tk,Roti Gembong,6,3,3
+2026-07-27,mobil,Abon Saos Tomat,15,13,2
+2026-07-27,mobil,Butter Mesis,12,9,3
+2026-07-27,mobil,Coklat,24,22,2
+2026-07-27,mobil,Coklat Keju,17,17,0
+2026-07-27,mobil,Keju Susu,6,5,1
+2026-07-27,mobil,Kacang Keju,7,5,2
+2026-07-27,mobil,Kacang Cokelat,20,20,0
+2026-07-27,mobil,Kacang Ori,14,13,1
+2026-07-27,mobil,blueberry,12,10,2
+2026-07-27,mobil,Kelapa,17,15,1
+2026-07-27,mobil,Donat  Keju,7,6,1
+2026-07-27,mobil,Slice Sisir Mesis Coklat,8,6,2
+2026-07-28,toko,Boy,3,2,1
+2026-07-28,toko,Butter Mesis,9,9,0
+2026-07-28,Toko,Coklat,20,18,2
+2026-07-28,toko,Coklat Keju,19,17,2
+2026-07-28,toko,Kacang Keju,8,7,1
+2026-07-28,toko,Kacang Coklat,16,16,0
+2026-07-28,toko,Kacang Merah,11,9,2
+2026-07-28,toko,Durian,7,5,2
+2026-07-28,toko,Strawberry,10,8,2
+2026-07-28,toko,Srikaya,9,8,1
+2026-07-28,toko,Cream Susu Dancow,11,8,3
+2026-07-28,toko,Slice Sisir Cokju,4,2,2
+2026-07-28,mobil,Boy,12,12,0
+2026-07-28,mobil,Butter Mesis,20,19,1
+2026-07-28,mobil,Coklat,39,39,0
+2026-07-28,mobil ,Coklat Keju,25,22,3
+2026-07-28,mobil,Kacang Keju,6,5,1
+2026-07-28,mobil,Kacang Coklat,34,34,0
+2026-07-28,mobil,Kacang erah,25,22,3
+2026-07-28,mobil,Durian,18,16,2
+2026-07-28,mobil,Strawberry,13,13,0
+2026-07-28,mobil,Srikaya,23,22,1
+2026-07-28,mobil,Cream Susu Dancow,13,12,1
+2026-07-28,mobil, Slice Sisir Cokju ,17,16,1
+2026-07-29,toko,Butter Mesis,4,4,0
+2026-07-29,toko,Coklat,9,8,1
+2026-07-29,toko,Coklat Keju,7,5,2
+29/07/2026,toko,Keju Susu,5,2,3
+2026-07-29,toko,Kacang Keju,10,7,3
+2026-07-29,tk,Kacang Coklat,17,14,3
+2026-07-29,toko,Kacang Ori,3,2,1
+2026-07-29,toko,Strawberry,5,3,2
+2026-07-29,toko,Srikaya,4,2,2
+2026-07-29,toko,Kelapa,8,6,2
+2026-07-29,toko,Cream Susu Dancow,6,6,0
+2026-07-29,toko,CUMCUM FLA,9,8,1
+2026-07-29,toko, Donat Mesis Coklat ,8,7,1
+2026-07-29,toko,Donat Mesis Rainbow,7,6,1
+2026-07-29,toko,Slice Sisir Gula,6,5,1
+2026-07-29,toko,Roti Goreng Ayamsuir,7,4,3
+2026-07-29,Toko,Vanilla Oreo,6,3,3
+2026-07-29,Toko,Roll Abon Sapi Mayo,5,2,3
+2026-07-29,mobil,Boy,8,6,2
+2026-07-29,mobil,Butter Mesis,9,8,1
+2026-07-29,mobil,Coklat,32,30,2
+2026-07-29,mobil,Coklat Keju,12,12,0
+2026-07-29,mobil,Keju Susu,9,9,0
+2026-07-29,mobil,Kacang Keju,13,13,0
+2026-07-29,mobil,Kacang Coklat,24,24,0
+2026-07-29,mobil,Kacang Ori,14,12,2
+2026-07-29,mobil,Strawberry,11,9,2
+2026-07-29,mobil,Srikaya,9,7,2
+29/07/2026,mobil,Kelapa,10,7,3
+2026-07-29,mobil,Cream Susu Dancow,15,12,3
+2026-07-29,mobil,CumCum Fla,9,8,1
+2026-07-29,mobil,donat mesis coklat,22,19,3
+2026-07-29,mobil,Donat Mesis Rainbow,20,18,2
+2026-07-29,mobl,Slice Sisir Gula,10,10,0
+29/07/2026,mobil ,Roti Goreng Ayamsuir,13,10,3
+2026-07-29,mobil,Vanilla  Oreo,8,7,1
+2026-07-29,Mobil,Roll Abon Sapi Mayo,11,10,1
+2026-07-30,toko,Abon Saos Tomat,5,4,1
+2026-07-30,toko,Butter Mesis,9,6,3
+2026-07-30,tk, Coklat ,12,12,0
+2026-07-30,toko,Coklat  Keju,13,10,3
+2026-07-30,toko,Kacang Keju,7,4,3
+2026-07-30,toko,Kacang Coklat,9,9,0
+2026-07-30,toko,Kacang Merah,10,9,1
+2026-07-30,toko,Nanas,5,4,1
+2026-07-30,TOKO,Durian,5,3,2
+2026-07-30,toko,Blueberry,5,5,0
+2026-07-30,toko,strawberry,8,6,2
+2026-07-30,toko,Srikaya,11,9,2
+2026-07-30,toko,Kelapa,4,4,0
+2026-07-30,toko,Cream Susu Dancow,6,5,1
+2026-07-30,TOKO,Cream Mocca,7,5,2
+2026-07-30,toko,Donat Keju,6,5,1
+30/07/2026,toko,Slice Sisir Mesis Coklat,5,5,0
+2026-07-30,TOKO,Slice Sisir Cokju,6,5,1
+2026-07-30,toko,Roti Goreng Ayamsuir,3,2,1
+2026-07-30,mobil,Abon Saos Tomat,13,10,3
+2026-07-30,mobil,Butter Mesis,19,18,1
+2026-07-30,mobil,Coklat,26,26,0
+2026-07-30,mobil,Coklat Keju,28,25,3
+2026-07-30,mobl,Kacang Keju,16,15,1
+2026-07-30,MOBIL,kacang coklat,26,25,1
+2026-07-30,mobil,kacang merah,11,9,2
+2026-07-30,mobil,Nanas,15,15,0
+2026-07-30,mobil,Durian,10,9,1
+2026-07-30,mobil,Blueberry,16,14,2
+2026-07-30,mobil,Strawberry,26,23,3
+2026-07-30,mobil,srikaya,22,21,1
+2026-07-30,mobil,Kelapa,13,12,1
+2026-07-30,mobil,Cream Susu Dancow,14,13,1
+2026-07-30,mobil,Cream Mocca,9,8,1
+2026-07-30,mobil,Donat Keju,17,16,1
+2026-07-30,mobil,Slice Sisir Mesis Coklat,17,17,0
+2026-07-30,mobil,Slice Sisir Cokju,18,17,1
+2026-07-30,mobil,Roti Goreng Ayamsuir,18,15,3
+2026-07-31,toko,Abon Saos Tomat,6,5,1
+2026-07-31,toko,Butter Mesis,9,8,1
+2026-07-31,toko,COKLAT,18,17,1
+2026-07-31,toko,Coklat Keju,19,17,2
+2026-07-31,toko,Kacang Coklat,13,12,1
+2026-07-31,toko,Kacang Hijau,11,11,0
+2026-07-31,toko,Nanas,6,3,3
+2026-07-31,toko,Blueberry,11,10,1
+2026-07-31,toko,Srikaya,9,6,3
+2026-07-31,toko,Kelapa,13,10,3
+2026-07-31,toko,Cream  Susu  Dancow,6,6,0
+2026-07-31,toko,Cream Mocca,9,8,1
+2026-07-31,toko,Sosis Keju,11,11,0
+2026-07-31,Toko,Slice Sisir Gula,6,5,1
+2026-07-31,toko,Slice Sisir Cokju,10,10,0
+2026-07-31,toko,Roti Goreng Ayamsuir,7,7,0
+2026-07-31,mobil,Abon Saos Tomat,19,17,2
+2026-07-31,mobil,Butter Mesis,14,13,1
+2026-07-31,mobil,Coklat,43,42,1
+2026-07-31,mobil,Coklat Keju,30,29,1
+2026-07-31,mobil,Kacang Coklat,38,38,0
+2026-07-31,mobil,Kacang Hijau,23,21,2
+2026-07-31,mobl,Nanas,9,8,1
+2026-07-31,mobil,BLUEBERRY,22,20,2
+31/07/2026,MOBIL,Srikaya,15,12,3
+2026-07-31,mobil,Kelapa,26,24,2
+2026-07-31,mobil,Cream Susu Dancow,18,18,0
+2026-07-31,mobil,Cream Mocca,13,11,2
+2026-07-31,mobil,sosis keju,17,16,1
+2026-07-31,mobil,Slice Sisir Gula,11,10,1
+2026-07-31,MOBIL,Slice Sisir Cokju,17,16,1
+31/07/2026,mobil ,Roti Goreng Ayamsuir,21,19,2
+2026-08-01,toko,Butter Mesis,5,4,1
+2026-08-01,toko,Coklat,8,6,2
+2026-08-01,toko,Coklat Keju,14,13,1
+2026-08-01,toko,Kacang Coklat,8,5,3
+2026-08-01,toko,Nanas,6,4,2
+2026-08-01,toko,Blueberry,3,3,0
+2026-08-01,toko,Strawberry,4,1,3
+2026-08-01,toko,Donat Mesis Coklat,3,2,1
+2026-08-01,toko,Donat Keju,3,2,1
+2026-08-01,mobil,Butter Mesis,7,5,2
+2026-08-01,mobil,Coklat,12,9,3
+2026-08-01,mobil ,Coklat Keju,15,12,3
+2026-08-01,mobil,Kacang Coklat,19,16,3
+2026-08-01,mobil ,Nanas,8,6,2
+2026-08-01,mobil,Blueberry,5,2,3
+2026-08-01,mobil,Strawberry,5,5,0
+2026-08-01,mobil,Donat Mesis Coklat,4,3,1
+2026-08-01,mobil,Donat Keju,4,2,2
+2026-08-02,toko,Coklat,5,2,3
+2026-08-02,toko,Kacang Coklat,4,4,0
+2026-08-02,toko,Durian,5,2,3
+2026-08-02,toko,Cream  Susu  Dancow,6,3,3
+2026-08-02,toko,CumCum Fla,2,1,1
+2026-08-02,toko,Donat Mesis Rainbow,5,4,1
+2026-08-02,tk,Slice Sisir Keju,4,1,3
+2026-08-02,tk,Slice Sisir Gula,3,2,1
+2026-08-02,mobil,Coklat,12,10,2
+2026-08-02,mobil,Coklat Keju,5,2,3
+2026-08-02,mobil,Kacang Coklat,5,4,1
+2026-08-02,mobil,Cream Susu Dancow,3,2,1
+2026-08-02,mobil,Sosis Keju,8,5,3
+2026-08-02,mobil,CumCum Fla,2,2,0
+2026-08-02,MOBIL,Donat Mesis Rainbow,3,1,2
+2026-08-02,mobil,Slice Sisir Keju,9,6,3
+2026-08-02,mobil,Slice Sisir Gula,1,1,0
+03/08/2026,Toko,Abon Saos Tomat,6,6,0
+2026-08-03,toko,Boy,6,6,0
+2026-08-03,toko,Butter Mesis,10,9,1
+2026-08-03,toko,Coklat,7,4,3
+2026-08-03,toko,Coklat Keju,12,11,1
+2026-08-03,toko,Keju Susu,10,8,2
+03/08/2026,toko,Kacang Keju,8,5,3
+2026-08-03,toko,Kacang Coklat,17,15,2
+2026-08-03,toko,Kacang Merah,4,1,3
+2026-08-03,toko,Nanas,12,10,2
+2026-08-03,toko,Durian,4,2,2
+2026-08-03,toko,Blueberry,8,7,1
+2026-08-03,toko,strawberry,3,3,0
+2026-08-03,tk,Srikaya,8,7,1
+2026-08-03,toko,CumCum Fla,11,8,3
+2026-08-03,toko,Donat Mesis Coklat,6,5,1
+2026-08-03,toko,Donat  Keju,4,3,1
+2026-08-03,Toko,Slice Sisir Keju,6,3,3
+2026-08-03,toko,Slice Sisir Mesis Coklat,13,11,2
+2026-08-03,toko,Slice Sisir Cokju,12,9,3
+2026-08-03,mobil,Abon Saos Tomat,15,15,0
+2026-08-03,mobil,Boy,20,19,1
+2026-08-03,mobil,Butter Mesis,17,15,2
+2026-08-03,mobil,Coklat,34,32,2
+2026-08-03,mobil,Coklat Keju,27,26,1
+2026-08-03,mobil,Keju Susu,10,9,1
+2026-08-03,mobil,Kacang Keju,9,8,1
+03/08/2026,mobil,KACANG COKELAT,33,31,2
+2026-08-03,mobil,Kacang Merah,10,10,0
+03/08/2026,mobil,Nanas,17,14,3
+2026-08-03,mobil,Durian,14,12,2
+2026-08-03,mobil,Blueberry,12,11,1
+2026-08-03,mobil,Strawberry,13,11,2
+2026-08-03,mobil,Srikaya,22,19,3
+2026-08-03,mobil,CumCum Fla,13,12,1
+03/08/2026,mobil,Donat Mesis Cokelat,9,8,1
+2026-08-03,mobil,Donat Keju,16,13,3
+2026-08-03,mobl,Slice Sisir Keju,11,10,1
+2026-08-03,mobl,Slice Sisir Mesis Coklat,14,13,1
+2026-08-03,mobil,Slice Sisir Cokju,16,13,3
+2026-08-03,mobil,Roll Abon Sapi Mayo,4,1,3
+2026-08-04,toko,Boy,11,9,2
+2026-08-04,toko,Coklat,16,15,1
+2026-08-04,toko,Coklat Keju,18,15,3
+2026-08-04,toko,Kacang Keju,6,3,3
+04/08/2026,toko,Kacang Coklat,14,11,3
+2026-08-04,toko,Nanas,3,3,0
+2026-08-04,toko,Srikaya,6,3,3
+2026-08-04,toko,Kelapa,6,4,2
+2026-08-04,toko,Cream Susu Dancow,6,4,2
+2026-08-04,toko, Donat Mesis Coklat ,6,5,1
+2026-08-04,toko,Donat Keju,6,6,0
+2026-08-04,toko,Slice Sisir Keju,6,4,2
+2026-08-04,toko,Slice Sisir Gula,7,6,1
+2026-08-04,toko,Roti Goreng Ayamsuir,7,7,0
+2026-08-04,toko,Roll Abon Sapi Mayo,6,3,3
+2026-08-04,toko,Roti Gembong,7,4,3
+2026-08-04,mobil,BOY,18,18,0
+2026-08-04,mobil,Coklat,30,30,0
+2026-08-04,mobil,Coklat Keju,31,30,1
+2026-08-04,mobil,Kacang Keju,12,11,1
+04/08/2026,mobil,Kacang Coklat,45,42,3
+2026-08-04,mobil,Nanas,17,15,2
+2026-08-04,mobil,Srikaya,15,15,0
+2026-08-04,mobil,Kelapa,11,10,1
+2026-08-04,mobil,Cream Susu Dancow,12,11,1
+2026-08-04,mobil,Donat Mesis Coklat,17,16,1
+2026-08-04,mobil,Donat Keju,13,11,2
+2026-08-04,mobil,Slice Sisir Keju,24,21,3
+2026-08-04,mobil,Slice Sisir Gula,16,14,2
+2026-08-04,mobil,Roti Goreng Ayamsuir,7,6,1
+2026-08-04,mobil,Roll Abon Sapi Mayo,10,7,3
+2026-08-04,mobil,Roti Gembong,13,10,3
+05/08/2026,toko,Abon Saos Tomat,10,8,2
+2026-08-05,toko,Butter Mesis,7,4,3
+2026-08-05,toko,Coklat,18,16,2
+2026-08-05,toko,Coklat Keju,18,17,1
+05/08/2026,toko,Keju Susu,6,5,1
+2026-08-05,toko,Kacang Coklat,21,18,3
+2026-08-05,toko,Kacang Merah,7,5,2
+2026-08-05,toko,Strawberry,6,3,3
+2026-08-05,toko,Cream Susu Dancow,6,6,0
+2026-08-05,toko,Cream Mocca,5,4,1
+05/08/2026,toko,Sosis Keju,11,8,3
+2026-08-05,tk,Roll Abon Sapi Mayo,7,6,1
+2026-08-05,toko,Roti Gembong,3,3,0
+2026-08-05,mobil,Abon Saos Tomat,23,20,3
+2026-08-05,mobil,BUTTER MESIS,13,12,1
+2026-08-05,mobil,Coklat,21,20,1
+2026-08-05,mobil,Coklat Keju,30,28,1
+2026-08-05,mobil,Keju Susu,15,14,1
+2026-08-05,mobl,Kacang Coklat,26,26,0
+2026-08-05,mobil,Kacang Merah,30,27,3
+2026-08-05,mobil,Strawberry,12,11,1
+2026-08-05,mobil,Cream Susu Dancow,8,8,0
+2026-08-05,mobil,Cream Mocca,17,15,2
+2026-08-05,mobil,sosis keju,21,21,0
+2026-08-05,mobil,Roll Abon Sapi Mayo,8,5,3
+2026-08-05,mobl,Roti Gembong,18,16,2
+2026-08-06,toko,Coklat,8,7,1
+2026-08-06,toko,Coklat Keju,10,9,1
+2026-08-06,toko,Kacang Coklat,14,13,1
+2026-08-06,TOKO,Kacang Hijau,6,3,3
+2026-08-06,toko,Nanas,4,2,2
+2026-08-06,toko,Strawberry,6,5,1
+2026-08-06,toko,Kelapa,5,4,1
+2026-08-06,toko,Cream Susu Dancow,4,2,2
+2026-08-06,toko,Sosis Keju,7,6,1
+2026-08-06,TOKO,Donat Mesis Coklat,8,5,3
+2026-08-06,toko,Donat Keju,6,5,1
+2026-08-06,toko,Slice Sisir Keju,5,5,0
+2026-08-06,toko,Slice Sisir Mesis Coklat,4,3,1
+2026-08-06,toko,Roti Gembong,2,1,1
+2026-08-06,mobil,Coklat,31,29,2
+2026-08-06,mobil,Coklat Keju,41,38,3
+2026-08-06,mobil,Kacang Coklat,28,27,1
+2026-08-06,mobil,Kacang Hijau,12,9,3
+2026-08-06,mobil,Nanas,15,13,2
+2026-08-06,mobil,Strawberry,14,11,3
+2026-08-06,mobil,Kelapa,11,8,3
+2026-08-06,mobil,Cream Susu Dancow,7,5,2
+2026-08-06,mobil,SOSIS KEJU,15,14,1
+06/08/2026,mobil,Donat Mesis Cklat,11,10,1
+06/08/2026,mobil,Donat Keju,11,10,1
+2026-08-06,mobil,Slice Sisir Keju,18,15,3
+2026-08-06,mobil,Slice Sisir Mesis Coklat,10,10,0
+2026-08-06,mobil,Roti Gembong,11,8,3
+2026-08-07,toko,Abon Saos Tomat,4,3,1
+2026-08-07,toko,Butter Mesis,5,5,0
+2026-08-07,toko,Coklat,16,14,2
+07/08/2026,toko,Coklat Keju,19,18,1
+2026-08-07,toko,Kacang Keju,11,10,1
+2026-08-07,TOKO,Kacang Coklat,17,16,1
+2026-08-07,toko,Kacang Ori,8,7,1
+2026-08-07,toko ,Kacang Merah,17,15,2
+2026-08-07,toko,Durian,3,2,1
+2026-08-07,toko,Srikaya,9,6,3
+2026-08-07,toko,Kelapa,8,8,0
+2026-08-07,toko,Cream Susu Dancow,5,2,3
+07/08/2026,toko,Cream Mocca,8,8,0
+2026-08-07,toko,Sosis Keju,8,6,2
+2026-08-07,toko,Donat Mesis Coklat,5,5,0
+2026-08-07,toko,Donat Keju,6,5,1
+2026-08-07,toko,Slice Sisir Keju,10,8,2
+2026-08-07,TOKO,Slice Sisir Mesis Coklat,5,4,1
+2026-08-07,toko,Slice Sisir Gula,4,4,0
+2026-08-07,toko,Vailla Oreo,6,5,1
+2026-08-07,toko,Burger Daging,5,2,3
+2026-08-07,mobil,Abon Saos Tomat,12,11,1
+2026-08-07,mobil,Buter Mesis,14,14,0
+07/08/2026,mobil,Coklat,37,36,1
+2026-08-07,mobil,Coklat Keju,37,37,0
+2026-08-07,mobil,Kacang Keju,19,19,0
+2026-08-07,mobil,Kacang Coklat,49,49,0
+2026-08-07,mobil,Kacang Ori,14,12,2
+2026-08-07,mobil,Kacang Merah,14,14,0
+2026-08-07,mobil,durian,17,14,3
+2026-08-07,mobil,Srikaya,11,10,1
+2026-08-07,mobil,Kelapa,21,19,2
+2026-08-07,mobil,Cream Susu Dancow,21,19,2
+2026-08-07,mobil,Cream Mocca,17,14,3
+2026-08-07,mobil,SOSIS KEJU,18,15,3
+2026-08-07,mobil,Donat Mesis Coklat,16,16,0
+2026-08-07,mobil,Donat Keju,17,15,2
+2026-08-07,mobil,Slice Sisir Keju,18,16,2
+2026-08-07,Mobil,Slice Sisir Mesis Coklat,7,5,2
+07/08/2026,mobil,Slice Sisir Gula,27,25,2
+2026-08-07,mobil,Vanilla Oreo,19,18,1
+2026-08-07,mobil,Burger Daging,12,12,0
+2026-08-08,toko,Coklat,9,6,3
+2026-08-08,toko,COKELAT KEJU,7,6,1
+08/08/2026,toko,Kacang Coklat,2,1,1
+2026-08-08,TOKO,Srikaya,3,2,1
+08/08/2026,toko,Kelapa,2,1,1
+08/08/2026,toko ,Donat Mesis Coklat,4,4,0
+2026-08-08,toko,Donat Mesis Rainbow,4,3,1
+2026-08-08,toko,Slice Sisir Keju,9,6,3
+08/08/2026,toko,Slice Sisir Mesis Coklat,2,1,1
+2026-08-08,TOKO,Burger Daging,5,3,2
+2026-08-08,mobil,Cokelat,6,5,1
+08/08/2026,mobil,Coklat Keju,7,7,0
+2026-08-08,mobil ,Kacang Coklat,10,7,3
+2026-08-08,mobil,Srikaya,10,7,3
+2026-08-08,mobil,Kelapa,5,3,2
+2026-08-08,mobil,Donat Mesis Coklat,5,3,2
+2026-08-08,mobil,Donat Mesis Rainbow,4,2,2
+2026-08-08,mobil,Slice Sisir Keju,5,3,2
+2026-08-08,mobil,Slice Sisir Mesis Coklat,10,8,2
+2026-08-08,mobil,Burge Daging,3,2,1
+09/08/2026,toko,Boy,5,3,2
+2026-08-09,toko,Coklat,7,6,1
+2026-08-09,toko,Coklat Keju,9,7,2
+2026-08-09,toko,Kacang Keju,5,4,1
+2026-08-09,TOKO,Kacang Coklat,10,9,1
+2026-08-09,toko ,Kacang Hijau,2,2,0
+2026-08-09,toko,Strawberry,6,3,2
+2026-08-09,toko, Slice Sisir Keju ,3,1,2
+2026-08-09,toko,Burger Daging,6,3,3
+2026-08-09,mobil,Abon Saos Tomat,4,3,1
+2026-08-09,mobil,Boy,7,6,1
+2026-08-09,mobil,COKLAT,13,11,2
+2026-08-09,mobil,Coklat Keju,19,18,1
+2026-08-09,mobil,Kacang Keju,5,4,1
+2026-08-09,mobil,Kacang Coklat,16,15,1
+2026-08-09,mobil,Kacang Hijau,4,2,2
+2026-08-09,mobil,Strawberry,9,8,1
+2026-08-09,mobil,Slice Sisir Keju,5,4,1
+2026-08-09,mobil,Burger Daging,5,2,3
+2026-08-10,toko,Abon Saos Tomat,5,4,1
+2026-08-10,toko,Butter Mesis,11,8,3
+2026-08-10,toko,Coklat,8,6,2
+2026-08-10,toko ,Coklat Keju,14,13,1
+2026-08-10,Toko,Kacang Keju,2,1,1
+10/08/2026,toko,Kacang Coklat,11,9,2
+2026-08-10,toko,Kacang Hijau,3,3,0
+2026-08-10,Toko,Kacang Meah,6,6,0
+2026-08-10,toko,Nanas,3,2,1
+2026-08-10,toko, Blueberry ,9,6,3
+2026-08-10,toko,Strawberry,5,4,1
+10/08/2026,toko,Srikaya,3,1,2
+2026-08-10,toko,Sosis Keju,4,3,1
+2026-08-10,toko,Donat Mesis Coklat,10,9,1
+2026-08-10,Toko,Slice Sisir Gula,4,2,2
+2026-08-10,toko,Slice Sisir Cokju,7,6,1
+2026-08-10,toko ,Vanilla Oreo,8,5,3
+2026-08-10,toko,Roti Gembong,6,5,1
+2026-08-10,Mobil,Abon Saos Tomat,18,15,3
+2026-08-10,mobil,Butter Mesis,14,11,3
+2026-08-10,mobil,Coklat,24,22,2
+2026-08-10,mobil,Coklat Keju,29,26,3
+2026-08-10,mobil,Kacang Keju,14,12,2
+2026-08-10,mobil,Kacang Coklat,22,22,0
+2026-08-10,mobil,Kacang  Hijau,7,6,1
+2026-08-10,mobil, Kacang Merah ,12,9,3
+2026-08-10,mobil,Nanas,17,16,1
+2026-08-10,mobil,Blueberry,9,9,0
+2026-08-10,mobil,Strawberry,13,11,2
+2026-08-10,mobil,Srikaya,12,11,1
+2026-08-10,mobil,Sosis Keju,9,8,1
+2026-08-10,mobil,Donat Mesis Coklat,20,19,1
+2026-08-10,mobil,Slice Sisir Gula,14,13,1
+2026-08-10,mobil,Slice Sisir Cokju,16,15,1
+2026-08-10,mobil,Vanilla Oreo,8,5,3
+2026-08-10,MOBIL,Roti Gembong,5,4,1
+2026-08-11,toko,Abon Saos Tomat,4,3,1
+2026-08-11,toko,Boy,8,6,2
+2026-08-11,toko ,Coklat,6,5,1
+2026-08-11,toko,Coklat Keju,14,11,3
+2026-08-11,toko,Kacang Coklat,10,8,2
+2026-08-11,toko,Nanas,6,4,2
+2026-08-11,toko,kelapa,3,1,2
+2026-08-11,toko,Cream Susu Dancow,7,5,2
+2026-08-11,Toko,Donat  Keju,3,2,1
+2026-08-11,toko,Slice Sisir Keju,4,4,0
+2026-08-11,toko,SLICE SISIR MESIS COKLAT,5,5,0
+2026-08-11,toko,Slice Sisir Gula,5,2,3
+2026-08-11,toko,Roll Abon Sapi Mayo,4,2,2
+2026-08-11,MOBIL,Abon Saos Tomat,13,13,0
+2026-08-11,mobil,Boy,11,10,1
+2026-08-11,mobil,Coklat,21,20,1
+11/08/2026,mobil,Cokelat Keju,25,22,3
+2026-08-11,mobil,Kacang Cokelat,20,19,1
+2026-08-11,mobil,Nanas,15,14,1
+2026-08-11,mobil,kelapa,5,4,1
+2026-08-11,mobil,Cream Susu Dancow,10,9,1
+2026-08-11,mobil,Donat Keju,22,19,3
+2026-08-11,mobil,Slice Sisir Keju,21,20,1
+2026-08-11,mobil,Slice Sisir Mesis Coklat,15,13,2
+2026-08-11,mobil,Slice Sisir Gula,16,14,2
+2026-08-11,mobil, Roll Abon Sapi Mayo ,2,2,0
+2026-08-12,toko,Boy,12,9,3
+2026-08-12,toko,Coklat,14,11,3
+2026-08-12,toko,Coklat Keju,14,11,3
+2026-08-12,toko,Kacang Coklat,12,9,3
+2026-08-12,toko,Kacang Hijau,3,1,2
+2026-08-12,toko,Strawberry,9,7,2
+2026-08-12,toko,srikaya,13,11,2
+2026-08-12,toko,Kelapa,9,8,1
+2026-08-12,toko,Cream Susu Dancow,6,6,0
+2026-08-12,toko,Cream Mocca,5,5,0
+2026-08-12,toko,Slice Sisir Gula,10,7,3
+2026-08-12,toko, Roti Goreng Ayamsuir ,7,5,2
+2026-08-12,mobil,Abon Saos Tomat,8,6,2
+2026-08-12,mobil,Boy,19,17,2
+2026-08-12,mobil,Coklat,16,15,1
+2026-08-12,mobil,Coklat Keju,31,28,3
+2026-08-12,mobil,Kacang Coklat,21,21,0
+2026-08-12,mobil,Kacang Hijau,9,6,3
+2026-08-12,mobil,Strawberry,12,10,2
+2026-08-12,mobil, Srikaya ,16,16,0
+2026-08-12,mobil,Kelapa,10,10,0
+2026-08-12,mobil,Cream Susu Dancow,20,20,0
+2026-08-12,mobil,Cream Mocca,13,12,1
+2026-08-12,mobil,Slice Sisir Gula,12,12,0
+2026-08-12,mobil,Roti Goreng Ayamsuir,11,11,0
+2026-08-13,toko,Abon Saos Tomat,8,8,0
+2026-08-13,toko,Coklat,15,13,2
+2026-08-13,toko,Coklat Keju,8,7,1
+2026-08-13,toko,Kacang Coklat,14,11,3
+2026-08-13,toko,Kacang Hijau,10,8,2
+2026-08-13,toko,Nanas,5,4,1
+2026-08-13,toko,Strawberry,7,6,1
+2026-08-13,toko,Sosis  Keju,10,9,1
+2026-08-13,toko,Donat Mesis Coklat,3,2,1
+2026-08-13,toko, Slice Sisir Gula ,4,3,1
+2026-08-13,Toko, Roti Gembong ,4,2,2
+2026-08-13,mobil,Abon Saos Tomat,13,12,1
+2026-08-13,mobil,Coklat,34,34,0
+2026-08-13,Mobil,Coklat Keju,21,20,1
+2026-08-13,mobil, Kacang Coklat ,31,30,1
+2026-08-13,mobil,Kacang Hijau,14,12,2
+2026-08-13,mobil,Nanas,4,4,0
+13/08/2026,mobil,strawberry,19,19,0
+2026-08-13,mobil,Sosis Keju,18,16,2
+2026-08-13,mobil,Donat  Mesis  Coklat,10,8,2
+2026-08-13,mobil,Slice Sisir Gula,12,10,2
+13/08/2026,mobil,Roti Gembong,6,5,1
+2026-08-14,toko,Coklat,12,10,2
+2026-08-14,Toko,Coklat Keju,14,11,3
+14/08/2026,toko,Kacang Coklat,11,10,1
+2026-08-14,toko ,KACANG ORI,4,3,1
+2026-08-14,toko,Kacang  Hijau,8,6,2
+2026-08-14,Toko,Nanas,5,4,1
+2026-08-14,toko,DURIAN,9,7,2
+2026-08-14,toko, Cream Susu Dancow ,4,3,1
+2026-08-14,toko, Cream Mocca ,7,5,2
+2026-08-14,toko,Sosis Keu,8,6,2
+2026-08-14,toko,CumCum Fla,7,6,1
+2026-08-14,toko,Slice Sisir Mesis Coklat,12,9,3
+2026-08-14,tk,Slice Sisir Cokju,7,6,1
+2026-08-14,mobil,Coklat,22,21,1
+2026-08-14,mobil,Coklat Keju,28,25,3
+2026-08-14,mobil,Kacang Coklat,12,11,1
+2026-08-14,mobl,Kacang Ori,17,15,2
+2026-08-14,mobil,Kacang Hijau,18,17,1
+2026-08-14,mobil,Nanas,11,8,3
+2026-08-14,mobl,Durian,13,12,1
+2026-08-14,mobil,Cream Susu Dancow,8,5,3
+2026-08-14,mobil,CREAM MOCCA,16,13,3
+2026-08-14,mobil, Sosis Keju ,12,11,1
+2026-08-14,mobil,CumCum Fla,14,13,1
+2026-08-14,mobil ,Slice Sisir Mesis Coklat,11,10,1
+2026-08-14,mobil,Slice Sisir Cokju,10,9,1
+2026-08-15,toko,Coklat,7,4,3
+2026-08-15,toko,Coklat Keju,5,3,2
+2026-08-15,toko,Kacang Coklat,1,1,0
+2026-08-15,toko,Blueberry,5,4,1
+2026-08-15,toko,Strawberry,2,1,1
+2026-08-15,toko,Cream Susu Dancow,5,4,1
+2026-08-15,mobil ,Coklat,11,10,1
+2026-08-15,mobil,Coklat Keju,10,8,2
+2026-08-15,mobil,Kacang Coklat,8,6,2
+2026-08-15,mobil,Blueberry,4,3,1
+2026-08-15,mobil,Strawberry,5,3,2
+2026-08-15,mobil,Cream Susu Dancow,4,2,2
+2026-08-16,tk,Boy,3,2,1
+2026-08-16,toko,Coklat,5,4,1
+2026-08-16,TOKO,Cokelat Keju,10,7,3
+2026-08-16,toko,KACANG COKLAT,5,3,2
+2026-08-16,toko,Srikaya,3,2,1
+2026-08-16,toko,kelapa,7,5,2
+2026-08-16,toko,Cream Susu Dancow,3,3,0
+2026-08-16,tk,Donat Mesis Rainbow,4,3,1
+16/08/2026,toko,Slice Sisir Mesis Coklat,3,1,2
+2026-08-16,toko,Vanilla Oreo,3,1,2
+2026-08-16,mobil,Boy,4,4,0
+2026-08-16,mobil,Coklat,5,4,1
+2026-08-16,mobil,Coklat Keju,2,2,0
+2026-08-16,mobil,Kacang Coklat,7,5,2
+2026-08-16,mobil,Srikaya,7,4,3
+2026-08-16,mobil,Kelapa,12,9,3
+2026-08-16,mobil,Cream Susu Dancow,3,2,1
+2026-08-16,mobil,Donat Mesis Rainbow,4,4,0
+2026-08-16,mobil,Vanilla Oreo,7,6,1
+2026-08-17,toko,ABON SAOS TOMAT,2,1,1
+2026-08-17,toko,Coklat,7,5,2
+2026-08-17,toko, Coklat Keju ,17,14,3
+2026-08-17,toko ,Kacang Coklat,10,7,3
+2026-08-17,toko,KACANG ORI,6,5,1
+2026-08-17,toko,Kacang Merah,8,7,1
+2026-08-17,toko,Durian,4,3,1
+2026-08-17,toko,Strawberry,6,3,3
+2026-08-17,toko,Cream  Mocca,6,4,2
+2026-08-17,toko,Slice Sisir Gula,6,5,1
+2026-08-17,tk,Slice Sisir Cokju,8,8,0
+2026-08-17,toko,Burger Daging,4,3,1
+2026-08-17,toko,Roti Gembong,4,1,3
+2026-08-17,mobil,Abon Saos Tomat,9,8,1
+2026-08-17,mobl,Coklat,16,14,2
+2026-08-17,MOBIL,Coklat Keju,26,23,3
+2026-08-17,mobil,Kacang Coklat,14,12,2
+2026-08-17,mobil,Kacang Ori,6,4,2
+2026-08-17,mobil,Kacang Merah,10,8,2
+2026-08-17,mobil,Durian,11,8,3
+2026-08-17,mobil ,Strawberry,6,3,3
+2026-08-17,Mobil,Cream Mocca,10,9,1
+2026-08-17,mobil,Slice Sisir Gula,11,9,2
+2026-08-17,mobil,Slice Sisir Cokju,10,8,2
+2026-08-17,mobil,Burger Daging,12,9,3
+17/08/2026,mobil,Roti Gembong,1,1,0
+2026-08-18,toko,Abon Saos Tomat,7,4,3
+2026-08-18,toko,Coklat,17,17,0
+2026-08-18,toko,COKLAT KEJU,9,7,2
+2026-08-18,toko ,Keju Susu,10,7,3
+2026-08-18,toko,Kacang Coklat,6,6,0
+2026-08-18,toko,Kacang Ori,7,5,2
+2026-08-18,toko , Kacang Hijau ,6,6,0
+2026-08-18,Toko,Strawberry,8,7,1
+2026-08-18,toko,Kelapa,10,10,0
+2026-08-18,toko,Cream Susu Dancow,11,9,2
+2026-08-18,toko,Donat Mesis Rainbow,7,5,2
+2026-08-18,toko,Slice Sisir Keju,12,10,2
+2026-08-18,toko,Slice Sisir Gula,6,4,2
+2026-08-18,toko,Slice  Sisir  Cokju,6,4,2
+2026-08-18,MOBIL, Abon Saos Tomat ,17,16,1
+2026-08-18,mobil,Coklat,43,41,2
+2026-08-18,mobil,Coklat Keju,32,31,1
+18/08/2026,mobil,KEJU SUSU,14,13,1
+2026-08-18,mobil,Kacang Coklat,36,34,2
+2026-08-18,mobil,Kacang Ori,19,17,2
+2026-08-18,mobil,Kacang Hijau,16,14,2
+2026-08-18,mobil,Strawberry,19,16,3
+2026-08-18,mobil,Kelapa,20,17,3
+2026-08-18,mobil,Cream Susu Dancow,15,13,2
+18/08/2026,mobil,donat mesis rainbow,14,13,1
+2026-08-18,mobil ,Slice Sisir Keju,23,22,1
+2026-08-18,mobil,Slice Sisir Gula,5,4,1
+2026-08-18,mobil,Slice Sisir Cokju,17,15,2
+2026-08-19,TOKO, Butter Mesis ,13,10,3
+2026-08-19,toko,Coklat,8,7,1
+2026-08-19,toko,Coklat Keju,7,7,0
+2026-08-19,toko,Keju Susu,11,8,3
+2026-08-19,toko,Kacang  Keju,9,7,2
+2026-08-19,toko, Kacang Coklat ,17,16,1
+2026-08-19,toko,Nanas,7,4,3
+2026-08-19,toko,Durian,6,4,2
+2026-08-19,toko,Blueberry,3,2,1
+2026-08-19,toko,Strawberry,4,3,1
+2026-08-19,toko,Cream Susu Dancow,7,7,0
+2026-08-19,toko ,Cream  Mocca,3,3,0
+2026-08-19,toko,CumCum Fla,10,9,1
+2026-08-19,toko,Donat Mesis Coklat,3,1,2
+2026-08-19,TOKO,Donat Keju,6,5,1
+2026-08-19,toko,Slice Sisir Gula,8,8,0
+2026-08-19,toko,Slice Sisir Cokju,4,3,1
+2026-08-19,toko,Roti Goreng Ayamsuir,9,8,1
+2026-08-19,toko,Vanilla Oreo,5,2,3
+2026-08-19,toko,Roll Abon Sapi Mayo,4,2,2
+2026-08-19,toko, Roti Gembong ,8,5,3
+2026-08-19,mobl,Buttr Mesis,18,18,0
+2026-08-19,mobil,Coklat,28,27,1
+2026-08-19,mobil,Coklat Keju,36,34,2
+2026-08-19,mobil,Keju Susu,14,13,1
+19/08/2026,mobil,Kacang Keju,3,3,0
+2026-08-19,mobil,Kacang Coklat,33,31,2
+2026-08-19,mobil,Nanas,12,9,3
+2026-08-19,mobil,Durian,14,11,3
+19/08/2026,mobil,Blueberry,12,10,2
+2026-08-19,mobil,Strawberry,18,16,2
+2026-08-19,mobil,Cream Susu Dancow,15,13,2
+2026-08-19,mobil,Cream Mocca,12,9,3
+2026-08-19,mobil,CumCum Fla,16,16,0
+2026-08-19,mobil,Donat Mesis Coklat,9,8,1
+2026-08-19,mobil,Donat Keju,7,6,1
+2026-08-19,mobil,Slice Sisir Gula,12,10,2
+2026-08-19,mobil,Slice Sisir Cokju,15,12,3
+2026-08-19,mobil,Roti Goreng Ayamsuir,13,11,2
+2026-08-19,mobil, Vanilla Oreo ,12,10,2
+19/08/2026,mobl,Roll Abon Sapi Mayo,7,5,2
+2026-08-19,mobil,Roti Gembong,4,3,1
+2026-08-20,toko,Abon Saos Tomat,4,2,2
+2026-08-20,toko,Butter Mesis,8,6,2
+2026-08-20,toko,Coklat,12,10,2
+2026-08-20,toko,Coklat Keju,14,14,0
+2026-08-20,TOKO,Keju Susu,6,4,2
+2026-08-20,toko, Kacang Coklat ,16,14,2
+2026-08-20,toko,Kacang Ori,10,7,3
+2026-08-20,toko,Kacang Hijau,5,3,2
+2026-08-20,toko,Kacang Merah,3,1,2
+2026-08-20,toko, Durian ,4,3,1
+2026-08-20,tk,Blueberry,11,9,2
+2026-08-20,toko,Srikaya,9,8,1
+2026-08-20,toko,Cream Mocca,14,12,2
+2026-08-20,TOKO,Slice Sisir Cokju,7,5,2
+2026-08-20,toko,Vanila Oreo,8,5,3
+2026-08-20,toko,Burger Daging,3,1,2
+2026-08-20,mobil,Abon Saos Tomat,8,8,0
+2026-08-20,mobil,Butter Mesis,15,12,3
+2026-08-20,mobil, Coklat ,40,40,0
+2026-08-20,mobil,Coklat Keju,29,26,3
+2026-08-20,mobil,Keju Susu,20,17,3
+2026-08-20,mobil,Kacang Coklat,20,19,1
+2026-08-20,mobil,Kacang Ori,20,20,0
+2026-08-20,mobil ,Kacang Hijau,7,6,1
+20/08/2026,mobil,Kacang Merah,7,5,2
+2026-08-20,mobil,Durian,12,11,1
+2026-08-20,mobil,Blueberry,13,12,1
+2026-08-20,mobil ,Srikaya,14,13,1
+20/08/2026,mobil,Cream Mocca,9,7,2
+2026-08-20,mobil ,SLICE SISIR COKJU,20,17,3
+2026-08-20,mobil,Vanilla Oreo,11,10,1
+2026-08-20,mobil,Burger Daging,8,7,1
+2026-08-22,toko,Coklat,4,2,2
+2026-08-22,TOKO,Coklat Keju,8,7,1
+2026-08-22,toko,Keju Susu,7,6,1
+2026-08-22,toko,Kacang Coklat,4,3,1
+2026-08-22,toko,Kelapa,5,5,0
+2026-08-22,toko,Cream Susu Dancow,7,5,2
+2026-08-22,TOKO,Sosis Keju,5,4,1
+2026-08-22,TOKO,CumCum Fla,2,1,1
+2026-08-22,tk,Slice  Sisir  Mesis  Coklat,4,4,0
+2026-08-22,toko,Slice Sisir Gula,4,2,2
+2026-08-22,toko ,Roll Abon Sapi Mayo,1,1,0
+2026-08-22,mobil,Coklat,8,5,3
+2026-08-22,mobl,Cokelat Keju,14,13,1
+2026-08-22,mobil,Keju  Susu,9,8,1
+2026-08-22,mobil,Kacang Coklat,6,4,2
+2026-08-22,mobil,Kelapa,3,3,0
+2026-08-22,MOBIL,Cream Susu Dancow,5,4,1
+2026-08-22,mobil,Sosis Keju,6,6,0
+2026-08-22,mobil,CumCum Fla,4,2,2
+2026-08-22,mobil,Slice Sisir Mesis Coklat,5,4,1
+2026-08-22,mobil,slice sisir gula,6,3,3
+2026-08-22,mobil,Roll Abon Sapi Mayo,7,5,2
+2026-08-23,toko,Coklat,5,5,0
+2026-08-23,toko,Coklat Keju,8,7,1
+2026-08-23,toko,Kacang Coklat,2,2,0
+2026-08-23,toko,Kacang Hijau,7,6,1
+2026-08-23,toko,Nanas,4,3,1
+2026-08-23,toko,Cream Susu Dancow,3,2,1
+23/08/2026,toko,Donat Mesis Rainbow,2,1,1
+2026-08-23,toko,Vanilla Oreo,5,3,2
+2026-08-23,mobil,Coklat,11,9,1
+2026-08-23,mobil,Coklat Keju,13,11,2
+2026-08-23,Mobil,Kacang Cokelat,11,9,2
+2026-08-23,mobil,Kacang Hijau,12,10,2
+2026-08-23,mobil,Nanas,4,3,1
+2026-08-23,mobl,Cream Susu Dancow,6,4,2
+2026-08-23,mobil,Donat Mesis Rainbow,3,3,0
+2026-08-23,mobil,Vanilla Oreo,3,1,2
+2026-08-24,TOKO,Abon Saos Tomat,8,6,2
+2026-08-24,toko,Coklat,12,9,3
+2026-08-24,toko, Coklat Keju ,13,11,2
+2026-08-24,toko,Kacang Coklat,14,12,2
+2026-08-24,toko,Kacang Ori,7,6,1
+2026-08-24,Toko,Kacang Hijau,5,4,1
+2026-08-24,toko,Nanas,4,3,1
+2026-08-24,toko,Durian,2,1,1
+2026-08-24,toko,Srikaya,7,6,1
+2026-08-24,toko,Cream Susu Dancow,4,4,0
+2026-08-24,Toko,Cream Mocca,6,5,1
+2026-08-24,toko,CumCum Fla,6,4,2
+2026-08-24,toko,Donat Keju,7,6,1
+2026-08-24,toko,Slice Sisir Keju,4,4,0
+2026-08-24,toko,Slice Sisir Mesis Coklat,7,6,1
+2026-08-24,toko,Roti Goreng Ayamsuir,12,10,2
+2026-08-24,toko,Roll  Abon  Sapi  Mayo,4,1,3
+2026-08-24,toko,Burger Daging,4,2,2
+2026-08-24,toko,roti gembong,4,4,0
+2026-08-24,mobil,Abon Saos Tomat,8,7,1
+24/08/2026,mobil,Cokelat,21,20,1
+2026-08-24,mobil,Coklat Keju,22,22,0
+2026-08-24,mobil,Kacang Coklat,21,21,0
+2026-08-24,mobil,Kacang Ori,9,9,0
+24/08/2026,mobl,Kacang Hijau,12,10,2
+2026-08-24,mobil,Nanas,13,11,2
+2026-08-24,mobil,Durian,6,5,1
+2026-08-24,mobil,Srikaya,10,9,1
+2026-08-24,mobil,Cream Susu Dancow,12,9,3
+2026-08-24,mobil,Cream Mocca,13,12,1
+2026-08-24,mobil,CumCum Fla,12,11,1
+2026-08-24,mobil,Donat Keju,10,7,3
+2026-08-24,mobil,Slice Sisir Keju,8,7,1
+24/08/2026,mobil,SLICE SISIR MESIS COKLAT,14,13,1
+2026-08-24,mobil,Roti Goreng Ayamsuir,16,16,0
+2026-08-24,mobil,ROLL ABON SAPI MAYO,7,6,1
+24/08/2026,mobil,Burger Daging,14,11,3
+2026-08-24,mobil,Roti Gembong,6,3,3
+2026-08-25,toko ,Coklat,12,9,3
+2026-08-25,toko,Coklat Keju,10,8,2
+2026-08-25,toko ,Kacang Coklat,10,8,2
+25/08/2026,toko,Kacang Ori,6,6,0
+2026-08-25,toko,Kacang Merah,4,3,1
+2026-08-25,toko,Strawberry,5,4,1
+2026-08-25,toko,Kelapa,1,1,0
+2026-08-25,toko,Cream Susu Dancow,6,4,2
+2026-08-25,toko,Cream Mocca,6,5,1
+2026-08-25,toko,Sosis  Keju,7,7,0
+2026-08-25,toko,Slice Sisir Mesis Coklat,2,2,0
+2026-08-25,toko,Roti Goreng Ayamsuir,6,5,1
+2026-08-25,toko,Roll Abon Sapi Mayo,7,4,3
+2026-08-25,mobil,Abon Saos Tomat,4,3,1
+2026-08-25,MOBIL,Coklat,21,18,3
+2026-08-25,mobil,Coklat Keju,11,11,0
+2026-08-25,mobil,Kacang Coklat,22,21,1
+2026-08-25,mobil,KACANG ORI,10,7,3
+2026-08-25,mobil,Kacang Merah,9,8,1
+2026-08-25,mobil ,Strawberry,16,13,3
+2026-08-25,mobil,Kelapa,13,11,2
+2026-08-25,mobil ,Cream  Susu  Dancow,11,8,3
+2026-08-25,mobil,Cream Mocca,16,14,2
+2026-08-25,mobil,Sosis Keju,6,5,1
+25/08/2026,mobl,Slice Sisir Mesis Coklat,10,8,2
+2026-08-25,mobil,Roti Goreng Ayamsuir,6,4,2
+2026-08-25,mobil,Roll Abon Sapi Mayo,3,1,2
+2026-08-26,toko,Butter Mesis,12,10,2
+2026-08-26,toko,Coklat,10,7,3
+2026-08-26,toko,Coklat Keju,12,11,1
+2026-08-26,toko,Keju Susu,5,4,1
+2026-08-26,toko,Kacang Keju,13,11,2
+2026-08-26,toko,Kacang Coklat,11,10,1
+2026-08-26,toko,Kacang Ori,7,7,0
+2026-08-26,toko,Kacang Hijau,7,6,1
+2026-08-26,toko,Kacang Merah,10,9,1
+2026-08-26,toko,Durian,8,8,0
+2026-08-26,toko,Blueberry,9,7,2
+2026-08-26,toko ,Strawberry,12,10,2
+2026-08-26,toko,Srikaya,6,5,1
+2026-08-26,toko,Kelapa,7,5,2
+2026-08-26,toko,Cream Mocca,13,10,3
+2026-08-26,toko,Sosis Keju,7,6,1
+2026-08-26,toko,Donat  Mesis  Rainbow,11,10,1
+2026-08-26,TOKO,slice sisir mesis coklat,5,4,1
+2026-08-26,toko,Slice Sisir Cokju,9,7,2
+2026-08-26,toko,Roti Goreng Ayamsuir,6,3,3
+2026-08-26,toko,Roti Gembong,2,2,0
+2026-08-26,mobil,Butter Mesis,16,14,2
+2026-08-26,MOBIL,Coklat,40,38,2
+2026-08-26,mobil, Coklat Keju ,29,27,2
+2026-08-26,mobil,Keju Susu,11,10,1
+2026-08-26,mobil,Kacang Keju,11,11,0
+2026-08-26,mobil,Kacang Coklat,20,17,3
+2026-08-26,mobil,Kacang Ori,10,9,1
+2026-08-26,mobil,Kacang Hijau,11,10,1
+2026-08-26,mobil,Kacang Merah,14,13,1
+2026-08-26,mobil,Durian,21,19,2
+2026-08-26,mobil,Blueberry,16,15,1
+2026-08-26,mobil ,Strawberry,15,13,2
+2026-08-26,mobil,Srikaya,24,22,2
+2026-08-26,mobil,Kelapa,21,18,3
+2026-08-26,mobil,Cream Mocca,19,18,1
+2026-08-26,mobil,Sosis Keju,15,13,2
+2026-08-26,mobil,Donat Mesis Rainbow,19,17,2
+2026-08-26,mobil,Slice Sisir Mesis Coklat,21,19,2
+2026-08-26,mobil,Slice Sisir Cokju,28,25,3
+2026-08-26,mobil,Roti Goreng Ayamsuir,14,13,1
+2026-08-26,mobil,Roti Gembong,7,6,1
+2026-08-27,toko,Butter Mesis,7,6,1
+27/08/2026,toko,Coklat,13,12,1
+2026-08-27,toko,Cokelat Keju,11,10,1
+2026-08-27,toko,Kacang Cokelat,14,12,2
+2026-08-27,toko,Kacang Hijau,3,2,1
+2026-08-27,toko,Nanas,6,5,1
+2026-08-27,toko,Blueberry,8,5,3
+2026-08-27,toko,Strawberry,3,2,1
+2026-08-27,toko,Srikaya,4,2,2
+2026-08-27,toko,Cream Susu Dancow,7,5,2
+2026-08-27,toko,Donat  Mesis  Cokelat,6,5,1
+27/08/2026,toko,Slice Sisir Gula,6,6,0
+2026-08-27,mobil,Butter Mesis,16,15,1
+27/08/2026,mobil,Coklat,28,27,1
+2026-08-27,mobil,Coklat Keju,27,25,2
+2026-08-27,mobil,Kacang Coklat,29,27,2
+2026-08-27,mobil,Kacang Hijau,11,8,3
+2026-08-27,mobil,Nanas,18,15,3
+2026-08-27,mobil,Blueberry,12,11,1
+2026-08-27,mobil,Strawberry,9,8,1
+2026-08-27,MOBIL,Srikaya,12,11,1
+2026-08-27,mobil,Cream Susu Dancow,16,16,0
+2026-08-27,mobil,Donat Mesis Coklat,13,12,1
+2026-08-27,mobil,Slice Sisir Gula,10,7,2
+2026-08-28,toko,Abon Saos Tomat,10,9,1
+2026-08-28,toko, Butter Mesis ,3,3,0
+2026-08-28,toko,Cokelat,17,15,2
+2026-08-28,toko,Coklat Keju,17,14,3
+2026-08-28,toko,Kacang Coklat,15,15,0
+2026-08-28,toko,Kacang Ori,6,4,2
+2026-08-28,toko,Srikaya,6,4,2
+2026-08-28,toko,Kelapa,7,6,1
+2026-08-28,toko,Slice Sisir Gula,4,2,2
+2026-08-28,Toko,Slice Sisir Cokju,5,3,2
+2026-08-28,tk,Roti Goreng Ayamsuir,14,12,2
+2026-08-28,toko,Vanilla Oreo,6,5,1
+28/08/2026,toko,Burger Daging,6,5,1
+2026-08-28,mobil,Abon Saos Tomat,16,15,1
+2026-08-28,mobil,Butter Mesis,15,14,1
+2026-08-28,mobil,Coklat,30,28,2
+2026-08-28,mobil,Coklat Keju,46,45,1
+2026-08-28,mobil,Kacang Coklat,38,35,3
+2026-08-28,mobil,Kacang Ori,18,17,1
+2026-08-28,mobil,Srikaya,16,16,0
+28/08/2026,mobil,Kelapa,16,15,1
+2026-08-28,mobil,Slice Sisir Gula,6,4,2
+2026-08-28,mobil, Slice Sisir Cokju ,18,17,1
+2026-08-28,mobil ,Roti Goreng Ayamsuir,14,12,2
+2026-08-28,mobil,Vanilla Oreo,13,11,2
+28/08/2026,Mobil,Burger Daging,8,5,3
+2026-08-29,toko ,Abon Saos Tomat,8,5,3
+2026-08-29,toko,Boy,5,2,3
+2026-08-29,toko,Coklat,5,4,1
+2026-08-29,toko,coklat keju,4,3,1
+2026-08-29,toko,Keju Susu,2,2,0
+2026-08-29,toko,Kacang Coklat,11,8,3
+2026-08-29,toko,Kacang Merah,7,5,2
+2026-08-29,toko ,Durian,4,3,1
+2026-08-29,toko,Srikaya,5,4,1
+2026-08-29,toko,Cream Susu Dancow,6,3,3
+29/08/2026,toko,Cream Mocca,6,3,3
+2026-08-29,toko,CumCum Fla,6,3,3
+2026-08-29,toko,Donat Mesis Coklat,5,3,2
+2026-08-29,toko,Donat Mesis Rainbow,4,2,2
+2026-08-29,toko, Slice Sisir Keju ,5,4,1
+2026-08-29,toko,Slice Sisir Cokju,7,4,3
+2026-08-29,mobil,Abon Saos Tomat,7,6,1
+2026-08-29,mobil,Boy,6,4,2
+2026-08-29,mobil,Coklat,10,8,2
+2026-08-29,mobil,Coklat Keju,7,4,3
+2026-08-29,mobil,Keju Susu,5,5,0
+2026-08-29,mobil,Kacang Coklat,7,6,1
+2026-08-29,mobil,Kacang Merah,3,3,0
+2026-08-29,Mobil,Durian,1,1,0
+2026-08-29,mobil,Srikaya,4,2,2
+2026-08-29,mobil, Cream Susu Dancow ,3,1,2
+2026-08-29,mobil,Cream Mocca,4,3,1
+2026-08-29,mobil,CumCum Fla,9,6,3
+2026-08-29,mobil,Donat Mesis Coklat,5,3,2
+2026-08-29,mobl,Donat Mesis Rainbow,6,5,1
+2026-08-29,mobil,Slice Sisir Keju,7,6,1
+2026-08-29,mobil,Slice Sisir Cokju,3,1,2
+2026-08-30,toko,Abon Saos Tomat,4,2,2
+2026-08-30,toko,Coklat,11,8,3
+2026-08-30,toko,Coklat Keju,10,9,1
+2026-08-30,toko,Kacang Coklat,5,3,2
+2026-08-30,toko,Kacang Merah,7,4,3
+2026-08-30,toko,Nanas,2,2,0
+2026-08-30,toko,CumCum Fla,2,1,1
+30/08/2026,toko,Slice Sisir Keju,2,1,1
+2026-08-30,Mobil,Abon Saos Tomat,4,2,2
+2026-08-30,mobil,Coklat,10,7,3
+2026-08-30,mobil,Coklat Keju,10,8,2
+2026-08-30,mobil,Kacang Coklat,10,9,1
+2026-08-30,mobil,kacang merah,7,5,2
+2026-08-30,mobil,Nanas,4,2,2
+2026-08-30,MOBIL,CumCumFla,5,3,2
+2026-08-30,mobil,Slice Sisir Keju,4,2,2
+2026-08-31,toko,Abon Saos Tomat,4,4,0
+2026-08-31,tk,Butter Mesis,6,6,0
+31/08/2026,toko, Coklat ,15,13,2
+2026-08-31,toko,Coklat Keju,11,10,1
+2026-08-31,toko,Keju Susu,5,4,1
+2026-08-31,toko, Kacang Keju ,5,4,1
+2026-08-31,toko,Kacang Coklat,16,16,0
+2026-08-31,toko,Kacang Ori,8,8,0
+2026-08-31,toko,Nanas,3,1,2
+2026-08-31,TOKO,Cream Mocca,3,2,1
+2026-08-31,tk,Sosis Keju,10,7,3
+2026-08-31,toko,CumCum Fla,5,5,0
+2026-08-31,toko,Donat Mesis Rainbow,10,7,3
+2026-08-31,toko, Donat Keju ,4,2,2
+2026-08-31,toko,Slice Sisir Keju,11,9,2
+2026-08-31,tk,SLICE SISR GULA,4,3,1
+2026-08-31,toko, Slice Sisir Cokju ,5,3,2
+2026-08-31,toko,Roti Goreng Ayamsuir,4,3,1
+2026-08-31,toko,Roti Gembong,4,1,3
+2026-08-31,mobil,Abon Saos Tomat,7,6,1
+2026-08-31,Mobil,Butter Mesis,11,11,0
+31/08/2026,mobil,Coklat,20,18,2
+2026-08-31,mobil,Coklat Keju,9,8,1
+2026-08-31,mobil,Keju Susu,5,4,1
+2026-08-31,mobil,Kacang Keju,7,5,2
+2026-08-31,mobil,Kacang Coklat,25,24,1
+2026-08-31,mobil,kacang ori,9,6,3
+31/08/2026,mobil,Nanas,3,3,0
+2026-08-31,mobil,Cream Mocca,9,6,3
+2026-08-31,mobil,Sosis Keju,8,6,2
+2026-08-31,mobil,CumCu Fla,8,8,0
+2026-08-31,mobil,Donat Mesis Rainbow,13,12,1
+2026-08-31,mobil,Donat Keju,4,3,1
+2026-08-31,Mobil,Slice Sisir Keju,13,12,1
+2026-08-31,mobil,Slice Sisir Gula,9,8,1
+2026-08-31,mobil,Slice Sisir Cokju,7,5,2
+2026-08-31,mobil,Roti Goreng Ayamsuir,7,6,1
+2026-08-31,mobil,Roti Gembong,8,6,2
+2026-09-01,toko,Boy,7,6,1
+01/09/2026,toko,Coklat,11,9,2
+01/09/2026,toko,Coklat Keju,11,11,0
+2026-09-01,toko,Keju Susu,6,3,3
+2026-09-01,toko,Kacang Coklat,12,11,1
+2026-09-01,toko,Kacang Ori,5,3,2
+2026-09-01,toko,Blueberry,3,3,0
+2026-09-01,toko,Srikaya,12,9,3
+2026-09-01,toko,Cream Mocca,8,6,2
+2026-09-01,toko,Sosis Keju,4,3,1
+2026-09-01,toko,Donat Mesis Coklat,13,10,3
+2026-09-01,tk,Donat Mesis Rainbow,2,1,1
+2026-09-01,toko,Slice Sisir Gula,10,7,3
+2026-09-01,toko,Slice Sisir Cokju,10,7,3
+2026-09-01,mobil,Boy,6,5,1
+2026-09-01,mobil,Coklat,19,18,1
+2026-09-01,mobil,Coklat Keju,17,16,1
+2026-09-01,mobil,Keju Susu,6,6,0
+2026-09-01,mobil,Kacang Coklat,13,12,1
+2026-09-01,mobil,Kacang Ori,6,6,0
+2026-09-01,mobil,Blueberry,8,8,0
+01/09/2026,mobil,Srikaya,8,5,3
+2026-09-01,mobil,Cream Mocca,2,2,0
+2026-09-01,mobil,Sosis Keju,11,10,1
+2026-09-01,mobil,Donat Mesis Coklat,9,7,2
+2026-09-01,mobil,Donat Mesis Rainbow,12,11,1
+2026-09-01,mobil,Slice Sisir Gula,9,8,1
+2026-09-01,mobil, Slice Sisir Cokju ,9,9,0
+2026-09-02,toko, Coklat ,9,9,0
+2026-09-02,toko,Coklat Keju,13,12,1
+2026-09-02,toko,Kacang Coklat,11,8,3
+2026-09-02,toko,Kacang Ori,12,11,1
+2026-09-02,toko,Kacang Merah,4,3,1
+2026-09-02,toko,Donat Mesis Rainbow,6,6,0
+2026-09-02,toko,Donat Keju,6,4,2
+2026-09-02,toko,Slice Sisir Mesis Coklat,9,7,2
+2026-09-02,toko,SLICE SISIR GULA,3,3,0
+2026-09-02,Toko,Slice Sisir Cokju,7,6,1
+2026-09-02,TOKO,Roti Goreng Ayamsuir,7,5,2
+2026-09-02,toko,ROLL ABON SAPI MAYO,6,4,2
+02/09/2026,toko,Burger Daging,4,2,2
+2026-09-02,toko,Roti Gembong,6,6,0
+2026-09-02,mobil,Coklat,22,21,1
+02/09/2026,mobil,Coklat Keju,30,29,1
+2026-09-02,mobil,Kacang Coklat,27,24,3
+2026-09-02,mobil,Kacang Ori,18,16,2
+2026-09-02,mobil,kacang merah,18,17,1
+2026-09-02,mobil,Donat Mesis Rainbow,10,10,0
+2026-09-02,mobil,Donat Keju,12,9,3
+2026-09-02,mobil,Slice Sisir Mesis Coklat,16,14,2
+02/09/2026,mobil,Slice Sisir Gula,30,28,2
+2026-09-02,mobil,Slice Sisir Cokju,11,11,0
+2026-09-02,mobil,Roti Goreng Ayamsuir,11,9,2
+2026-09-02,mobil,Roll Abon Sapi Mayo,3,2,1
+2026-09-02,mobil,Burger Daging,5,3,2
+2026-09-02,mobil,Roti Gembong,11,8,3
+2026-09-03,toko,Coklat,16,15,1
+2026-09-03,toko,Coklat Keju,12,10,2
+03/09/2026,toko,Kacang Keju,9,8,1
+2026-09-03,toko,KACANG COKLAT,17,16,1
+2026-09-03,Toko,Nanas,4,3,1
+2026-09-03,toko,Srikaya,5,5,0
+2026-09-03,toko,KELAPA,5,2,3
+2026-09-03,toko,Cream Mocca,6,4,2
+2026-09-03,toko,CumCum Fla,5,2,3
+2026-09-03,mobil,Coklat,33,32,1
+2026-09-03,mobil,Coklat Keju,36,33,3
+2026-09-03,mobil,Kacang Keju,18,18,0
+2026-09-03,mobil,Kacang Coklat,33,33,0
+2026-09-03,Mobil,Nanas,14,12,2
+2026-09-03,mobil,Srikaya,10,9,1
+2026-09-03,mobil,Kelapa,12,11,1
+2026-09-03,mobil,Cream Mocca,13,12,1
+2026-09-03,mobil,CumCum Fla,22,21,1
+2026-09-04,TOKO,Abon Saos Tomat,8,6,2
+04/09/2026,toko,Boy,3,2,1
+04/09/2026,toko,Coklat,13,11,2
+04/09/2026,toko,Coklat Keju,9,8,1
+2026-09-04,toko,Kacang Coklat,13,11,2
+2026-09-04,toko,Kacang Hijau,4,3,1
+2026-09-04,toko,Durian,8,7,1
+2026-09-04,toko,Blueberry,8,7,1
+2026-09-04,toko,Strawberry,5,3,2
+04/09/2026,toko,Srikaya,4,3,1
+2026-09-04,toko ,Kelapa,7,7,0
+2026-09-04,toko,Cream Mocca,7,6,1
+2026-09-04,toko,Sosis Keju,6,3,3
+2026-09-04,toko,CumCum Fla,9,8,1
+2026-09-04,toko,Donat Mesis Rainbow,6,5,1
+2026-09-04,toko,Donat Keju,8,6,2
+2026-09-04,toko,Slice Sisir Mesis Coklat,6,5,1
+04/09/2026,toko,Roti Goreng Ayamsuir,3,2,1
+2026-09-04,mobil,Abon Saos Tomat,18,15,3
+2026-09-04,mobil,Boy,12,10,2
+2026-09-04,mobil,Coklat,31,30,1
+2026-09-04,mobil,Cokelat Keju,22,21,1
+2026-09-04,mobil,Kacang Coklat,34,31,3
+2026-09-04,MOBIL,Kacang Ori,5,3,2
+2026-09-04,mobil,Kacang Hijau,16,14,2
+2026-09-04,mobil,Durian,17,14,3
+2026-09-04,mobil,Blueberry,14,11,3
+2026-09-04,mobil,Straberry,14,12,2
+2026-09-04,mobil,Srikaya,3,2,1
+2026-09-04,mobil,Kelapa,11,10,1
+2026-09-04,mobil,Cream Mocca,9,7,2
+2026-09-04,mobil,Sosis Keju,13,12,1
+2026-09-04,mobil,CumCum Fla,13,10,3
+2026-09-04,mobil ,Donat Mesis Rainbow,12,9,3
+2026-09-04,mobil,Donat Keju,13,13,0
+2026-09-04,mobil,Slice Sisir Keju,5,3,2
+2026-09-04,mobil,Slice Sisir Mesis Coklat,19,19,0
+04/09/2026,mobil,Roti Goreng Ayamsuir,13,10,3
+2026-09-05,toko,Coklat,12,9,3
+2026-09-05,tk,Coklat Keju,14,13,1
+2026-09-05,toko,KEJU SUSU,7,7,0
+2026-09-05,toko,Kacang Coklat,13,12,1
+2026-09-05,toko,Nanas,5,4,1
+2026-09-05,tk,Blueberry,8,7,1
+2026-09-05,toko,Cream Mocca,2,2,0
+2026-09-05,toko,Sosis Keju,4,2,2
+2026-09-05,toko,CumCum Fla,3,1,2
+05/09/2026,toko,Donat Mesis Rainbow,4,1,3
+2026-09-05,toko,Donat Keju,1,1,0
+2026-09-05,toko,Roti Goreng Ayamsuir,3,1,2
+2026-09-05,toko,Roti Gembong,3,1,2
+2026-09-05,mobil,Cokelat,10,8,2
+2026-09-05,mobil,Coklat Keju,9,6,3
+2026-09-05,mobil ,KEJU SUSU,7,5,2
+2026-09-05,mobil,Kacang  Coklat,14,14,0
+2026-09-05,mobil,Nanas,9,8,1
+2026-09-05,mobil,Blueberry,7,5,2
+2026-09-05,mobil,Cream Mocca,8,6,2
+2026-09-05,Mobil,Sosis Keju,8,5,3
+2026-09-05,mobl,CumCum  Fla,6,5,1
+2026-09-05,mobil,donat mesis rainbow,6,3,3
+2026-09-05,mobil,Donat Keju,7,4,3
+2026-09-05,mobl,Roti Goreng Ayamsuir,11,10,1
+2026-09-06,toko,Boy,4,4,0
+2026-09-06,toko, Coklat ,4,4,0
+2026-09-06,toko,Coklat Keju,6,4,2
+2026-09-06,toko,Kacang Keju,7,4,3
+2026-09-06,toko ,kacang coklat,10,7,3
+2026-09-06,toko,Nanas,2,1,1
+2026-09-06,toko, Blueberry ,4,2,2
+2026-09-06,toko,Srikaya,5,3,2
+2026-09-06,toko,Donat Mesis Coklat,7,5,2
+2026-09-06,toko,Donat Keju,4,1,3
+2026-09-06,toko,Roti Goreng Ayamsuir,3,1,2
+2026-09-06,mobil,Boy,9,7,2
+2026-09-06,mobil,Coklat,14,13,1
+2026-09-06,mobil,Coklat Keju,7,7,0
+2026-09-06,mobil,Kacang Keju,10,9,1
+2026-09-06,mobil,Kacang Coklat,12,10,2
+06/09/2026,mobil ,Nanas,7,5,2
+2026-09-06,mobil,Blueberry,6,4,2
+2026-09-06,mobil,SRIKAYA,6,3,3
+2026-09-06,mobil,Donat Mesis Cokelat,6,6,0
+2026-09-06,mobil,Donat Keju,2,2,0
+2026-09-06,mobil ,Roti Goreng Ayamsuir,5,3,2
+2026-09-07,toko,Abon  Saos  Tomat,7,6,1
+2026-09-07,toko,Coklat,12,9,3
+2026-09-07,toko,Coklat  Keju,13,13,0
+2026-09-07,toko,keju susu,4,2,2
+2026-09-07,toko,Kacang Coklat,18,16,2
+2026-09-07,toko,Strawberry,7,4,2
+2026-09-07,toko,Kelapa,9,6,3
+2026-09-07,toko,CREAM MOCCA,5,3,2
+2026-09-07,tk,Sosis Keju,12,10,2
+2026-09-07,toko,CumCum Fla,9,7,2
+2026-09-07,toko,Donat Mesis Rainbow,5,4,1
+2026-09-07,toko,Slice Sisir Keju,5,4,1
+2026-09-07,toko,Slice Sisir Mesis Coklat,8,7,1
+2026-09-07,toko,Slice Sisir Cokju,8,4,3
+2026-09-07,TOKO,Roti Goreng Ayamsuir,10,10,0
+2026-09-07,toko,Vanilla Oreo,7,5,2
+2026-09-07,mobil,Abon Saos Tomat,9,9,0
+2026-09-07,mobil,Coklat,37,36,1
+2026-09-07,mobil,Coklat Keju,34,31,3
+2026-09-07,mobil,Keju Susu,9,9,0
+2026-09-07,mobil,Kacang Coklat,26,25,1
+2026-09-07,mobil,Strawberry,13,11,2
+2026-09-07,mobil,Kelapa,27,26,1
+2026-09-07,mobil,Cream Mocca,15,12,3
+2026-09-07,MOBIL,Sosis Keju,20,18,2
+2026-09-07,mobil,CuCum Fla,14,14,0
+2026-09-07,mobil, Donat Mesis Rainbow ,16,15,1
+2026-09-07,mobil,Slice Sisir Keju,26,23,3
+2026-09-07,mobil,Slice Sisir Mesis Coklat,9,9,0
+2026-09-07,mobil,Slice Sisir Cokju,15,14,1
+2026-09-07,mobil,Roti Goreng Ayamsuir,13,11,2
+2026-09-07,mobl,Vanilla Oreo,17,17,0
+08/09/2026,toko,abon saos tomat,7,6,1
+2026-09-08,toko,Boy,14,11,3
+2026-09-08,toko,Coklat,19,18,1
+2026-09-08,toko,Coklat Keju,13,13,0
+08/09/2026,toko,Kacang Keju,10,7,3
+2026-09-08,toko,Kacang Coklat,17,16,1
+2026-09-08,toko,Nanas,9,9,0
+2026-09-08,toko,Srikaya,8,6,2
+2026-09-08,toko,CREAM SSU DANCOW,11,9,2
+08/09/2026,toko,Sosis  Keju,7,7,0
+2026-09-08,toko,Donat Mesis Rainbow,2,2,0
+2026-09-08,toko,Slice Sisir Keju,6,5,1
+2026-09-08,toko,Slice Sisir Mesis Coklat,5,4,1
+2026-09-08,toko,Slice Sisir Cokju,9,6,3
+2026-09-08,mobil,Abon Saos Tomat,14,11,3
+2026-09-08,mobil,Boy,14,11,3
+2026-09-08,mobil,Coklat,36,36,0
+2026-09-08,mobil,Coklat Keju,29,27,2
+2026-09-08,mobil,Kacang Keju,11,9,2
+2026-09-08,mobil,Kacang Coklat,43,42,1
+2026-09-08,mobil,Nanas,18,15,3
+2026-09-08,Mobil,Srikaya,25,23,2
+08/09/2026,mobil,Cream Susu Dancow,11,8,3
+2026-09-08,mobil,Sosis Keju,8,7,1
+2026-09-08,mobil,Donat Mesis Rainbow,14,13,1
+2026-09-08,Mobil,slice sisir keju,11,9,2
+2026-09-08,mobil,Slice Sisir Mesis Coklat,24,23,1
+2026-09-08,mobil,Slice Sisir Cokju,16,14,2
+2026-09-09,toko,Abon Saos Tomat,4,3,1
+2026-09-09,toko, Cokelat ,12,12,0
+2026-09-09,toko,COKLAT KEJU,15,13,2
+2026-09-09,toko,Kacang Keju,6,5,1
+2026-09-09,toko,Kacang Coklat,14,13,1
+2026-09-09,toko,Nanas,6,5,1
+09/09/2026,toko,Kelapa,14,12,2
+2026-09-09,toko,Cream Mocca,3,1,2
+2026-09-09,toko,CumCum Fla,7,4,3
+2026-09-09,toko,Donat Mesis Coklat,2,2,0
+2026-09-09,toko,Donat Mesis Rainbow,9,8,1
+2026-09-09,toko,Slice Sisir Cokju,9,7,2
+2026-09-09,toko,Burger Daging,8,6,2
+2026-09-09,mobil,Abon Saos Tomat,9,6,3
+2026-09-09,mobil,Coklat,38,38,0
+2026-09-09,mobil,Coklat Keju,39,36,3
+2026-09-09,mobil,Kacang Keju,11,10,1
+2026-09-09,mobil,Kacang Coklat,33,30,3
+2026-09-09,mobil,NANAS,20,18,2
+2026-09-09,mobil,Kelapa,22,22,0
+09/09/2026,mobil,Cream Mocca,23,20,3
+2026-09-09,mobil,CumCum Fla,15,14,1
+2026-09-09,mobil,Donat Mesis Coklat,13,12,1
+2026-09-09,MOBIL,Donat Mesis Rainbow,23,20,3
+2026-09-09,mobil,Slice Sisir Cokju,17,16,1
+2026-09-09,mobil,Burger Daging,10,7,3
+2026-09-10,toko,Abon Saos Tomat,8,6,2
+2026-09-10,toko,coklat,19,17,2
+2026-09-10,toko,Coklat Keju,16,15,1
+2026-09-10,toko,Kacang Coklat,6,4,2
+2026-09-10,toko,Kacang  Merah,7,6,1
+2026-09-10,tk,Blueberry,11,10,1
+2026-09-10,toko,Srikaya,7,6,1
+2026-09-10,toko,Cream Susu Dancow,5,4,1
+2026-09-10,toko,Donat Mesis Rainbow,10,9,1
+2026-09-10,toko,Donat Keju,11,9,2
+2026-09-10,toko,Slice Sisir Gula,6,3,3
+2026-09-10,toko,Slice Sisir Cokju,6,4,2
+2026-09-10,toko,Vanilla Oreo,9,6,3
+2026-09-10,toko,Roti Gembong,5,4,1
+2026-09-10,mobil,Abon Saos Tomat,11,9,2
+10/09/2026,mobil,COKLAT,29,27,2
+2026-09-10,mobil,Coklat  Keju,41,41,0
+2026-09-10,mobil,Kacang Coklat,36,34,2
+2026-09-10,mobil,Kacang Merah,14,13,1
+2026-09-10,mobil , Blueberry ,18,15,3
+2026-09-10,mobil,srikaya,19,18,1
+2026-09-10,MOBIL,Cream Susu Dancow,19,19,0
+2026-09-10,mobil,Donat Mesis Rainbow,16,15,1
+2026-09-10,mobil,Donat Keju,27,25,2
+2026-09-10,mobil,Slice Sisir Gula,8,7,1
+2026-09-10,mobil,Slice Sisir Cokju,25,22,3
+2026-09-10,mobil,Vanill Oreo,17,14,3
+2026-09-10,mobil,Roti Gembong,6,5,1
+2026-09-11,toko,Coklat,14,12,2
+2026-09-11,toko,Coklat Keju,16,16,0
+2026-09-11,toko,Keju Susu,10,9,1
+2026-09-11,toko,Kacang Keju,6,6,0
+2026-09-11,toko,Kacang Coklat,23,22,1
+2026-09-11,toko,Kacang Hijau,10,7,3
+2026-09-11,toko, Cream Mocca ,10,9,1
+2026-09-11,toko,Sosis Keju,11,9,2
+2026-09-11,toko,Donat Mesis Coklat,10,7,3
+2026-09-11,toko,Donat Mesis Rainbow,9,6,3
+11/09/2026,toko,Slice Sisir Keju,9,8,1
+2026-09-11,toko,Slice Sisir Mesis Cokelat,4,4,0
+2026-09-11,toko,Slice Sisir Gula,10,8,2
+2026-09-11,toko,Vanilla Oreo,8,7,1
+2026-09-11,toko,Roll Abon Sapi Mayo,4,3,1
+2026-09-11,Toko,Burger Daging,6,3,3
+2026-09-11,mobil,Coklat,14,13,1
+2026-09-11,mobil ,Coklat Keju,21,19,2
+2026-09-11,mobl,Keju Susu,11,9,2
+2026-09-11,mobil,Kacang Keju,5,5,0
+2026-09-11,mobil,Kacang  Coklat,33,32,1
+2026-09-11,mobil, Kacang Hijau ,16,13,3
+2026-09-11,mobil,Cream Mocca,12,10,2
+2026-09-11,mobil,Sosis Keju,8,5,3
+2026-09-11,mobil,Donat  Mesis  Coklat,9,7,2
+11/09/2026,mobil,Donat Mesis Rainbow,10,9,1
+2026-09-11,mobil,Slice Sisir Keju,15,12,3
+11/09/2026,mobil,Slice Sisir Mesis Coklat,9,8,1
+2026-09-11,mobil,Slice Sisir Gula,12,10,2
+2026-09-11,mobil,Vanilla Oreo,6,5,1
+2026-09-11,mobil,Roll Abon Sapi Mayo,5,4,1
+2026-09-11,mobil,Burger Daging,11,8,3
+2026-09-12,tk,Coklat,10,9,1
+2026-09-12,TOKO,Coklat Keju,9,7,2
+2026-09-12,toko,Kacang Coklat,7,7,0
+2026-09-12,toko,Kacang Hijau,2,1,1
+2026-09-12,toko ,Kelapa,6,6,0
+2026-09-12,toko,CumCum Fla,5,3,2
+2026-09-12,tk,Donat Keju,4,2,2
+2026-09-12,toko,Slice Sisir Keju,2,1,1
+12/09/2026,TOKO,Slice Sisir Cokju,7,6,1
+2026-09-12,toko,Roti Goreng Ayamsuir,3,2,1
+2026-09-12,mobil,Coklat,15,12,3
+2026-09-12,mobil,Coklat Keju,18,16,2
+2026-09-12,mobil,Kacang Coklat,8,6,2
+2026-09-12,mobil,Kacang Hijau,5,4,1
+2026-09-12,mobil,Kelapa,7,5,2
+2026-09-12,mobil,CumCum Fla,4,3,1
+2026-09-12,mobil,Donat Keju,6,5,1
+2026-09-12,mobil,Slice Sisir Keju,4,3,1
+2026-09-12,mobil,Slice Sisir Cokju,5,2,3
+2026-09-12,mobil,Roti Goreng Ayamsuir,2,2,0
+2026-09-12,mobil,Burger Daging,4,2,2
+13/09/2026,toko,Abon Saos Tomat,2,2,0
+2026-09-13,toko ,Boy,3,2,1
+2026-09-13,toko,Coklat,3,2,1
+2026-09-13,toko,Coklat Keju,4,1,3
+2026-09-13,toko,Keju Susu,4,4,0
+13/09/2026,toko,Kacang Keju,3,2,1
+2026-09-13,toko,Kacang Coklat,7,5,2
+2026-09-13,toko,Kacang Hiau,3,3,0
+2026-09-13,toko,Srikaya,8,5,3
+2026-09-13,toko,CREAM SUSU DANCOW,3,1,2
+2026-09-13,toko,Donat Mesis Coklat,5,3,2
+2026-09-13,toko,Roti Goreng Ayamsuir,6,3,3
+2026-09-13,toko,Vanilla Oreo,5,4,1
+2026-09-13,mobil,ABON SAOS TOMAT,5,3,2
+2026-09-13,mobil,Boy,2,1,1
+2026-09-13,mobil,Cokelat,7,5,2
+2026-09-13,mobil,COKLAT KEJU,6,3,3
+2026-09-13,mobil,Keju Susu,5,4,1
+2026-09-13,mobil,kacang keju,3,3,0
+2026-09-13,mobil,Kacang Coklat,5,3,2
+2026-09-13,mobil,Kacang Hijau,8,5,3
+2026-09-13,mobil,Srikaya,2,2,0
+2026-09-13,mobil,Cream Susu Dancow,5,3,2
+13/09/2026,mobil,Donat Mesis Cokelat,7,6,1
+2026-09-13,mobil,Roti Goreng Ayamsuir,3,3,0
+2026-09-13,mobil,Vanilla Oreo,6,4,2
+2026-09-14,toko,Abon Saos Tomat,9,8,1
+2026-09-14,toko,Butter Mesis,11,10,1
+2026-09-14,toko,Coklat,17,16,1
+2026-09-14,toko,Cokelat Keju,9,6,3
+2026-09-14,toko,Kacang Coklat,9,8,1
+14/09/2026,toko,Kacang Ori,8,5,3
+2026-09-14,toko,Kacang Merah,7,7,0
+2026-09-14,tk,Nanas,3,1,2
+2026-09-14,toko,Strawberry,10,8,2
+2026-09-14,toko,Sosis Keju,11,9,2
+2026-09-14,toko,Slice Sisir Mesis Coklat,2,1,1
+2026-09-14,toko,Slice Sisir Gula,4,3,1
+2026-09-14,toko,Slice Sisir Cokju,5,3,2
+2026-09-14,toko,Roti Goreng Ayamsuir,7,6,1
+2026-09-14,toko,Vanilla Oreo,6,3,3
+2026-09-14,toko,Burger Daging,7,4,3
+2026-09-14,mobil,ABON SAOS TOMAT,18,16,2
+2026-09-14,Mobil,butter mesis,16,14,2
+2026-09-14,mobil,Coklat,40,39,1
+2026-09-14,mobil,Coklat Keju,22,21,1
+2026-09-14,mobil,Kacang Coklat,30,28,2
+2026-09-14,mobl,Kacang Ori,17,14,3
+2026-09-14,mobil,Kacang Merah,12,9,3
+2026-09-14,mobil,Nanas,12,11,1
+2026-09-14,mobil,Strawberry,11,10,1
+2026-09-14,mobil,Sosis Keju,18,16,2
+2026-09-14,mobil,Slice Sisir Mesis Coklat,19,18,1
+2026-09-14,mobil,Slice Sisir Gula,12,9,3
+2026-09-14,mobil,Slice Sisir Cokju,12,9,3
+2026-09-14,mobil,Roti Goreng Ayamsuir,14,13,1
+14/09/2026,mobil, Vanilla Oreo ,11,11,0
+2026-09-14,mobil,Burger Daging,16,13,3
+15/09/2026,tk,Butter Mesis,2,2,0
+2026-09-15,toko,Coklat,13,12,1
+2026-09-15,toko,Coklat Keju,26,23,3
+2026-09-15,toko,Kacang Keju,10,8,2
+15/09/2026,toko,Kacang Coklat,12,11,1
+2026-09-15,toko,Kacang Ori,7,4,3
+2026-09-15,tk,Kacang Merah,7,6,1
+2026-09-15,toko,Blueberry,7,5,2
+2026-09-15,toko,Srikaya,10,8,2
+2026-09-15,toko,Kelapa,6,4,2
+2026-09-15,toko,Cream Susu Dancow,6,6,0
+2026-09-15,toko,Slice Sisir Gula,6,5,1
+2026-09-15,toko,Slice Sisir Cokju,4,1,3
+2026-09-15,toko,Vanilla Oreo,4,4,0
+2026-09-15,mobil,Butter Mesis,23,21,2
+2026-09-15,mobil,Coklat,30,27,3
+2026-09-15,mobil,Coklat Keju,28,27,1
+2026-09-15,mobil,Kacang Keju,9,8,1
+2026-09-15,mobil,Kacang Coklat,23,21,2
+2026-09-15,mobil,Kacang Ori,8,8,0
+2026-09-15,mobil,Kacang Merah,16,13,3
+2026-09-15,mobil,Blueberry,17,15,2
+2026-09-15,mobil,Srikaya,9,7,2
+2026-09-15,mobil ,Kelapa,12,11,1
+2026-09-15,mobil,Cream Susu Dancow,11,10,1
+2026-09-15,mobil ,Slice Sisir Gula,9,8,1
+2026-09-15,mobil,Slice Sisir Cokju,10,10,0
+2026-09-15,mobil,Vanilla Oreo,9,8,1
+2026-09-16,Toko,Boy,3,2,1
+2026-09-16,toko,Butter Mesis,8,5,3
+2026-09-16,toko,Coklat,12,11,1
+16/09/2026,toko,Coklat Keju,8,8,0
+2026-09-16,toko,KacangCoklat,14,13,1
+2026-09-16,toko,Kacang Ori,6,4,2
+2026-09-16,toko,Durian,9,7,2
+2026-09-16,TOKO, Srikaya ,10,9,1
+2026-09-16,toko,Cream Mocca,5,2,3
+2026-09-16,toko,Donat  Keju,7,5,2
+2026-09-16,toko,Slice Sisir Cokju,3,1,2
+2026-09-16,mobil,Boy,11,10,1
+2026-09-16,mobil,Butter Mesis,14,11,3
+2026-09-16,mobil,Coklat,23,22,1
+2026-09-16,mobil,Coklat Keju,15,15,0
+2026-09-16,mobil,Kacang Coklat,31,31,0
+2026-09-16,mobil,Kacang Ori,7,7,0
+2026-09-16,MOBIL,DURIAN,9,8,1
+2026-09-16,mobil,Srikaya,22,21,1
+2026-09-16,Mobil,cream mocca,14,14,0
+2026-09-16,mobil,Donat Keju,10,9,1
+2026-09-16,mobil,Slice Sisir Cokju,8,6,2
+17/09/2026,Toko,Coklat,10,9,1
+2026-09-17,toko,Coklat Keju,15,14,1
+2026-09-17,toko,Kacang Keju,2,2,0
+2026-09-17,toko,Kacang Coklat,8,6,2
+2026-09-17,toko,Kacang Ori,9,7,2
+2026-09-17,toko,Kacang Merah,9,9,0
+2026-09-17,toko,Strawberry,8,5,3
+2026-09-17,toko,SOSIS KEJU,7,6,1
+2026-09-17,toko,CumCum Fla,6,5,1
+2026-09-17,toko,Donat Msis Coklat,12,12,0
+17/09/2026,toko,Slice Sisir Meis Coklat,2,1,1
+2026-09-17,toko,Vanilla Oreo,7,6,1
+2026-09-17,toko,Roll Abon Sapi Mayo,6,5,1
+2026-09-17,toko,Burger Daging,5,4,1
+2026-09-17,mobil,Coklat,31,28,3
+2026-09-17,mobil,Coklat Keju,27,26,1
+2026-09-17,mobil,Kacang Keju,14,12,2
+2026-09-17,mobil,Kacang Coklat,29,28,1
+2026-09-17,mobil,Kacan Ori,20,19,1
+2026-09-17,mobil,Kacang Merah,16,13,3
+2026-09-17,mobil,Strawberry,16,15,1
+2026-09-17,mobl,Sosis Keju,14,13,1
+2026-09-17,mobil,CumCum Fla,13,12,1
+2026-09-17,mobil,Donat Mesis Coklat,15,13,2
+2026-09-17,mobil,Slice Sisir Mesis Cokelat,5,4,1
+2026-09-17,mobil,Vanilla Oreo,25,23,2
+2026-09-17,mobil,Burger Daging,5,3,2
+2026-09-18,toko,Abon Saos Tomat,9,7,2
+2026-09-18,toko,Coklat,20,17,3
+2026-09-18,toko,Coklat Keju,13,11,2
+2026-09-18,TOKO,Keju Susu,9,6,3
+2026-09-18,toko,Kacang Keju,11,10,1
+2026-09-18,toko,Kacang Coklat,11,8,3
+2026-09-18,toko,Blueberry,6,4,2
+2026-09-18,toko,Kelapa,8,7,1
+2026-09-18,toko, Cream Mocca ,9,8,1
+2026-09-18,toko ,CumCum Fla,9,7,2
+2026-09-18,toko ,Slice Sisir Keju,7,5,2
+18/09/2026,toko,Slice Sisir Mesis Coklat,7,7,0
+2026-09-18,toko,Slice Sisir Gula,8,7,1
+2026-09-18,toko,Slice Sisir Cokju,13,10,3
+2026-09-18,toko,Vanilla Oreo,7,6,1
+2026-09-18,toko,Burger Daging,3,2,1
+2026-09-18,mobil,Abon Saos Tomat,28,25,3
+2026-09-18,mobil,Coklat,36,36,0
+2026-09-18,mobil,Coklat Keju,28,25,3
+2026-09-18,mobil,Keju Susu,9,9,0
+2026-09-18,mobil,Kacang Keju,20,19,1
+2026-09-18,mobil,Kacang Coklat,28,27,1
+2026-09-18,mobil,Blueberry,16,15,1
+2026-09-18,mobil,Kelapa,29,28,1
+2026-09-18,mobil,Cream Mocca,19,17,2
+2026-09-18,mobil,cumcum fla,20,19,1
+2026-09-18,mobil,slice sisir keju,15,13,2
+2026-09-18,mobil,Slice Sisir Mesis Coklat,11,8,3
+2026-09-18,mobil,Slice Sisir Gula,9,8,1
+2026-09-18,mobil,Slice  Sisir  Cokju,12,11,1
+2026-09-18,mobil,Vanilla Oreo,15,13,2
+2026-09-18,mobil,Burger Daging,6,6,0
+2026-09-19,toko, Coklat ,6,4,2
+2026-09-19,toko,Coklat Keju,6,5,1
+2026-09-19,toko,Kacang Keju,5,4,1
+2026-09-19,toko,Kacang Coklat,6,4,2
+2026-09-19,toko,BURGER DAGING,3,2,1
+2026-09-19,mobil,COKLAT,8,7,1
+2026-09-19,mobil,Coklat Keju,8,6,2
+2026-09-19,mobil,Kacang Keju,8,7,1
+2026-09-19,mobil,Kacang Coklat,18,17,1
+2026-09-19,mobil, CumCum Fla ,5,4,1
+2026-09-19,mobil,Burger Daging,1,1,0
+2026-09-20,toko,Coklat,11,9,2
+2026-09-20,toko,Coklat Keju,9,9,0
+2026-09-20,toko,Kacang Coklat,8,7,1
+2026-09-20,toko,Kacang Hijau,3,1,2
+2026-09-20,toko ,Blueberry,2,1,1
+2026-09-20,toko,Srikaya,3,2,1
+2026-09-20,toko,Kelapa,3,2,1
+2026-09-20,toko,Cream Mocca,5,3,2
+2026-09-20,toko,donat keju,5,2,3
+2026-09-20,mobil,Coklat,7,4,3
+2026-09-20,mobil,Coklat Keju,17,14,2
+2026-09-20,mobil,Keju Susu,3,2,1
+2026-09-20,mobil,Kacang Coklat,9,6,3
+20/09/2026,mobil,Kacang Hijau,6,5,1
+2026-09-20,mobil,Nanas,4,2,2
+2026-09-20,mobil, Blueberry ,3,2,1
+2026-09-20,mobil,Srikaya,5,4,1
+2026-09-20,mobil,Kelapa,4,3,1
+2026-09-20,mobil,Cream Mocca,6,4,2
+2026-09-20,mobil,Donat Keju,2,1,1
+2026-09-21,toko,Abon Saos Tomat,3,2,1
+2026-09-21,toko,Butter Mesis,6,4,2
+2026-09-21,toko,Coklat,16,14,2
+2026-09-21,tk,Coklat Keju,19,19,0
+2026-09-21,toko,Kacang Keju,12,10,2
+2026-09-21,toko, Kacang Coklat ,15,14,1
+2026-09-21,toko,Kacang Merah,6,5,1
+2026-09-21,toko,Nanas,7,6,1
+2026-09-21,toko,Durian,8,7,1
+2026-09-21,toko,Blueberry,5,4,1
+2026-09-21,TOKO,Cream Mocca,6,5,1
+2026-09-21,toko,donat mesis coklat,7,7,0
+2026-09-21,toko,Donat Mesis Rainbow,5,3,2
+2026-09-21,toko,Slice Sisir Mesis Coklat,5,5,0
+2026-09-21,toko,Roll Abon Sapi Mayo,4,3,1
+2026-09-21,toko,Burger Daging,3,2,1
+2026-09-21,Mobil,Abon Saos Tomat,12,11,1
+2026-09-21,mobil,Butter Mesis,17,14,2
+2026-09-21,mobil ,Coklat,20,19,1
+2026-09-21,mobil,Coklat Keju,27,26,1
+2026-09-21,mobil ,Kacang Keju,12,10,2
+2026-09-21,mobil,Kacang Coklat,28,28,0
+2026-09-21,mobil,Kacang Merah,16,14,2
+2026-09-21,mobil,Nanas,19,18,1
+2026-09-21,mobil,Durian,19,18,1
+2026-09-21,mobil,Blueberry,15,14,1
+2026-09-21,mobil,Cream Mocca,13,11,2
+21/09/2026,mobil,Donat Mesis Coklat,15,12,3
+21/09/2026,mobil,Donat Mesis Rainbow,21,18,3
+21/09/2026,mobil,Slice Sisir Mesis Coklat,7,6,1
+2026-09-21,mobil, Roll Abon Sapi Mayo ,6,5,1
+2026-09-21,mobil,Burger Daging,7,4,3
+2026-09-22,tk,Coklat,20,17,3
+2026-09-22,toko,Coklat Keju,20,18,2
+2026-09-22,toko,kacang keju,11,10,1
+2026-09-22,tk,Kacang Coklat,23,20,3
+2026-09-22,toko,kacang ori,11,10,1
+2026-09-22,toko,Kacang Hijau,9,6,2
+2026-09-22,toko,Kacang Merah,12,10,2
+2026-09-22,toko,bluebery,7,5,2
+2026-09-22,toko,Srikaya,8,5,3
+2026-09-22,toko,Kelapa,6,3,3
+2026-09-22,toko,Cream Mocca,5,4,1
+2026-09-22,toko,Sosis eju,8,6,2
+2026-09-22,toko,Slice Sisir Keju,7,6,1
+2026-09-22,toko,Vanilla Oreo,11,10,1
+2026-09-22,toko,Roll Abon Sapi Mayo,4,4,0
+2026-09-22,mobil,Coklat,34,33,1
+2026-09-22,mobil,Coklat Keju,38,38,0
+2026-09-22,mobil,Kacang Keju,26,25,1
+2026-09-22,mobil,Kacang Coklat,57,55,2
+2026-09-22,mobil,Kacang Ori,25,22,3
+2026-09-22,mobil,Kacang Hijau,24,22,2
+2026-09-22,mobil,Kacang Merah,19,17,2
+2026-09-22,mobil,BLUEBERRY,13,11,2
+2026-09-22,mobil,Srikaya,25,22,3
+2026-09-22,mobil,Kelapa,8,6,2
+2026-09-22,mobil,Cream Mocca,7,6,1
+2026-09-22,mobil,Sosis Keju,20,18,2
+22/09/2026,mobil,Slice Sisir Keju,16,14,2
+2026-09-22,mobil,VANILLA OREO,19,19,0
+2026-09-22,mobl,Roll Abon Sapi Mayo,11,9,2
+2026-09-23,Toko,Abon Saos Tomat,4,3,1
+2026-09-23,toko,Coklat,10,8,2
+2026-09-23,toko,Coklat Keju,13,13,0
+23/09/2026,toko,Kacang Keju,8,5,3
+2026-09-23,toko,Kacang Coklat,14,12,2
+2026-09-23,toko,Kacang Hijau,6,4,2
+23/09/2026,toko,Kacang Merah,11,8,3
+2026-09-23,toko,Nanas,8,6,2
+2026-09-23,toko,Blueberry,12,9,3
+2026-09-23,toko,Strawberry,7,3,3
+2026-09-23,toko,Kelapa,10,7,3
+2026-09-23,toko,Sosis Keju,9,7,2
+2026-09-23,toko,donat mesis rainbow,5,3,2
+2026-09-23,toko,Slice Sisir Keju,5,4,1
+2026-09-23,toko,slice sisir mesis coklat,9,9,0
+2026-09-23,toko,Burger Daging,7,7,0
+23/09/2026,MOBIL,Abon Saos Tomat,16,15,1
+2026-09-23,mobil,Coklat,29,27,2
+2026-09-23,mobil,Coklat  Keju,33,32,1
+2026-09-23,mobil,Kacang Keju,16,14,2
+2026-09-23,mobil,Kacang Coklat,33,32,1
+2026-09-23,mobil,Kacang Hijau,26,24,2
+2026-09-23,mobil,Kacang Merah,15,15,0
+2026-09-23,mobil,Nanas,17,15,2
+2026-09-23,mobil,Blueberry,18,18,0
+2026-09-23,mobil,STRAWBERRY,15,14,1
+2026-09-23,mobil,Kelapa,21,21,0
+2026-09-23,mobil,Sosis Keju,11,11,0
+2026-09-23,mobil,Donat Mesis Rainbow,21,18,3
+2026-09-23,mobil,Slice Sisir Keju,17,14,3
+2026-09-23,mobil,Slice Sisir Mesis Coklat,13,11,2
+2026-09-23,Mobil,Burger Daging,14,11,3
+2026-09-24,toko,Coklat,19,16,3
+2026-09-24,TOKO,Coklat Keju,18,15,3
+2026-09-24,toko,Keju Susu,8,7,1
+2026-09-24,toko,Kacang Keju,8,8,0
+2026-09-24,toko,Kacang Cokelat,14,11,3
+2026-09-24,toko,Kacang Merah,12,10,2
+2026-09-24,toko,Durian,8,6,2
+2026-09-24,toko,Srikaya,11,8,3
+2026-09-24,Toko,Cream Susu Dancow,6,4,2
+2026-09-24,toko,Cream Mocca,7,4,3
+2026-09-24,toko,Donat Mesis Coklat,10,7,3
+2026-09-24,toko,Donat Keju,9,7,2
+2026-09-24,toko,Slice Sisir Cokju,12,11,1
+2026-09-24,toko,Vanilla Oreo,6,5,1
+2026-09-24,mobil,Coklat,44,42,2
+2026-09-24,mobil,Coklat Keju,47,46,1
+2026-09-24,mobil,Keju Susu,13,11,2
+2026-09-24,mobil,Kacang Keju,16,15,1
+2026-09-24,mobil,Kacang Coklat,32,30,2
+2026-09-24,mobil,Kacang Merah,22,20,2
+24/09/2026,mobil,Durian,12,10,2
+2026-09-24,mobil,Srikaya,11,8,3
+2026-09-24,mobil,Cream Susu Dancow,14,13,1
+2026-09-24,mobil,CREAM MOCCA,26,25,1
+2026-09-24,mobil,Donat Mesis Coklat,21,19,2
+2026-09-24,mobil,Donat Keju,18,15,3
+2026-09-24,mobil,Slice Sisir Cokju,17,15,2
+2026-09-24,mobil,Vanilla Oreo,11,10,1
+2026-09-25,TOKO,Boy,10,7,3
+2026-09-25,toko,Butter Mesis,7,5,2
+2026-09-25,toko,Coklat,15,14,1
+2026-09-25,toko,Coklat Keju,13,12,1
+2026-09-25,toko,Kacang Coklat,15,14,1
+2026-09-25,toko,blueberry,5,4,1
+2026-09-25,Toko,cream susu dancow,9,9,0
+25/09/2026,toko, Donat Mesis Rainbow ,7,5,2
+2026-09-25,tk,roll abon sapi mayo,4,1,3
+2026-09-25,toko,Burger Daging,6,3,3
+2026-09-25,mobil,Boy,12,12,0
+2026-09-25,mobil,Butter Mesis,22,19,3
+2026-09-25,mobil,Coklat,21,19,2
+2026-09-25,mobil, Coklat Keju ,33,32,1
+2026-09-25,mobil,Kacang Coklat,38,35,3
+2026-09-25,mobil,Blueberry,15,15,0
+2026-09-25,mobil,Cream Susu Dancow,15,13,2
+2026-09-25,mobil,Donat Mesis Rainbow,10,9,1
+2026-09-25,mobil,Roll Abon Sapi Mayo,6,4,2
+2026-09-25,mobil,Burger Daging,11,8,3
+2026-09-26,toko,Butter Mesis,5,4,1
+2026-09-26,toko,Coklat,6,4,2
+2026-09-26,toko ,Cokelat Keju,7,6,1
+2026-09-26,toko,Kacang Coklat,5,4,1
+2026-09-26,toko,Kacang Hijau,4,1,3
+2026-09-26,toko,Nanas,3,2,1
+2026-09-26,toko ,Durian,5,4,1
+2026-09-26,toko, Blueberry ,6,4,2
+2026-09-26,toko,Cream Mocca,3,1,2
+2026-09-26,toko,Donat Mesis Coklat,4,2,2
+2026-09-26,toko,Slice Sisir Mesis Cokelat,2,1,1
+2026-09-26,mobil,Butter Mesis,6,3,3
+2026-09-26,mobil,COKLAT,12,11,1
+2026-09-26,mobil,Coklat Keju,10,8,2
+2026-09-26,mobil,Kacang Coklat,4,3,1
+26/09/2026,mobil,Kacang Hijau,5,5,0
+2026-09-26,mobil,Kacang Merah,4,3,1
+2026-09-26,mobil,NANAS,1,1,0
+2026-09-26,mobil,Durian,5,4,1
+2026-09-26,mobil,Blueberry,5,3,2
+2026-09-26,mobil,cream mocca,3,1,2
+2026-09-26,mobil,Donat Mesis Coklat,6,5,1
+2026-09-26,mobil,Slice Sisir Mesis Coklat,8,5,3
+2026-09-27,toko,Butter Mesis,6,4,2
+2026-09-27,toko ,Coklat,8,5,3
+2026-09-27,toko,Coklat Keju,9,7,2
+2026-09-27,toko,Kacang Coklat,6,5,1
+2026-09-27,toko,Strawberry,3,2,1
+2026-09-27,toko,Kelapa,5,4,1
+2026-09-27,toko,Donat Keju,2,1,1
+2026-09-27,toko,Roti Goreng Ayamsuir,4,4,0
+2026-09-27,toko, Roti Gembong ,1,1,0
+2026-09-27,mobil,butter mesis,4,1,3
+2026-09-27,mobil,Coklat,10,9,1
+2026-09-27,MOBIL,Coklat Keju,12,10,2
+2026-09-27,mobil,Kacang Coklat,6,5,1
+2026-09-27,mobil,Kacang Merah,4,4,0
+2026-09-27,mobil,Strawberry,6,5,1
+2026-09-27,mobil,Kelapa,4,3,1
+27/09/2026,mobil,CumCum Fla,3,1,2
+2026-09-27,mobil,Donat Keju,5,4,1
+2026-09-27,mobil,Roti Goreng Ayamsuir,7,5,2
+2026-09-27,mobil,Roti Gembong,4,2,2
+2026-09-28,toko,Butter Mesis,10,9,1
+2026-09-28,toko,Coklat,19,19,0
+2026-09-28,toko,Coklat Keju,22,21,1
+2026-09-28,toko,keju susu,23,22,1
+2026-09-28,toko,Kacang Coklat,13,12,1
+2026-09-28,toko,Kacang Hijau,12,9,3
+2026-09-28,toko,Durian,5,4,1
+2026-09-28,toko,STRAWBERRY,14,11,3
+2026-09-28,toko,Kelapa,5,2,3
+2026-09-28,toko,Cream Susu Dancow,4,3,1
+2026-09-28,toko,CumCum Fla,6,6,0
+2026-09-28,toko,Donat Mesis Coklat,12,10,2
+2026-09-28,toko,Slice Sisir Keju,11,8,3
+2026-09-28,toko,Slice Sisir Gula,8,8,0
+2026-09-28,toko,Slice Sisir Cokju,11,9,2
+2026-09-28,toko,Vanilla  Oreo,8,7,1
+2026-09-28,mobil,BUTTER MESIS,21,21,0
+2026-09-28,mobil,Coklat,34,32,2
+2026-09-28,mobil,Coklat Keju,40,39,1
+2026-09-28,mobil,Keju Susu,27,27,0
+2026-09-28,mobil,Kacang Coklat,35,34,1
+2026-09-28,mobil,Kacang Hijau,16,15,1
+2026-09-28,mobil,Durian,17,16,1
+2026-09-28,mobil,Strawberry,21,19,2
+2026-09-28,mobil,Kelapa,11,10,1
+2026-09-28,mobil,Cream Susu Dancow,14,13,1
+2026-09-28,mobil,CumCum Fla,13,12,1
+2026-09-28,mobl,Donat Mesis Coklat,14,14,0
+2026-09-28,mobil,Slice Sisir Keju,19,16,3
+2026-09-28,mobil,Slice Sisir Gula,17,15,2
+2026-09-28,mobil,SLICE SISIR COKJU,20,20,0
+2026-09-28,mobil,Vanilla Oreo,17,16,1
+2026-09-29,toko,Abon Saos Tomat,9,6,3
+2026-09-29,toko,Boy,10,7,3
+2026-09-29,toko,Butter Mesis,4,2,2
+2026-09-29,toko,Coklat,9,7,2
+2026-09-29,toko,Coklat  Keju,15,13,2
+2026-09-29,toko,Keju Susu,3,2,1
+2026-09-29,toko, Kacang Coklat ,22,20,2
+2026-09-29,toko,Kacang Hijau,5,5,0
+2026-09-29,toko,Nanas,5,2,3
+2026-09-29,toko,kelapa,9,7,2
+2026-09-29,toko,CumCum Fla,7,7,0
+2026-09-29,Toko,Slice Sisir Keju,2,2,0
+2026-09-29,tk,Slice Sisir Mesis Coklat,7,6,1
+2026-09-29,toko,Slice Sisir Cokju,6,3,3
+2026-09-29,TOKO,Roti Goreng Ayamsuir,8,6,2
+2026-09-29,toko,Vanilla Oreo,10,7,3
+2026-09-29,toko,Roll Abon Sapi Mayo,5,5,0
+29/09/2026,mobil,Abon Saos Tomat,12,9,3
+2026-09-29,mobil, Boy ,10,7,3
+2026-09-29,mobil,BUTTER MESIS,9,8,1
+2026-09-29,mobil,Coklat,19,18,1
+2026-09-29,mobil,Coklat Keju,24,23,1
+2026-09-29,mobil,Keju Susu,4,3,1
+2026-09-29,mobil,Kacang Coklat,31,30,1
+2026-09-29,mobil,Kacang Hijau,15,13,2
+2026-09-29,mobil,Nanas,13,12,1
+2026-09-29,mobil,Kelapa,16,16,0
+2026-09-29,mobil,CumCum Fla,13,10,3
+2026-09-29,mobil,Slice Sisir Keju,10,8,2
+2026-09-29,mobil,Slice Sisir Mesis Coklat,15,12,3
+2026-09-29,mobil,Slice Sisir Cokju,14,11,3
+2026-09-29,mobil,Roti Goreng Ayamsuir,11,11,0
+2026-09-29,mobil,Vanilla Oreo,12,9,3
+2026-09-29,mobil,Roll Abon Sapi Mayo,10,7,3
+2026-09-30,toko,Boy,5,4,1
+2026-09-30,tk,Coklat,3,3,0
+2026-09-30,toko,Coklat Keju,25,22,3
+2026-09-30,toko ,Kacang Coklat,8,7,1
+2026-09-30,toko,Kacang Ori,10,10,0
+2026-09-30,toko,Kacang Hijau,5,3,2
+2026-09-30,toko,Durian,7,4,3
+2026-09-30,toko,Kelapa,12,9,3
+2026-09-30,toko,Cream Susu Dancow,1,1,0
+2026-09-30,toko,Donat Mesis Rainbow,7,6,1
+2026-09-30,toko,slice sisir gula,10,7,3
+30/09/2026,toko,Roti Goreng Ayamsuir,5,3,2
+2026-09-30,toko,Roll Abon Sapi Mayo,6,6,0
+2026-09-30,toko, Roti Gembong ,3,2,1
+2026-09-30,mobil,Boy,17,17,0
+2026-09-30,mobil,Coklat,18,17,1
+2026-09-30,mobl,Coklat Keju,31,29,2
+2026-09-30,mobil,Kacang Coklat,26,25,0
+2026-09-30,mobil,Kacang Ori,14,14,0
+2026-09-30,mobl,Kacang Hijau,11,9,2
+2026-09-30,mobil,Durian,17,16,1
+2026-09-30,mobl,Kelapa,15,15,0
+2026-09-30,mobil,Cream Susu Dancow,14,12,2
+2026-09-30,mobil,Donat Mesis Rainbow,21,19,2
+2026-09-30,mobil,Slice Sisir Gula,20,18,2
+2026-09-30,mobil,Slice Sisir Cokju,11,9,2
+2026-09-30,mobil,Roti Goreng Ayamsuir,22,21,1
+2026-09-30,mobil,Roll Abon Sapi Mayo,12,12,0
+2026-09-30,mobil,Roti Gembong,9,6,3
+01/10/2026,toko,Boy,11,9,2
+2026-10-01,toko,Butter Mesis,9,9,0
+2026-10-01,toko,Coklat,10,9,1
+01/10/2026,toko,Coklat Keju,14,14,0
+2026-10-01,toko,Kacang Coklat,12,12,0
+01/10/2026,toko,KACANG ORI,5,4,1
+2026-10-01,toko,Kacang Hijau,7,6,1
+2026-10-01,toko,Nanas,5,3,2
+2026-10-01,toko,durian,5,3,2
+2026-10-01,toko,Blueberry,9,8,1
+2026-10-01,toko,Strawberry,3,3,0
+2026-10-01,toko,Cream Susu Dancow,8,7,1
+2026-10-01,toko,Donat Mesis Coklat,6,6,0
+2026-10-01,toko,Slice Sisir Keju,7,6,1
+2026-10-01,toko,Slice Sisir Mesis Coklat,8,5,3
+2026-10-01,toko,Slice Sisir Cokju,3,2,1
+2026-10-01,toko,Roti Goreng Ayamsuir,3,2,1
+2026-10-01,toko,Vanilla Oreo,7,5,2
+2026-10-01,mobil,Boy,17,14,3
+2026-10-01,mobil,Butter Mesis,16,15,1
+2026-10-01,mobil,Coklat,28,25,3
+2026-10-01,mobil,coklat keju,35,32,3
+2026-10-01,mobil,Kacang Coklat,27,25,2
+2026-10-01,mobil,Kacang Ori,29,29,0
+2026-10-01,mobil ,Kacang Hijau,16,16,0
+2026-10-01,mobil,Nanas,13,12,1
+2026-10-01,mobil,Durian,17,16,1
+2026-10-01,MOBIL,Blueberry,19,16,3
+2026-10-01,mobil,Strawberry,15,14,1
+2026-10-01,mobil,Cream  Susu  Dancow,18,18,0
+2026-10-01,mobil,Donat Mesis Coklat,15,13,2
+2026-10-01,mobil,Slice Sisir Keju,15,14,1
+2026-10-01,mobil,Slice Sisir Mesis Coklat,23,22,1
+2026-10-01,mobil,Slice  Sisir  Cokju,15,12,3
+2026-10-01,mobil,Roti Goreng Ayamsuir,12,12,0
+2026-10-01,mobil,Vanilla Oreo,9,7,2
+2026-10-02,toko,Abon Saos Tomat,13,11,2
+2026-10-02,toko,Coklat,5,5,0
+2026-10-02,toko,Coklat Keju,24,24,0
+2026-10-02,toko,Kacang Keju,7,5,2
+2026-10-02,toko,Kacang Coklat,18,17,1
+2026-10-02,toko,Kacang Hijau,5,3,2
+2026-10-02,toko,Strawberry,13,11,2
+2026-10-02,toko,Kelapa,7,7,0
+2026-10-02,toko,Donat Keju,11,10,1
+2026-10-02,toko,Slice Sisir Keju,13,10,3
+2026-10-02,toko,Slice Sisir Gula,9,7,2
+2026-10-02,toko,Slice Sisir Cokju,6,4,2
+2026-10-02,toko,Vanilla Oreo,11,9,2
+2026-10-02,mobil,Abon Saos Tomat,16,14,2
+2026-10-02,mobil,Coklat,16,15,1
+2026-10-02,mobil,Coklat Keju,26,25,1
+02/10/2026,mobil,Kacang Keju,4,4,0
+2026-10-02,mobil,Kacang Coklat,35,33,2
+02/10/2026,mobil,Kacang Hijau,16,14,2
+2026-10-02,mobil,Strawberry,11,10,1
+2026-10-02,mobil,Kelapa,11,9,2
+2026-10-02,MOBIL,Donat Keju,10,9,1
+2026-10-02,mobil,Slice Sisir Keju,17,16,1
+2026-10-02,mobil,Slice  Sisir  Gula,10,9,1
+2026-10-02,mobil,Slice Sisir Cokju,10,9,1
+2026-10-02,mobil,Vanilla Oreo,15,14,1
+2026-10-03,toko,Coklat,9,8,1
+2026-10-03,toko,Coklat Keju,5,3,2
+2026-10-03,toko,Kacang Keju,5,2,3
+2026-10-03,toko,Kacang Coklat,11,10,1
+2026-10-03,toko,Kacang Hijau,7,3,3
+2026-10-03,tk,Nanas,3,2,1
+03/10/2026,toko,Srikaya,6,3,3
+2026-10-03,toko,CREAM MOCCA,4,4,0
+2026-10-03,toko,sosis keju,4,3,1
+2026-10-03,toko,Donat Mesis Coklat,3,2,1
+2026-10-03,toko,Vanilla Oreo,5,3,2
+2026-10-03,mobil,Butter Mesis,6,5,1
+2026-10-03,mobil,Coklat,12,10,2
+2026-10-03,mobil, Coklat Keju ,22,21,1
+2026-10-03,mobil,Kacang Keju,6,6,0
+03/10/2026,mobil,Kacang Coklat,8,6,2
+2026-10-03,mobil,Kacang Hijau,8,7,1
+2026-10-03,mobil , Nanas ,5,3,2
+2026-10-03,mobil,Srikaya,7,4,3
+2026-10-03,mobil,Cream Mocca,6,5,1
+2026-10-03,mobil,Sosis Keju,6,5,1
+2026-10-03,mobil,Donat Mesis Coklat,3,3,0
+2026-10-03,mobil,Vanilla Oreo,4,1,3
+2026-10-04,toko,Boy,4,2,2
+2026-10-04,toko,Coklat,7,4,3
+2026-10-04,toko ,coklat keju,4,3,1
+2026-10-04,toko,Kacang Keju,3,1,2
+04/10/2026,toko,Kacang Cokelat,6,6,0
+04/10/2026,toko,Kacang Merah,2,2,0
+2026-10-04,toko, Nanas ,5,4,1
+2026-10-04,toko,DURIAN,4,3,1
+2026-10-04,toko,Strawberry,5,5,0
+2026-10-04,toko,DONAT MESIS COKLAT,3,2,1
+2026-10-04,toko,Donat Mesis Rainbow,3,1,2
+2026-10-04,toko,Slice Sisir Keju,4,1,3
+2026-10-04,toko,Slice Sisir Mesis Coklat,4,2,2
+2026-10-04,toko,Slice Sisir Gula,4,3,1
+2026-10-04,mobil,Boy,4,1,3
+2026-10-04,mobil ,Butter Mesis,5,4,1
+2026-10-04,mobil,Coklat,12,11,1
+2026-10-04,mobil,Coklat Keju,5,3,2
+2026-10-04,mobil,Kacang Keju,9,6,3
+2026-10-04,mobil,Kacang Coklat,8,7,1
+2026-10-04,mobil,Kacang Merah,2,1,1
+2026-10-04,mobil,Nanas,3,3,0
+2026-10-04,mobil,Durian,4,3,1
+2026-10-04,mobil,Strawberry,3,1,2
+2026-10-04,mobil,Donat Mesis Coklat,4,2,2
+2026-10-04,mobil,Donat Mesis Rainbow,4,3,1
+2026-10-04,mobil, Slice Sisir Mesis Coklat ,7,5,2
+2026-10-04,mobil,Slice Sisir Gula,3,2,1
+2026-10-04,mobil,Roll Abon Sapi Mayo,4,2,2
+2026-10-05,toko, Coklat ,15,12,3
+2026-10-05,toko,COKLAT KEJU,9,7,2
+2026-10-05,toko ,Kacang Keju,10,9,1
+2026-10-05,toko,Kacang Coklat,16,14,2
+2026-10-05,toko, Kacang Hijau ,6,5,1
+2026-10-05,TOKO,Kelapa,6,6,0
+2026-10-05,toko,Sosis Keju,6,4,2
+2026-10-05,toko,Donat Mesis Rainbow,14,11,3
+2026-10-05,toko,Donat Keju,9,6,3
+2026-10-05,toko,Slice Sisir Keju,6,4,2
+2026-10-05,toko,Slice Sisir Cokju,8,6,2
+2026-10-05,toko,Roti Goreng Ayamsuir,10,7,3
+2026-10-05,toko,Burger Daging,4,3,1
+2026-10-05,mobil,Coklat,44,41,3
+2026-10-05,mobil,Coklat Keju,39,38,1
+2026-10-05,mobil,Kacang Keju,9,8,1
+2026-10-05,mobil,Kacang Coklat,31,29,2
+2026-10-05,mobil,Kacang Hijau,15,14,1
+2026-10-05,mobil,Kelapa,9,8,1
+2026-10-05,mobil,Sosis Keju,15,13,2
+2026-10-05,mobil,Donat Mesis Rainbow,18,16,2
+05/10/2026,mobil,donat keju,16,15,1
+2026-10-05,mobil,Slice Sisir Keju,9,8,1
+2026-10-05,mobil,Slice Sisir Cokju,14,13,1
+2026-10-05,mobil,Roti Goreng Ayamsuir,12,11,1
+2026-10-05,mobil,Burger Daging,7,5,2
+2026-10-05,mobil,Roti Gembong,8,6,2
+2026-10-06,toko,Abon Saos Tomat,7,6,1
+06/10/2026,toko,Butter Mesis,7,5,2
+2026-10-06,toko,Coklat,11,10,1
+2026-10-06,toko,Coklat Keju,13,11,2
+2026-10-06,toko,Keju Susu,13,10,3
+2026-10-06,Toko,Kacang Keju,3,2,1
+2026-10-06,toko,Kacang Coklat,21,18,3
+06/10/2026,Toko,Nanas,7,5,2
+2026-10-06,toko,Durian,7,6,1
+2026-10-06,toko,Strawberry,4,4,0
+2026-10-06,toko,Srikaya,7,4,3
+2026-10-06,toko,Kelapa,9,8,1
+2026-10-06,toko,Cream Mocca,5,4,1
+2026-10-06,toko,Donat Mesis Rainbow,5,5,0
+2026-10-06,toko,Slice Sisir Mesis Coklat,4,3,1
+2026-10-06,toko,Roll Abon Sapi Mayo,4,3,1
+2026-10-06,mobil,Abon Saos Tomat,9,6,3
+2026-10-06,mobil,Butter Mesis,21,21,0
+2026-10-06,mobil,Coklat,38,37,1
+2026-10-06,mobil,Coklat  Keju,31,29,2
+06/10/2026,mobil,KEJU SUSU,24,22,2
+2026-10-06,mobil,Kacang Keju,8,8,0
+2026-10-06,mobil,Kacang Coklat,38,37,1
+2026-10-06,mobil,Nanas,21,18,3
+2026-10-06,mobil,Durian,9,8,1
+2026-10-06,mobil,Strawberry,9,9,0
+2026-10-06,mobil,Srikaya,8,7,1
+2026-10-06,Mobil,Kelapa,10,10,0
+2026-10-06,mobil,Cream  Mocca,14,11,3
+2026-10-06,mobil,Donat Mesis Rainbow,19,19,0
+2026-10-06,mobil,Slice Sisir Mesis Coklat,11,9,2
+2026-10-06,MOBIL, Roll Abon Sapi Mayo ,6,5,1
+2026-10-06,mobil,Roti Gembong,11,9,2
+2026-10-07,toko,Abon Saos Tomat,8,5,3
+2026-10-07,toko,Coklat,13,12,1
+2026-10-07,toko ,Coklat Keju,11,10,1
+2026-10-07,toko,Kacang Coklat,17,15,2
+2026-10-07,toko,Kacang Hijau,9,8,1
+2026-10-07,toko,Kacang Merah,5,2,3
+2026-10-07,toko,Durian,2,2,0
+2026-10-07,toko,Blueberry,5,5,0
+2026-10-07,TOKO,Strawberry,3,3,0
+2026-10-07,toko,Sosis Keju,4,4,0
+2026-10-07,toko,Donat Mesis Coklat,6,5,1
+2026-10-07,toko,Donat Keju,3,3,0
+2026-10-07,toko,Slice Sisir Mesis Coklat,5,4,1
+2026-10-07,toko,Slice Sisir Gula,12,10,2
+2026-10-07,toko,Slice Sisir Cokju,4,3,1
+2026-10-07,toko,Roti Goreng Ayamsuir,7,5,2
+2026-10-07,toko,Vanilla Oreo,10,9,1
+2026-10-07,toko,Roll Abon Sapi Mayo,2,2,0
+2026-10-07,mobil ,Abon Saos Tomat,6,6,0
+2026-10-07,mobil,Coklat,35,32,3
+2026-10-07,mobil,Coklat Keju,29,26,3
+2026-10-07,mobil,Kacang Coklat,26,24,2
+2026-10-07,mobil,Kacang Hijau,27,25,2
+2026-10-07,mobil,Kacang Merah,11,10,1
+2026-10-07,mobil,Durian,17,16,1
+2026-10-07,mobil ,Blueberry,13,11,2
+2026-10-07,mobil,Strawberry,12,10,2
+2026-10-07,mobil,Sosis Keju,13,11,2
+2026-10-07,mobil,Donat Mesis Coklat,12,10,2
+2026-10-07,mobil,Donat Keju,20,18,2
+2026-10-07,mobl,Slice Sisir Mesis Coklat,11,10,1
+2026-10-07,mobil,Slce Sisir Gula,27,26,1
+2026-10-07,mobil,Slice Sisir Cokju,18,16,2
+2026-10-07,mobil,Roti Goreng Ayamsuir,16,14,2
+2026-10-07,mobil,Vanilla  Oreo,11,10,1
+07/10/2026,mobil,Roll Abon Sapi Mayo,7,5,2
+2026-10-08,toko,Coklat,19,19,0
+08/10/2026,toko,Coklat Keju,11,11,0
+2026-10-08,toko,Kacang Coklat,15,13,2
+2026-10-08,toko,Srikaya,9,7,2
+2026-10-08,Toko,Kelapa,8,7,1
+2026-10-08,Toko,Cream Mocca,9,6,3
+2026-10-08,toko,Donat Mesis Rainbow,6,5,1
+2026-10-08,toko,Donat Keju,3,2,1
+2026-10-08,toko,Slice Sisir Keju,10,9,1
+2026-10-08,toko,Slice Sisir Gula,10,7,3
+2026-10-08,toko,Roll Abon Sapi Mayo,9,9,0
+2026-10-08,mobil,Coklat,33,32,1
+2026-10-08,Mobil,Coklat Keju,24,24,0
+2026-10-08,mobil,Kacang Coklat,30,29,1
+2026-10-08,mobil,Srikaya,10,10,0
+2026-10-08,mobil,Kelapa,13,11,2
+2026-10-08,mobil,cream mocca,7,6,1
+2026-10-08,mobil,Donat Mesis Rainbow,26,25,1
+2026-10-08,mobil,Donat Keju,8,5,3
+2026-10-08,mobil,Slice Sisir Keju,21,20,1
+2026-10-08,mobil,Slice Sisir Gula,11,9,2
+2026-10-08,mobil,Roll Abon Sapi Mayo,13,10,3
+2026-10-09,toko,Abon Saos Tomat,5,5,0
+2026-10-09,toko,Boy,13,11,2
+2026-10-09,toko,Butter Mesis,8,6,2
+2026-10-09,toko,Coklat,11,9,2
+2026-10-09,toko,Coklat Keju,11,9,2
+2026-10-09,toko,Kacang Keju,4,3,1
+2026-10-09,toko,Kacang Coklat,24,24,0
+2026-10-09,toko,Nanas,4,3,1
+2026-10-09,toko,Durian,6,6,0
+2026-10-09,toko,strawberry,5,4,1
+2026-10-09,toko,Srikaya,8,8,0
+2026-10-09,toko,Kelapa,10,8,2
+2026-10-09,toko,Sosis Keju,5,4,1
+2026-10-09,toko,CUMCUM FLA,4,3,1
+2026-10-09,tk,Slice Sisir Mesis Coklat,13,10,3
+2026-10-09,toko ,Slice Sisir Gula,12,11,1
+2026-10-09,Toko, Slice Sisir Cokju ,6,6,0
+2026-10-09,toko,roll abon sapi mayo,3,3,0
+2026-10-09,toko,Burger Daging,8,5,3
+2026-10-09,toko,Roti Gembong,5,3,2
+2026-10-09,mobil,Abon Saos Tomat,22,20,2
+2026-10-09,mobil,boy,14,14,0
+2026-10-09,mobil,Butter Mesis,14,13,1
+2026-10-09,mobil,Coklat,32,29,3
+2026-10-09,mobil, Cokelat Keju ,31,29,2
+2026-10-09,mobil,Kacang Keju,5,4,1
+2026-10-09,mobil,Kacang Coklat,46,43,3
+2026-10-09,mobil,Nanas,10,10,0
+2026-10-09,mobil,Durian,11,10,1
+2026-10-09,mobil,Strawberry,17,15,2
+2026-10-09,mobil,Srikaya,17,16,1
+2026-10-09,mobil,Kelapa,19,18,1
+2026-10-09,mobil,Sosis Keju,10,9,1
+2026-10-09,mobil,cumcum fla,21,19,2
+2026-10-09,mobil, Slice Sisir Mesis Coklat ,30,28,2
+2026-10-09,mobil,SLICE SISIR GULA,12,12,0
+2026-10-09,mobl,Slice Sisir Cokju,14,13,1
+2026-10-09,mobil,Roll Abon Sapi Mayo,18,15,3
+2026-10-09,mobil,BURGER DAGING,10,8,2
+2026-10-09,mobil,Roti Gembong,6,5,1
+2026-10-10,toko,Butter Mesis,4,1,3
+2026-10-10,toko,Coklat,6,5,1
+2026-10-10,toko,Coklat Keju,14,12,2
+2026-10-10,toko,Kacang Coklat,2,1,1
+2026-10-10,tk,KACANG HIJAU,2,1,1
+2026-10-10,toko,Durian,6,5,1
+2026-10-10,toko,Srikaya,4,1,3
+2026-10-10,tk,Donat Mesis Rainbow,3,3,0
+2026-10-10,Toko,Slice Sisir Gula,8,6,2
+2026-10-10,toko,Burger Daging,3,1,2
+2026-10-10,mobil,Butter Mesis,2,1,1
+2026-10-10,mobil,Cokelat,13,10,3
+2026-10-10,mobil,Coklat Keju,14,12,2
+2026-10-10,mobil,Kacang Coklat,10,8,2
+2026-10-10,mobil,Kacang Hijau,3,1,2
+10/10/2026,mobil,Durian,9,8,1
+2026-10-10,mobil,Srikaya,5,4,1
+2026-10-10,mobil,Donat Mesis Rainbow,10,8,2
+2026-10-10,mobil ,Slice Sisir Gula,4,3,1
+2026-10-10,mobil,Burger Daging,4,2,2
+2026-10-11,toko,Butter Mesis,3,2,1
+2026-10-11,toko,Coklat,4,4,0
+2026-10-11,toko,Coklat Keju,6,3,3
+2026-10-11,toko,Keju Susu,1,1,0
+2026-10-11,toko,Kacang Coklat,5,5,0
+2026-10-11,toko,Blueberry,5,2,3
+2026-10-11,toko,Slice Sisir Keju,3,3,0
+2026-10-11,toko,Slice Sisir Mesis Coklat,4,3,1
+2026-10-11,toko,Slice Sisir Gula,3,1,2
+2026-10-11,toko,Vanilla Oreo,4,4,0
+2026-10-11,toko,Roll Abon Sapi Mayo,3,2,1
+2026-10-11,mobl, Butter Mesis ,8,5,3
+2026-10-11,mobil,Coklat,6,4,2
+2026-10-11,mobil,Coklat Keju,8,6,2
+2026-10-11,Mobil,Keju Susu,7,4,3
+2026-10-11,mobil,Kacang Coklat,6,4,2
+2026-10-11,mobil,Nanas,2,2,0
+2026-10-11,mobl, Blueberry ,6,4,2
+11/10/2026,mobil,Slice Sisir Keju,5,3,2
+2026-10-11,mobil,Slice Sisir Mesis Coklat,4,3,1
+2026-10-11,mobil,SLICE SISIR GULA,3,2,1
+2026-10-11,mobil,Vanilla Oreo,4,4,0
+2026-10-11,mobil,Roll Abon Sapi Mayo,3,3,0
+2026-10-11,mobil,Roti Gembong,2,1,1
+2026-10-12,toko,Boy,10,7,3
+2026-10-12,toko,BUTTER MESIS,4,4,0
+2026-10-12,toko,Coklat,20,18,2
+2026-10-12,toko,Coklat Keju,19,16,3
+2026-10-12,Toko,Keju Susu,9,7,2
+2026-10-12,toko,Kacang Keju,14,13,1
+2026-10-12,toko,Kacang Coklat,16,14,2
+2026-10-12,toko,Kacang Ori,5,5,0
+2026-10-12,toko,Strawberry,7,6,1
+2026-10-12,toko,Srikaya,11,8,3
+2026-10-12,toko,Kelapa,13,11,2
+2026-10-12,toko,cream susu dancow,2,1,1
+2026-10-12,toko,Sosis Keju,7,5,2
+2026-10-12,toko,Donat Mesis Rainbow,8,7,1
+2026-10-12,toko,Donat Keju,14,13,1
+2026-10-12,toko,SLICE SISIR KEJU,7,5,2
+2026-10-12,toko,Slice Sisir Mesis Coklat,9,8,1
+2026-10-12,toko,Slice Sisir Cokju,3,3,0
+2026-10-12,toko,VANILLA OREO,10,8,2
+2026-10-12,mobil,Boy,20,17,3
+2026-10-12,mobl,Butter Mesis,11,10,1
+2026-10-12,mobil,Coklat,41,38,3
+2026-10-12,mobl,Cokelat Keju,27,24,3
+2026-10-12,mobil,Keju Susu,20,17,3
+2026-10-12,mobl,Kacang Keju,17,16,1
+2026-10-12,mobil,Kacang Coklat,50,47,3
+2026-10-12,mobil,Kacang Ori,15,15,0
+2026-10-12,mobil,Strawberry,20,18,2
+2026-10-12,mobil,Srikaya,21,20,1
+2026-10-12,mobil,Kelapa,19,17,2
+2026-10-12,mobil,Cream Susu Dancow,16,14,2
+2026-10-12,mobil ,Sosis Keju,14,12,2
+12/10/2026,mobil,Donat  Mesis  Rainbow,22,22,0
+2026-10-12,mobil,Donat Keju,12,11,1
+12/10/2026,mobil,Slice Sisir Keju,16,13,3
+2026-10-12,mobil,SLICE SISIR MESIS COKLAT,23,23,0
+2026-10-12,mobil ,Slice Sisir Cokju,17,17,0
+2026-10-12,mobil,Vanilla Oreo,23,21,2
+2026-10-13,toko,Coklat,14,13,1
+2026-10-13,toko,Coklat Keju,17,15,2
+2026-10-13,toko,Keju Susu,6,6,0
+13/10/2026,toko,KACANG COKLAT,11,10,1
+2026-10-13,toko,Nanas,8,6,2
+2026-10-13,toko,Blueberry,11,9,2
+2026-10-13,toko,Donat Keju,10,8,2
+2026-10-13,toko,Slice Sisir Gula,4,3,1
+2026-10-13,toko,Slice Sisir Cokju,4,3,1
+2026-10-13,toko,Roti Gembong,1,1,0
+2026-10-13,mobil,Coklat,23,23,0
+2026-10-13,mobl,Coklat Keju,35,33,2
+2026-10-13,mobil, Keju Susu ,11,10,1
+2026-10-13,mobil, Kacang Coklat ,22,21,1
+13/10/2026,mobil,Nanas,18,15,3
+2026-10-13,mobil,Blueberry,13,11,2
+2026-10-13,mobil,Donat Keju,14,11,3
+2026-10-13,MOBIL,slice sisir gula,16,15,1
+2026-10-13,mobil,Slice  Sisir  Cokju,10,9,1
+2026-10-13,mobil,Roti Gembong,4,4,0
+14/10/2026,toko,Butter  Mesis,5,4,1
+2026-10-14,toko,Coklat,23,20,3
+2026-10-14,toko,Cokelat Keju,13,10,3
+2026-10-14,toko,Kacang Coklat,9,8,1
+2026-10-14,toko,Kacang Merah,7,5,2
+2026-10-14,toko,Blueberry,8,7,1
+14/10/2026,toko,Kelapa,8,6,2
+2026-10-14,toko,CumCum Fla,4,3,1
+2026-10-14,toko,Donat Mesis Rainbow,9,7,2
+2026-10-14,TOKO,Slice Sisir Mesis Coklat,12,10,2
+2026-10-14,toko,Slice Sisir Gula,9,7,2
+2026-10-14,toko,Slice  Sisir  Cokju,10,8,2
+2026-10-14,toko,Roti Goreng Ayamsuir,8,5,3
+2026-10-14,toko,Roll Abon Sapi Mayo,4,1,3
+2026-10-14,TOKO,Burger Daging,6,3,3
+2026-10-14,MOBIL,Butter Mesis,17,14,3
+2026-10-14,mobil,Coklat,37,35,2
+2026-10-14,mobil,Coklat Keju,32,32,0
+2026-10-14,mobil,Kacang Coklat,22,21,1
+2026-10-14,mobil ,Kacang Merah,15,13,2
+2026-10-14,mobil,Blueberry,10,8,2
+2026-10-14,mobil,Kelapa,15,14,1
+14/10/2026,mobil,CumCum  Fla,13,12,1
+2026-10-14,mobil,Donat Mesis Rainbow,16,14,2
+2026-10-14,mobil,Slice Sisir esis Coklat,13,13,0
+2026-10-14,mobil,Slice Sisir Gula,12,11,1
+14/10/2026,mobil,Slice Sisir Cokju,18,15,3
+2026-10-14,mobil,Roti Goreng Ayamsuir,9,8,1
+2026-10-14,mobil,Roll Abon Sapi Mayo,9,8,1
+2026-10-14,mobil,Burger Daging,12,11,1
+2026-10-15,toko,Abon Saos Tomat,11,8,3
+2026-10-15,toko,Boy,8,6,2
+2026-10-15,toko,Butter Mesis,11,8,3
+2026-10-15,toko,Coklat,12,12,0
+2026-10-15,toko,Coklat Keju,23,20,3
+2026-10-15,toko,Kacang Coklat,13,11,2
+2026-10-15,toko,Kacang Merah,5,2,3
+2026-10-15,toko,Srikaya,11,9,2
+15/10/2026,toko,Cream Susu Dancow,3,3,0
+2026-10-15,toko,Sosis Keju,14,11,3
+2026-10-15,toko,CumCum Fla,3,2,1
+2026-10-15,toko,Donat Mesis Coklat,9,6,3
+2026-10-15,toko ,Donat Mesis Rainbow,4,4,0
+2026-10-15,toko,Donat Keju,9,8,1
+2026-10-15,Toko,SLICE SISIR KEJU,8,8,0
+2026-10-15,toko,Slice Sisir Mesis Coklat,9,8,1
+2026-10-15,toko,Slice Sisir Gula,5,3,2
+2026-10-15,toko,Slice Sisir Cokju,2,2,0
+2026-10-15,mobil, Abon Saos Tomat ,23,22,1
+15/10/2026,mobil,Boy,20,19,1
+15/10/2026,mobil,Butter Mesis,20,18,2
+2026-10-15,mobil,Coklat,39,37,2
+2026-10-15,mobil,Coklat Keju,39,38,1
+2026-10-15,mobil,Kacang Coklat,34,32,2
+2026-10-15,mobil,Kacang Merah,15,12,3
+2026-10-15,mobil ,Srikaya,11,11,0
+2026-10-15,mobl, Cream Susu Dancow ,19,18,1
+2026-10-15,mobil,sosis keju,15,14,1
+2026-10-15,mobil,CumCum Fla,20,18,2
+2026-10-15,mobil,Donat Mesis Coklat,16,15,1
+2026-10-15,mobil,Donat Mesis Rainbow,16,14,2
+2026-10-15,mobil,Donat Keju,8,7,1
+2026-10-15,mobil,Slice Sisir Keju,25,23,2
+15/10/2026,mobil,Slice Sisir Mesis Coklat,13,12,1
+2026-10-15,mobil,Slice Sisir Gula,15,12,3
+2026-10-15,mobil,Slice Sisir Cokju,23,23,0
+2026-10-16,toko,ABON SAOS TOMAT,5,4,1
+2026-10-16,toko,Boy,5,3,2
+2026-10-16,toko,Butter Mesis,7,5,2
+2026-10-16,toko,Coklat,18,17,1
+2026-10-16,toko,Coklat Keju,27,24,3
+2026-10-16,toko,Kacang Coklat,13,12,1
+16/10/2026,toko,Strawberry,9,9,0
+2026-10-16,toko,Cream Susu Dancow,8,8,0
+2026-10-16,toko,Cream Mocca,12,10,2
+2026-10-16,toko,Slice Sisir Gula,7,6,1
+2026-10-16,toko,Roti Goreng Ayamsuir,4,4,0
+2026-10-16,toko,Vanilla Oreo,7,4,3
+2026-10-16,toko,Roll Abon Sapi Mayo,4,1,3
+2026-10-16,mobil,Abon  Saos  Tomat,14,11,3
+2026-10-16,mobil,Boy,16,15,1
+2026-10-16,mobil,Butter Mesis,11,10,1
+2026-10-16,mobl,Coklat,34,33,1
+2026-10-16,mobil,Coklat Keju,41,40,1
+2026-10-16,mobil,Kacang Coklat,47,44,3
+2026-10-16,mobil,Strawberry,18,17,1
+2026-10-16,Mobil,Cream Susu Dancow,35,32,3
+16/10/2026,mobil,Cream Mocca,22,19,3
+2026-10-16,Mobil,Slice Sisir Gula,20,17,3
+2026-10-16,mobil,Roti Goreng Ayamsuir,21,20,1
+2026-10-16,mobil,Vanilla Oreo,24,23,1
+2026-10-17,toko, Coklat ,15,13,2
+2026-10-17,toko ,Coklat Keju,7,6,1
+2026-10-17,toko,Keju Susu,5,4,1
+2026-10-17,toko,Kacang Coklat,6,5,1
+2026-10-17,toko,Blueberry,5,4,1
+2026-10-17,toko,Strawberry,2,1,1
+2026-10-17,toko,Srikaya,2,1,1
+2026-10-17,toko,Roti Goreng Ayamsuir,3,3,0
+2026-10-17,mobil,COKLAT,7,6,1
+17/10/2026,mobil, Coklat Keju ,11,10,1
+2026-10-17,Mobil,Keju Susu,5,2,3
+2026-10-17,mobil,Kacang Coklat,13,10,3
+2026-10-17,mobil,Blueberry,5,3,2
+2026-10-17,mobil,Strawberry,9,6,3
+2026-10-17,mobil,Srikaya,4,4,0
+2026-10-17,mobil,Roti Goreng Ayamsuir,5,4,1
+2026-10-18,toko,Boy,10,8,2
+2026-10-18,toko,Butter Mesis,3,2,1
+18/10/2026,toko,Coklat,13,11,2
+2026-10-18,toko,Coklat Keju,12,10,2
+2026-10-18,toko,Kacang Coklat,7,7,0
+2026-10-18,toko,Cream Susu Dancow,1,1,0
+2026-10-18,toko,Slice Sisir Keju,3,1,2
+2026-10-18,tk,Slice Sisir Gula,7,4,3
+2026-10-18,toko,Vanilla Oreo,5,4,1
+2026-10-18,mobil,BOY,10,7,3
+2026-10-18,mobil,Butter Mesis,3,2,1
+2026-10-18,mobil,Coklat,11,8,3
+2026-10-18,mobil,Coklat Keju,8,8,0
+2026-10-18,mobil,Kacang Coklat,8,7,1
+2026-10-18,mobil,Cream Susu Dancow,4,3,1
+2026-10-18,mobil,Sosis Keju,7,6,1
+2026-10-18,mobil, Slice Sisir Keju ,9,8,1
+2026-10-18,mobil ,Slice Sisir Gula,8,6,2
+2026-10-18,mobil,Vanilla Oreo,1,1,0
+2026-10-19,toko,ABON SAOS TOMAT,8,5,3
+2026-10-19,toko,Cokelat,6,5,1
+2026-10-19,toko, Coklat Keju ,13,11,2
+2026-10-19,toko, Kacang Keju ,14,14,0
+2026-10-19,toko,Kacang Coklat,4,4,0
+2026-10-19,toko,kacang ori,4,4,0
+2026-10-19,tk,Kacang Merah,8,7,1
+2026-10-19,toko,CumCum Fla,6,4,2
+2026-10-19,toko,Donat Mesis Rainbow,6,5,1
+2026-10-19,toko,Doat Keju,6,4,2
+2026-10-19,toko,Roti Goreng Ayamsuir,5,3,2
+2026-10-19,toko,Vanilla Oreo,6,5,1
+2026-10-19,toko,Roll Abon Sapi Mayo,1,1,0
+2026-10-19,toko,Burger Daging,4,1,3
+2026-10-19,toko ,Roti Gembong,2,2,0
+2026-10-19,mobil,Abon Saos Tomat,6,5,1
+2026-10-19,MOBIL,Coklat,28,25,3
+19/10/2026,Mobil,Coklat Keju,21,19,2
+2026-10-19,mobil,Kacang Keju,26,23,3
+2026-10-19,mobil,Kacang Coklat,19,16,3
+2026-10-19,mobil,Kacang Ori,10,9,1
+2026-10-19,mobil,Kacang Merah,15,13,2
+2026-10-19,mobil,CumCum Fla,17,17,0
+2026-10-19,mobil,Donat Mesis Rainbow,13,12,1
+2026-10-19,mobil,Donat Keju,15,13,2
+2026-10-19,mobil,Roti Goreng Ayamsuir,16,14,2
+2026-10-19,mobil,VanillaOreo,16,14,2
+2026-10-19,mobil,Roll Abon Sapi Mayo,6,3,3
+2026-10-19,mobil,Burger Daging,7,6,1
+2026-10-19,mobil,Roti Gembong,9,9,0
+2026-10-20,toko,Boy,5,4,1
+2026-10-20,tk,Butter Mesis,12,10,2
+2026-10-20,toko,Coklat,16,14,2
+2026-10-20,toko,Coklat Keju,9,8,1
+2026-10-20,toko,Kacang Coklat,19,16,3
+2026-10-20,toko,Durian,9,6,3
+20/10/2026,toko,Strawberry,7,5,2
+2026-10-20,toko, Cream Susu Dancow ,12,9,3
+2026-10-20,toko,Sosis Keju,5,4,1
+2026-10-20,toko,Donat Mesis Coklat,9,8,1
+2026-10-20,toko,Donat Mesis Rainbow,9,8,1
+2026-10-20,toko,Donat  Keju,11,10,1
+2026-10-20,toko,Slice Sisir Keju,15,12,3
+2026-10-20,toko,roti goreng ayamsuir,4,4,0
+2026-10-20,toko,Vanilla Oreo,7,6,1
+2026-10-20,mobl,Boy,13,10,3
+2026-10-20,mobil,Butter Mesis,22,20,2
+2026-10-20,mobil,Coklat,33,30,3
+2026-10-20,mobil,Coklat Keju,33,30,3
+2026-10-20,mobil,Kacang Coklat,41,41,0
+2026-10-20,Mobil,Durian,11,11,0
+2026-10-20,mobil,Strawberry,23,20,3
+20/10/2026,mobil,Cream Susu Dancow,9,9,0
+2026-10-20,mobil,Sosis Keju,28,28,0
+2026-10-20,mobil,donat mesis coklat,22,19,3
+2026-10-20,mobil ,Donat Mesis Rainbow,17,14,3
+2026-10-20,mobil,Donat Keju,19,17,2
+2026-10-20,mobil,Slice Sisir Keju,14,12,2
+2026-10-20,MOBIL,Roti Goreng Ayamsuir,16,14,2
+2026-10-20,mobil,Vanilla Oreo,13,12,1
+2026-10-21,toko ,Boy,9,8,1
+2026-10-21,toko,Coklat,9,8,1
+2026-10-21,toko,Coklat Keju,19,18,1
+2026-10-21,tk,Kacang Keju,2,1,1
+2026-10-21,toko,Kacang Coklat,21,20,1
+2026-10-21,toko,Kacang Hijau,5,3,2
+2026-10-21,toko,Kacang Merah,6,5,1
+2026-10-21,toko,Donat Mesis Coklat,7,7,0
+2026-10-21,toko, Donat Mesis Rainbow ,12,9,3
+2026-10-21,TOKO,Donat Keju,6,3,3
+2026-10-21,toko,Slice Sisir Mesis Coklat,3,2,1
+2026-10-21,toko,Slice Sisir Gula,7,6,1
+2026-10-21,toko,Roti Goreng Ayamsuir,6,5,1
+2026-10-21,Toko,Vanilla Oreo,4,3,1
+2026-10-21,toko,Roll Abon Sapi Mayo,8,6,2
+2026-10-21,mobil,Boy,7,6,1
+2026-10-21,mobil,Coklat,24,23,1
+2026-10-21,mobil,Coklat Keju,38,37,1
+2026-10-21,mobil,Kacang Keju,9,8,1
+2026-10-21,mobil ,Kacang Coklat,29,26,3
+2026-10-21,mobil,Kacang Hijau,13,11,2
+2026-10-21,mobil ,Kacang Merah,11,10,1
+2026-10-21,mobil, Donat Mesis Coklat ,15,15,0
+2026-10-21,mobil,Donat Mesis Rainbow,22,19,3
+2026-10-21,mobil,Donat Keju,15,12,3
+2026-10-21,mobil,Slice Sisir Mesis Coklat,19,18,1
+2026-10-21,mobil,Slice  Sisir  Gula,25,24,1
+2026-10-21,mobil,Roti Goreng Ayamsuir,12,10,2
+2026-10-21,mobil,Vanilla Oreo,15,13,2
+2026-10-21,mobil,Roll Abon Sapi Mayo,8,8,0
+2026-10-22,toko,Boy,6,5,1
+2026-10-22,toko,Butter Mesis,8,5,3
+2026-10-22,toko,Coklat,9,9,0
+2026-10-22,toko,Coklat eju,15,12,3
+2026-10-22,toko,Kacang Coklat,11,10,1
+2026-10-22,toko,KACANG ORI,3,2,1
+2026-10-22,toko,Blueberry,5,5,0
+2026-10-22,toko,Cream Susu Dancow,8,8,0
+2026-10-22,toko,Slice Sisir Keju,6,4,2
+2026-10-22,toko ,Slice Sisir Gula,5,4,1
+2026-10-22,toko,Roti Goreng Ayamsuir,6,4,2
+2026-10-22,toko,Vanilla Oreo,6,5,1
+2026-10-22,mobil,Boy,18,18,0
+2026-10-22,mobil,Butter Mesis,5,3,2
+2026-10-22,mobil,Coklat,25,25,0
+2026-10-22,mobil,Coklat Keju,27,24,3
+2026-10-22,mobil,Kacang Keju,10,10,0
+2026-10-22,mobil, Kacang Coklat ,20,18,2
+2026-10-22,MOBIL,Kacang Ori,8,6,2
+2026-10-22,mobil,Blueberry,15,15,0
+2026-10-22,mobil,Cream Susu Dancow,17,16,1
+2026-10-22,mobil,Slice Sisir Keju,8,6,2
+2026-10-22,mobil,Slice Sisir Gula,16,13,3
+2026-10-22,mobil,Roti Goreng Ayamsuir,8,7,1
+2026-10-22,mobil,Vanilla Oreo,6,5,1
+2026-10-23,toko,Abon Saos Tomat,7,6,1
+2026-10-23,toko,Butter Mesis,7,4,3
+2026-10-23,toko,Coklat,6,5,1
+2026-10-23,toko,Coklat Keju,20,17,3
+2026-10-23,toko,Keju Susu,6,3,3
+23/10/2026,toko,Kacang Coklat,10,8,2
+2026-10-23,toko,Kacang Ori,6,4,2
+23/10/2026,toko,Kacang Hijau,7,6,1
+2026-10-23,toko,Kacang Merah,6,5,1
+23/10/2026,toko,Kelapa,3,3,0
+2026-10-23,toko,Cream Susu Dancow,9,8,1
+2026-10-23,toko,Sosis Keju,3,2,1
+2026-10-23,TOKO,Donat Mesis Coklat,10,7,3
+23/10/2026,toko,Burger Daging,1,1,0
+2026-10-23,mobil,Abon Saos Tomat,10,10,0
+2026-10-23,mobil,Butter Mesis,16,13,3
+2026-10-23,mobil,Coklat,12,10,2
+2026-10-23,mobil,Coklat Keju,25,24,1
+2026-10-23,mobil,Keju Susu,12,9,3
+2026-10-23,mobl,Kacang Coklat,16,16,0
+2026-10-23,mobil,Kacang Ori,10,8,2
+2026-10-23,mobil,Kacang Hijau,23,20,3
+2026-10-23,Mobil,KACANG MERAH,17,15,2
+2026-10-23,mobil,Kelapa,8,5,3
+23/10/2026,mobl,Cream Susu Dancow,8,6,2
+2026-10-23,mobil,Sosis Keju,13,12,1
+2026-10-23,mobil,Donat Mesis Coklat,11,9,2
+2026-10-23,mobil,Burger Daging,3,2,1
+2026-10-24,toko,boy,4,2,2
+2026-10-24,toko,Butter Mesis,9,8,1
+2026-10-24,toko,Coklat,9,6,3
+2026-10-24,toko,Coklat Keju,7,6,1
+24/10/2026,TOKO,Kacang Keju,4,2,2
+2026-10-24,toko,Kacang Coklat,10,9,1
+2026-10-24,Toko,Cream Susu Dancow,5,4,1
+2026-10-24,toko,Cream Mocca,3,1,2
+2026-10-24,toko,Donat Mesis Rainbow,5,3,2
+2026-10-24,toko,Slice Sisir Keju,4,1,3
+2026-10-24,toko,Slice Sisir Mesis Coklat,5,4,1
+2026-10-24,toko ,Roti Goreng Ayamsuir,5,2,3
+2026-10-24,toko,Vanilla Oreo,6,6,0
+24/10/2026,mobil,Boy,4,3,1
+2026-10-24,mobil,Butter Mesis,13,12,1
+2026-10-24,mobil,Coklat,13,10,3
+2026-10-24,mobil,Cokelat Keju,12,12,0
+2026-10-24,mobil,Kacang Keju,6,5,1
+2026-10-24,mobil,Kacang Coklat,11,10,1
+2026-10-24,mobil,Blueberry,7,6,1
+24/10/2026,mobil,Strawberry,6,5,1
+2026-10-24,mobil,Cream Susu Dancow,7,5,2
+2026-10-24,mobl,Cream Mocca,9,6,3
+2026-10-24,mobil,Donat Mesis Rainbow,8,6,2
+2026-10-24,MOBIL,Slice Sisir Keju,6,4,2
+2026-10-24,mobil,Slice Sisir Mesis Coklat,11,9,2
+2026-10-24,mobil,Roti Goreng Ayamsuir,13,10,3
+2026-10-24,mobil ,Vanilla  Oreo,11,9,2
+2026-10-24,mobil,Burger Daging,2,1,1
+2026-10-25,toko,Abon Saos Tomat,7,4,3
+25/10/2026,toko,Coklat,6,4,2
+2026-10-25,toko,COKELAT KEJU,8,8,0
+2026-10-25,toko,Kacang Cokelat,12,10,2
+2026-10-25,toko ,CumCum Fla,7,4,2
+2026-10-25,toko,Donat Keju,4,4,0
+2026-10-25,tk,Slice Sisir Keju,1,1,0
+2026-10-25,toko,Slice  Sisir  Gula,4,3,1
+2026-10-25,mobil,Abon Saos Tomat,3,2,1
+2026-10-25,mobil,Cokelat,13,12,1
+2026-10-25,mobil,Coklat Keju,11,9,2
+2026-10-25,mobil,Kacang  Coklat,12,11,1
+2026-10-25,mobil,CumCum Fla,3,3,0
+2026-10-25,mobil,Donat Keju,2,1,1
+2026-10-25,mobil,Slice Sisir Gula,4,3,1
+2026-10-25,mobil,Burger Daging,4,1,3
+2026-10-26,toko,Butter Mesis,3,1,2
+2026-10-26,toko,Coklat,14,12,2
+2026-10-26,toko,Coklat Keju,3,2,1
+2026-10-26,toko,Keju Susu,5,4,1
+2026-10-26,toko,Kacang Keju,8,7,1
+2026-10-26,toko,Kacang Coklat,13,10,3
+2026-10-26,toko,Kacang Ori,8,5,3
+2026-10-26,toko,Kacang Merah,10,7,3
+2026-10-26,toko,Blueberry,4,2,2
+2026-10-26,toko,Strawberry,7,6,1
+2026-10-26,toko,Kelapa,6,5,1
+2026-10-26,toko,Cream Susu Dancow,4,3,1
+2026-10-26,toko,Sosis Keju,11,9,2
+2026-10-26,toko,donat mesis rainbow,7,5,2
+2026-10-26,toko ,Donat Keju,7,5,2
+2026-10-26,toko, Slice Sisi Keju ,9,7,2
+2026-10-26,toko,Slice Sisir Mesis Cokelat,4,2,2
+2026-10-26,tk,Slice Sisir Gula,4,3,1
+2026-10-26,toko,Slice Sisir Cokju,3,2,1
+2026-10-26,mobil,Butter Mesis,16,14,2
+2026-10-26,mobil,Coklat,33,31,2
+2026-10-26,mobil,Coklat Keju,25,23,2
+2026-10-26,mobil,Keju Susu,12,10,2
+2026-10-26,mobil,Kacang Keju,15,14,1
+2026-10-26,mobil,Kacang  Cokelat,17,15,2
+2026-10-26,mobil,KACANG ORI,11,9,2
+2026-10-26,mobil,Kacang Merah,9,7,2
+2026-10-26,mobil,Nanas,14,11,3
+2026-10-26,mobil,Blueberry,9,9,0
+2026-10-26,mobil,strawberry,11,10,1
+2026-10-26,mobil,Kelapa,14,12,2
+2026-10-26,mobil,Cream Susu Dancow,6,5,1
+2026-10-26,mobil,Sois Keju,13,12,1
+2026-10-26,mobil,Donat Mesis Rainbow,7,6,1
+2026-10-26,mobil,Donat Keju,8,7,1
+2026-10-26,mobl,Slice Sisir Keju,23,20,3
+2026-10-26,mobil,Slice Sisir Mesis Coklat,7,7,0
+2026-10-26,mobil,Slice Sisir Gula,14,13,1
+2026-10-26,mobil,Slice Sisir Cokju,14,13,1
+2026-10-27,toko,Butter Mesis,7,6,1
+2026-10-27,toko,Coklat,14,14,0
+2026-10-27,toko,Coklat Keju,12,9,3
+2026-10-27,toko,Kacang Coklat,13,11,2
+2026-10-27,toko,Kacang Ori,9,6,3
+27/10/2026,toko,KACANG HIJAU,9,9,0
+2026-10-27,toko,Kacang Merah,7,6,1
+2026-10-27,Toko,Blueberry,9,7,2
+2026-10-27,toko,SRIKAYA,9,7,2
+2026-10-27,toko,Kelapa,11,9,2
+2026-10-27,toko,Cream Mocca,9,7,2
+2026-10-27,toko,CumCum Fla,3,2,1
+2026-10-27,toko,DONAT MESIS RAINBOW,6,4,2
+2026-10-27,toko,Slice Sisir Keju,5,4,1
+2026-10-27,toko,Slice Sisir Gula,6,6,0
+2026-10-27,mobil,Butter Mesis,13,11,2
+2026-10-27,MOBIL,Coklat,20,18,2
+2026-10-27,mobl,Coklat Keju,26,24,2
+2026-10-27,mobil,Kacang Cklat,17,15,2
+2026-10-27,mobl,Kacang Ori,13,12,1
+2026-10-27,mobil,Kacang Hijau,11,10,1
+2026-10-27,mobil,Kacang Merah,16,14,2
+2026-10-27,mobil,Blueberry,20,17,3
+2026-10-27,mobil,Srikaya,12,12,0
+2026-10-27,mobil,Kelapa,14,12,2
+2026-10-27,mobil,Cream Mocca,6,4,2
+2026-10-27,mobil,CumCum Fla,7,5,2
+2026-10-27,mobil,Donat  Mesis  Rainbow,12,9,3
+2026-10-27,mobil,Slice Sisir Keju,19,18,1
+2026-10-27,mobil,Slice Sisir Gula,18,18,0
+2026-10-28,toko,Butter Mesis,7,7,0
+2026-10-28,Toko,Coklat,14,12,2
+2026-10-28,toko,coklat keju,18,17,1
+2026-10-28,toko,Keju Susu,6,5,1
+2026-10-28,toko,Kacang Coklat,18,17,1
+2026-10-28,toko,Kacang  Ori,4,3,1
+2026-10-28,toko,Kacang Hijau,3,2,1
+2026-10-28,toko,Kacang Merah,9,8,1
+2026-10-28,toko,Cream Mocca,3,3,0
+28/10/2026,tk,Sosis Keju,9,7,2
+2026-10-28,toko,Donat Mesis Coklat,4,2,2
+2026-10-28,toko,Donat Mesis Rainbow,7,5,2
+2026-10-28,toko,Slice Sisir Gula,7,5,2
+2026-10-28,Toko,Roti Goreng Ayamsuir,5,3,2
+2026-10-28,toko,BURGER DAGING,3,2,1
+2026-10-28,mobil,Butter Mesis,19,16,3
+2026-10-28,mobil,Coklat,21,21,0
+2026-10-28,mobil,Coklat Keju,44,42,2
+2026-10-28,mobil,Keju Susu,15,14,1
+2026-10-28,mobil,Kacang Coklat,39,39,0
+2026-10-28,mobil,Kacang Ori,12,9,3
+2026-10-28,mobil,Kacang Hijau,14,13,1
+2026-10-28,mobil,Kaang Merah,24,22,2
+2026-10-28,mobil,Cream  Mocca,16,14,2
+2026-10-28,mobil,Sosis Keju,19,18,1
+2026-10-28,mobil,Donat Mesis Coklat,10,8,2
+2026-10-28,mobil,Donat Mesis Rainbow,15,12,3
+2026-10-28,mobil,Slice Sisir Gula,11,10,1
+2026-10-28,mobil,Roti Goreng Ayamsuir,11,9,2
+2026-10-28,mobl,Burger Daging,5,5,0
+2026-10-29,toko ,Butter Mesis,9,7,2
+2026-10-29,toko,Coklat,8,8,0
+2026-10-29,toko,Coklat Keju,18,15,3
+2026-10-29,toko,Keju Susu,10,8,2
+2026-10-29,toko,Kacang Coklat,16,13,3
+2026-10-29,toko,Kacang Hijau,2,2,0
+2026-10-29,toko,Strawberry,10,7,3
+2026-10-29,toko,Cream Mocca,11,9,2
+2026-10-29,toko,Sosis Keju,14,12,2
+2026-10-29,toko,CUMCUM FLA,13,10,3
+2026-10-29,toko,Dona Mesis Coklat,10,8,2
+2026-10-29,toko,Slice Sisir Keju,6,3,3
+2026-10-29,toko,SLICE SISIR MESIS COKLAT,10,8,2
+2026-10-29,toko,Roti Goreng Ayamsuir,4,3,1
+2026-10-29,toko,Vanilla Oreo,7,4,3
+2026-10-29,mobil,Butter  Mesis,21,20,1
+2026-10-29,mobil,coklat,29,27,2
+2026-10-29,mobil,Coklat Keju,34,33,1
+29/10/2026,mobil,Keju Susu,19,16,3
+2026-10-29,Mobil,Kacang Coklat,42,41,1
+2026-10-29,mobil,Kacang Hijau,15,13,2
+2026-10-29,mobil,Blueberry,6,6,0
+2026-10-29,MOBIL,Strawberry,13,12,1
+2026-10-29,mobil,Cream Mocca,18,14,3
+2026-10-29,mobl,Sosis Keju,10,10,0
+2026-10-29,mobil,CumCum Fla,22,21,1
+2026-10-29,mobil,Donat Mesis Coklat,23,21,2
+2026-10-29,mobil,Slice  Sisir  Keju,20,19,1
+2026-10-29,mobil,Slice Sisir Mesis Cokelat,19,16,3
+2026-10-29,mobil,Roti Goreng Aymsuir,14,13,1
+2026-10-29,mobil,Vanilla  Oreo,20,19,1
+2026-10-30,toko,Boy,2,1,1
+2026-10-30,toko,Butter Mesis,7,7,0
+2026-10-30,TOKO,Coklat,17,15,2
+2026-10-30,toko,Coklat Keju,7,5,2
+2026-10-30,toko,Keju Susu,7,6,1
+2026-10-30,toko,Kacang Coklat,11,9,2
+2026-10-30,toko,Kacang Hijau,5,4,1
+2026-10-30,toko,Kacang Merah,6,6,0
+2026-10-30,toko ,Nanas,4,2,2
+2026-10-30,toko,STRAWBERRY,5,3,1
+2026-10-30,toko,Kelapa,4,4,0
+2026-10-30,toko ,Cream Susu Dancow,6,4,2
+2026-10-30,toko,CumCum Fla,7,4,3
+2026-10-30,toko,Donat Mesis Rainbow,4,3,1
+30/10/2026,toko,Slice Sisir Cokju,2,2,0
+2026-10-30,toko,Vanilla Oreo,9,6,3
+2026-10-30,toko,Roll Abon Sapi Mayo,2,2,0
+2026-10-30,toko ,Burger Daging,5,2,3
+2026-10-30,toko,Roti Gembong,5,2,3
+2026-10-30,mobil,Boy,14,12,2
+2026-10-30,mobil,Butter Mesis,13,13,0
+2026-10-30,mobil,Coklat,21,20,1
+2026-10-30,mobil,Coklat Keju,31,31,0
+2026-10-30,mobil,Keju Susu,15,13,2
+2026-10-30,mobil, Kacang Coklat ,32,32,0
+2026-10-30,mobil,Kacang Hijau,17,14,3
+2026-10-30,mobil,Kacang Merah,23,21,2
+30/10/2026,mobil,Nanas,17,14,3
+2026-10-30,mobil,Strawberry,18,17,1
+2026-10-30,MOBIL,Kelapa,15,14,1
+2026-10-30,mobil,Cream Susu Dancow,7,5,2
+2026-10-30,mobil, CumCum Fla ,7,6,1
+2026-10-30,mobil,Donat Mesis Rainbow,13,12,1
+2026-10-30,mobil,Slice Sisir Cokju,12,10,2
+2026-10-30,mobil,Vanilla Oreo,14,14,0
+2026-10-30,mobil,Roll Abon Sapi Mayo,2,2,0
+30/10/2026,mobil,Burger Daging,8,5,3
+2026-10-30,mobl,Roti embong,9,7,2
+2026-10-31,toko,Abon Saos Tomat,3,2,1
+2026-10-31,toko,Boy,3,3,0
+2026-10-31,toko,Coklat,12,11,1
+2026-10-31,toko,Coklat Keju,16,14,2
+2026-10-31,toko ,Kacang Coklat,9,7,2
+2026-10-31,TOKO,Kacang Hijau,4,4,0
+2026-10-31,toko,Durian,3,2,1
+2026-10-31,toko,Srikaya,3,1,2
+2026-10-31,toko,Cream Susu Dancow,2,1,1
+2026-10-31,toko,Cream Mocca,7,5,2
+2026-10-31,toko,Sosis Keju,2,1,1
+2026-10-31,toko,CumCum Fla,2,2,0
+2026-10-31,toko,Slice Sisir Keju,4,3,1
+2026-10-31,toko,Slice Sisir Cokju,5,4,1
+2026-10-31,mobil,Abon Saos Tomat,7,5,2
+2026-10-31,mobl,Boy,3,2,1
+2026-10-31,mobil,Coklat,13,11,2
+2026-10-31,mobil,Coklat Keju,18,17,1
+2026-10-31,mobil,Kacang Coklat,14,12,2
+2026-10-31,mobil,Kacang Hijau,14,11,3
+2026-10-31,Mobil,Durian,8,7,1
+2026-10-31,mobl,Srikaya,3,3,0
+2026-10-31,mobil,Cream Susu Dancow,8,7,1
+31/10/2026,mobl,Cream Mocca,8,6,2
+2026-10-31,mobil,Sosis Keju,6,5,1
+2026-10-31,mobil,CumCum Fla,6,4,2
+31/10/2026,mobil,Slice Sisir Cokju,5,5,0
+2026-09-26,mobil,Coklat Keju,10,8,2
+2026-08-10,MOBIL,Roti Gembong,5,4,1
+2026-10-07,toko,Sosis Keju,4,4,0
+2026-10-16,toko,Vanilla Oreo,7,4,3
+2026-07-25,mobil,Roti Gembong,3,3,0
+2026-07-10,mobil,Nanas,22,21,1
+2026-06-06,toko ,Slice Sisir Gula,6,3,3
+2026-07-30,toko,Kelapa,4,4,0
+2026-09-16,MOBIL,DURIAN,9,8,1
+2026-07-12,mobil,Coklat,9,6,3
+2026-09-30,mobil,Slice Sisir Gula,20,18,2
+2026-10-12,mobl,Butter Mesis,11,10,1
+2026-06-29,toko,Strawberry,7,7,0
+2026-08-26,TOKO,slice sisir mesis coklat,5,4,1
+2026-06-19,tk,Coklat,13,13,0
