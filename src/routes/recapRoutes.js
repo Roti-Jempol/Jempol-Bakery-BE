@@ -9,6 +9,10 @@ router.use(authenticateAdmin);
 // GET /api/v1/recap - Daftar rekap per hari dengan filter bulan (?month=YYYY-MM atau ?month=all)
 router.get('/', recapController.getRecapSummary);
 
+// GET /api/v1/recap/export - Ekspor rekap transaksi dalam format PDF (REK-7 & REK-9)
+// Harus didaftarkan SEBELUM /:date agar 'export' tidak terbaca sebagai parameter :date
+router.get('/export', recapController.exportRecapPdf);
+
 // GET /api/v1/recap/:date - Detail rekap satu hari (kartu summary, pendapatan per jalur, roti terjual, detail transaksi)
 router.get('/:date', recapController.getDailyDetailRecap);
 

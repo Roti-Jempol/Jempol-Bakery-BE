@@ -9,8 +9,8 @@ const Joi = require('joi');
  */
 
 const itemSchema = Joi.object({
-  produk_id: Joi.string().uuid().required().messages({
-    'string.guid': 'ID produk harus berformat UUID yang valid.',
+  produk_id: Joi.string().trim().min(1).max(50).required().messages({
+    'string.empty': 'ID produk tidak boleh kosong.',
     'any.required': 'ID produk wajib diisi.',
   }),
   jumlah: Joi.number().integer().min(1).required().messages({

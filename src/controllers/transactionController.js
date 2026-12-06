@@ -1,9 +1,64 @@
 const supabase = require('../config/supabase');
+const {
+  isValidDateFormat,
+  isValidMonthFormat,
+  getMonthRange,
+} = require('../utils/dateValidator');
 
 /**
  * Controller Pencatatan Transaksi Penjualan Jempol Bakery
  * Mengacu pada PRD Bab 6.6: TRX-1, TRX-2, TRX-3, TRX-4, TRX-5, TRX-6
  */
+
+/**
+ * Helper untuk mendapatkan tanggal (YYYY-MM-DD) dan waktu (HH:MM:SS) zona WITA (Asia/Makassar).
+ */
+const getWitaDateTime = () => {
+  const now = new Date();
+  const tanggal = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Makassar',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(now);
+  const waktu = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Makassar',
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    hour12: false,
+  }).format(now);
+  return { tanggal, waktu };
+};
+
+/**
+ * Helper untuk membuat ID transaksi otomatis berformat TRX-YYYYMMDD-nnnn.
+ */
+const generateTransactionId = async (tanggal) => {
+  const compactDate = tanggal.replace(/-/g, '');
+  const prefix = `TRX-${compactDate}-`;
+
+  const { data: latestRows, error } = await supabase
+    .from('transaksi')
+    .select('id')
+    .like('id', `${prefix}%`)
+    .order('id', { ascending: false })
+    .limit(1);
+
+  if (error) throw error;
+
+  let nextSeq = 1;
+  if (latestRows && latestRows.length > 0) {
+    const lastId = latestRows[0].id;
+    const seqPart = lastId.slice(prefix.length);
+    const parsed = parseInt(seqPart, 10);
+    if (!Number.isNaN(parsed)) {
+      nextSeq = parsed + 1;
+    }
+  }
+
+  return `${prefix}${String(nextSeq).padStart(4, '0')}`;
+};
 
 // 1. Catat Transaksi Baru (Admin)
 // POST /api/v1/transactions
@@ -12,19 +67,19 @@ const createTransaction = async (req, res, next) => {
     const { jalur, tanggal, items } = req.body;
     const adminId = req.admin ? req.admin.id : null;
 
-    // 1. Ekstrak semua produk_id yang dibeli
-    const productIds = items.map((item) => item.produk_id);
+    // 1. Ekstrak semua produk_id unik yang dibeli
+    const uniqueProductIds = [...new Set(items.map((item) => item.produk_id))];
 
     // 2. Ambil data harga produk langsung dari database Supabase (TRX-5: Keamanan kalkulasi)
     const { data: dbProducts, error: prodError } = await supabase
       .from('produk')
       .select('id, nama, harga')
-      .in('id', productIds);
+      .in('id', uniqueProductIds);
 
     if (prodError) throw prodError;
 
     // Pastikan semua produk_id yang dikirim valid dan ada di database
-    if (!dbProducts || dbProducts.length !== productIds.length) {
+    if (!dbProducts || dbProducts.length !== uniqueProductIds.length) {
       return res.status(400).json({
         status: 'fail',
         message: 'Satu atau lebih produk yang dipilih tidak ditemukan di katalog.',
@@ -37,13 +92,15 @@ const createTransaction = async (req, res, next) => {
       productMap[p.id] = p;
     });
 
-    // 3. Hitung subtotal tiap item dan akumulasi total nominal secara otomatis (TRX-5)
+    // 3. Hitung subtotal tiap item, total item, dan total nominal secara otomatis (TRX-5)
     let totalNominal = 0;
+    let jumlahItem = 0;
     const transactionDetails = items.map((item) => {
       const product = productMap[item.produk_id];
       const hargaSatuan = product.harga;
       const subtotal = hargaSatuan * item.jumlah;
       totalNominal += subtotal;
+      jumlahItem += item.jumlah;
 
       return {
         produk_id: item.produk_id,
@@ -54,12 +111,19 @@ const createTransaction = async (req, res, next) => {
       };
     });
 
-    // 4. Simpan ke tabel induk: 'transaksi'
+    // 4. Siapkan tanggal/waktu WITA & ID TRX-YYYYMMDD-nnnn, lalu simpan ke tabel 'transaksi'
+    const wita = getWitaDateTime();
+    const trxTanggal = tanggal || wita.tanggal;
+    const trxId = await generateTransactionId(trxTanggal);
+
     const transactionData = {
+      id: trxId,
+      tanggal: trxTanggal,
+      waktu: wita.waktu,
       jalur,
       total_nominal: totalNominal,
+      jumlah_item: jumlahItem,
       created_by: adminId,
-      ...(tanggal && { tanggal }), // Gunakan tanggal yang dipilih atau default CURRENT_DATE di DB
     };
 
     const { data: newTrx, error: trxError } = await supabase
@@ -136,6 +200,12 @@ const getAllTransactions = async (req, res, next) => {
       .order('waktu', { ascending: false });
 
     if (tanggal) {
+      if (!isValidDateFormat(tanggal)) {
+        return res.status(400).json({
+          status: 'fail',
+          message: "Format parameter 'tanggal' harus YYYY-MM-DD.",
+        });
+      }
       query = query.eq('tanggal', tanggal);
     }
 
@@ -144,16 +214,21 @@ const getAllTransactions = async (req, res, next) => {
     }
 
     if (month && month !== 'all') {
-      // Format YYYY-MM
-      const startOfMonth = `${month}-01`;
-      const [year, m] = month.split('-').map(Number);
-      const nextMonth = m === 12 ? `${year + 1}-01-01` : `${year}-${String(m + 1).padStart(2, '0')}-01`;
+      if (!isValidMonthFormat(month)) {
+        return res.status(400).json({
+          status: 'fail',
+          message: "Format parameter 'month' harus YYYY-MM atau 'all'.",
+        });
+      }
+      const { startOfMonth, nextMonth } = getMonthRange(month);
       query = query.gte('tanggal', startOfMonth).lt('tanggal', nextMonth);
     }
 
-    // Pagination
-    const from = (page - 1) * limit;
-    const to = from + limit - 1;
+    // Pagination (konversi ke angka agar tidak terjadi penggabungan string seperti 20 + "20" = "2020")
+    const pageNum = Math.max(1, Number(page) || 1);
+    const limitNum = Math.max(1, Number(limit) || 50);
+    const from = (pageNum - 1) * limitNum;
+    const to = from + limitNum - 1;
     query = query.range(from, to);
 
     const { data: transactions, error } = await query;
@@ -243,17 +318,25 @@ const updateTransaction = async (req, res, next) => {
     }
 
     let updatedTotalNominal;
+    let updatedJumlahItem;
     let newDetailsToInsert = [];
 
     // Jika admin mengubah item roti yang dibeli, hitung ulang total nominal (TRX-6)
     if (items && items.length > 0) {
-      const productIds = items.map((item) => item.produk_id);
+      const uniqueProductIds = [...new Set(items.map((item) => item.produk_id))];
       const { data: dbProducts, error: prodError } = await supabase
         .from('produk')
         .select('id, nama, harga')
-        .in('id', productIds);
+        .in('id', uniqueProductIds);
 
       if (prodError) throw prodError;
+
+      if (!dbProducts || dbProducts.length !== uniqueProductIds.length) {
+        return res.status(400).json({
+          status: 'fail',
+          message: 'Satu atau lebih produk yang dipilih tidak ditemukan di katalog.',
+        });
+      }
 
       const productMap = {};
       dbProducts.forEach((p) => {
@@ -261,11 +344,13 @@ const updateTransaction = async (req, res, next) => {
       });
 
       let calculatedTotal = 0;
+      let calculatedQty = 0;
       newDetailsToInsert = items.map((item) => {
         const product = productMap[item.produk_id];
         const hargaSatuan = product.harga;
         const subtotal = hargaSatuan * item.jumlah;
         calculatedTotal += subtotal;
+        calculatedQty += item.jumlah;
 
         return {
           transaksi_id: id,
@@ -277,6 +362,7 @@ const updateTransaction = async (req, res, next) => {
       });
 
       updatedTotalNominal = calculatedTotal;
+      updatedJumlahItem = calculatedQty;
 
       // Hapus detail transaksi lama lalu pasang yang baru
       await supabase.from('detail_transaksi').delete().eq('transaksi_id', id);
@@ -288,6 +374,7 @@ const updateTransaction = async (req, res, next) => {
       ...(jalur && { jalur }),
       ...(tanggal && { tanggal }),
       ...(updatedTotalNominal !== undefined && { total_nominal: updatedTotalNominal }),
+      ...(updatedJumlahItem !== undefined && { jumlah_item: updatedJumlahItem }),
     };
 
     const { data: updatedTrx, error: updateError } = await supabase

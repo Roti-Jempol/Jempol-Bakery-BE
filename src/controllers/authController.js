@@ -13,11 +13,12 @@ const login = async (req, res, next) => {
   try {
     const { identifier, password } = req.body;
 
-    // Cari admin berdasarkan username ATAU email di Supabase
+    // Cari admin berdasarkan email (jika mengandung '@') atau username tanpa string .or() mentah
+    const filterColumn = identifier.includes('@') ? 'email' : 'username';
     const { data: admin, error } = await supabase
       .from('admins')
       .select('*')
-      .or(`email.eq.${identifier},username.eq.${identifier}`)
+      .eq(filterColumn, identifier)
       .single();
 
     // Jika admin tidak ditemukan (AUTH-2)
