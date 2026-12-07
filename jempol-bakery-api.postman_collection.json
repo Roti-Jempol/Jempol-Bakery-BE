@@ -780,14 +780,27 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"pesan\": \"Rekomendasi roti manis yang enak di bawah Rp 15.000 dong\"\n}"
+              "raw": "{\n  \"message\": \"rekomen roti yg enak buat budget 20rb dong\"\n}"
             },
             "url": {
               "raw": "{{baseUrl}}/chat",
               "host": ["{{baseUrl}}"],
               "path": ["chat"]
             },
-            "description": "Widget chatbot rekomendasi roti berbasis AI dengan Rate Limiter (maks 15 pesan / menit per IP) dan intent classification (tanya produk, pemesanan, keluhan, di luar topik)."
+            "description": "Widget chatbot rekomendasi roti berbasis AI dengan Rate Limiter (maks 15 pesan / menit per IP) yang diteruskan ke layanan Python FastAPI AI Chatbot."
+          }
+        },
+        {
+          "name": "Cek Kesehatan Layanan AI Chatbot (Publik)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/chat/health",
+              "host": ["{{baseUrl}}"],
+              "path": ["chat", "health"]
+            },
+            "description": "Mengecek status konektivitas backend Express terhadap endpoint /health layanan Python AI Chatbot."
           }
         },
         {
@@ -1127,7 +1140,7 @@
             "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"pesan\": \"   \"\n}"
+              "raw": "{\n  \"message\": \"   \"\n}"
             },
             "url": {
               "raw": "{{baseUrl}}/chat",

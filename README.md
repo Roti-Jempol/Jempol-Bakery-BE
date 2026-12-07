@@ -13,7 +13,7 @@ Disusun berdasarkan **Product Requirements Document (PRD) v0.1 - Tim A26-CS083**
    ```
 
 2. **Pastikan File `.env` Sudah Terisi:**
-   Pastikan variabel `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, dan `JWT_SECRET` terisi.
+   Pastikan variabel `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `JWT_SECRET`, serta konfigurasi layanan AI (`CHATBOT_API_URL`, `CHATBOT_SERVICE_SECRET`, `CHATBOT_TIMEOUT_MS`) sudah terisi.
 
 3. **Buat Akun Admin Awal (Jika belum pernah dijalankan):**
    ```powershell
@@ -78,7 +78,8 @@ Disusun berdasarkan **Product Requirements Document (PRD) v0.1 - Tim A26-CS083**
 ### 7. Chatbot AI Widget (`/api/v1/chat`)
 | Method | Endpoint | Akses | Deskripsi |
 | :--- | :--- | :--- | :--- |
-| `POST` | `/api/v1/chat` | Publik | Mengirim pesan ke asisten virtual (Rate Limiter 15 pesan/menit, Intent Classification, Fallback kontak IG & WA) |
+| `POST` | `/api/v1/chat` | Publik | Mengirim pesan `{ "message": "..." }` ke layanan Python AI Chatbot (Rate Limiter 15 pesan/menit, validasi 1–500 karakter, fallback kontak IG & WA) |
+| `GET` | `/api/v1/chat/health` | Publik | Mengecek konektivitas backend ke endpoint `/health` layanan Python AI Chatbot |
 | `GET` | `/api/v1/chat/history` | Admin (Bearer) | Riwayat inferensi chat pelanggan untuk evaluasi model AI |
 
 ---

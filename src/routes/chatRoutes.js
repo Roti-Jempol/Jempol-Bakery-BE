@@ -15,6 +15,9 @@ router.post(
   chatController.handleChat
 );
 
+// Endpoint Publik: Cek status koneksi ke layanan Python AI Chatbot
+router.get('/health', chatController.checkHealth);
+
 // Endpoint Admin: Riwayat inferensi chat untuk evaluasi model AI (PRD Bab 8 & 10)
 router.get('/history', authenticateAdmin, chatController.getChatHistory);
 

@@ -5,7 +5,7 @@
  */
 const validate = (schema) => {
   return (req, res, next) => {
-    const { error, value } = schema.validate(req.body, {
+    const { error, value } = schema.validate(req.body || {}, {
       abortEarly: false, // Menangkap semua error sekaligus, bukan cuma error pertama
       stripUnknown: true, // Membuang field yang tidak terdaftar di skema demi keamanan
     });
