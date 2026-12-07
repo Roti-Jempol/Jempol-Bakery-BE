@@ -85,10 +85,16 @@ const handleChat = async (req, res, next) => {
       default: {
         // CHAT-3: Menjawab berdasarkan data katalog dan harga
         // Ambil data katalog roti aktif dari Supabase
-        const { data: products } = await supabase
+        const { data: rawProducts } = await supabase
           .from('produk')
-          .select('nama, kategori, harga')
-          .order('harga', { ascending: true });
+          .select('nama_produk, kategori, harga_jual')
+          .order('harga_jual', { ascending: true });
+
+        const products = (rawProducts || []).map((p) => ({
+          nama: p.nama_produk,
+          kategori: p.kategori,
+          harga: p.harga_jual,
+        }));
 
         // Upayakan memanggil Service Model AI eksternal/tim AI jika tersedia (PRD Bab 5 & 10)
         let aiModelResponded = false;

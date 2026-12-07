@@ -26,12 +26,12 @@ CREATE TABLE IF NOT EXISTS admins (
 );
 
 -- 3. TABEL PRODUK (PRD Bab 8 & PROD-1 s/d PROD-5)
--- ID memakai VARCHAR(50) agar mendukung format P01..P33 dari Data Science
+-- Nama kolom & ID disamakan dengan produk.csv (id_produk, nama_produk, harga_jual)
 CREATE TABLE IF NOT EXISTS produk (
-    id VARCHAR(50) PRIMARY KEY,
-    nama VARCHAR(150) NOT NULL,
+    id_produk VARCHAR(50) PRIMARY KEY,
+    nama_produk VARCHAR(150) NOT NULL,
     kategori VARCHAR(50) NOT NULL,
-    harga INT NOT NULL CHECK (harga >= 0),
+    harga_jual INT NOT NULL CHECK (harga_jual >= 0),
     daya_tahan_hari INT NOT NULL DEFAULT 2 CHECK (daya_tahan_hari > 0),
     foto_url TEXT,
     created_at TIMESTAMPTZ DEFAULT NOW(),
@@ -39,10 +39,10 @@ CREATE TABLE IF NOT EXISTS produk (
 );
 
 -- 4. TABEL TRANSAKSI (PRD Bab 8 & TRX-1 s/d TRX-6)
--- ID memakai VARCHAR(50) agar mendukung format TRX-YYYYMMDD-nnnn
+-- Nama kolom & ID disamakan dengan transaksi.csv (id_transaksi)
 -- Default tanggal & waktu menggunakan zona waktu WITA (Asia/Makassar, UTC+8)
 CREATE TABLE IF NOT EXISTS transaksi (
-    id VARCHAR(50) PRIMARY KEY,
+    id_transaksi VARCHAR(50) PRIMARY KEY,
     tanggal DATE NOT NULL DEFAULT (NOW() AT TIME ZONE 'Asia/Makassar')::DATE,
     waktu TIME NOT NULL DEFAULT (NOW() AT TIME ZONE 'Asia/Makassar')::TIME,
     jalur jalur_penjualan NOT NULL,
@@ -55,8 +55,8 @@ CREATE TABLE IF NOT EXISTS transaksi (
 -- 5. TABEL DETAIL TRANSAKSI (PRD Bab 8: detail_transaksi)
 CREATE TABLE IF NOT EXISTS detail_transaksi (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-    transaksi_id VARCHAR(50) NOT NULL REFERENCES transaksi(id) ON DELETE CASCADE,
-    produk_id VARCHAR(50) NOT NULL REFERENCES produk(id) ON DELETE RESTRICT,
+    id_transaksi VARCHAR(50) NOT NULL REFERENCES transaksi(id_transaksi) ON DELETE CASCADE,
+    id_produk VARCHAR(50) NOT NULL REFERENCES produk(id_produk) ON DELETE RESTRICT,
     jumlah INT NOT NULL CHECK (jumlah > 0),
     harga_satuan INT NOT NULL CHECK (harga_satuan >= 0),
     subtotal INT NOT NULL CHECK (subtotal >= 0)
@@ -93,12 +93,12 @@ CREATE TABLE IF NOT EXISTS riwayat_chat (
 -- DATA CONTOH (DUMMY SEED DATA) UNTUK PENGUJIAN AWAL
 -- ==========================================================
 
-INSERT INTO produk (id, nama, kategori, harga, daya_tahan_hari, foto_url) VALUES
-('P01', 'Abon Saos Tomat', 'Roti Gurih', 7000, 2, 'https://placehold.co/400x300?text=Abon+Saos+Tomat'),
-('P02', 'Boy', 'Roti Manis', 7000, 2, 'https://placehold.co/400x300?text=Boy'),
-('P03', 'Butter Mesis', 'Roti Manis', 6000, 2, 'https://placehold.co/400x300?text=Butter+Mesis'),
-('P04', 'Coklat', 'Roti Manis', 5000, 2, 'https://placehold.co/400x300?text=Coklat')
-ON CONFLICT (id) DO NOTHING;
+INSERT INTO produk (id_produk, nama_produk, kategori, harga_jual, daya_tahan_hari, foto_url) VALUES
+('P01', 'Abon Saos Tomat', 'asin', 7000, 2, 'https://placehold.co/400x300?text=Abon+Saos+Tomat'),
+('P02', 'Boy', 'manis', 7000, 2, 'https://placehold.co/400x300?text=Boy'),
+('P03', 'Butter Mesis', 'manis', 6000, 2, 'https://placehold.co/400x300?text=Butter+Mesis'),
+('P04', 'Coklat', 'manis', 5000, 2, 'https://placehold.co/400x300?text=Coklat')
+ON CONFLICT (id_produk) DO NOTHING;
 
 INSERT INTO faq (pertanyaan, jawaban, urutan) VALUES
 ('Apakah roti Jempol Bakery tahan berapa lama?', 'Roti kami tahan sekitar 2-4 hari di suhu ruangan karena tidak memakai bahan pengawet buatan.', 1),

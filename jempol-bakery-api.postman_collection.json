@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "a1b2c3d4-e5f6-7890-abcd-jempolbakery2026",
     "name": "Jempol Bakery API v1 (Updated)",
-    "description": "# Dokumentasi API Jempol Bakery v1\n\nSistem Pencatatan Penjualan dan Keuangan Harian Berbasis Digital Jempol Bakery (Tim A26-CS083).\n\n### 💡 Pembaruan Terbaru:\n1. Format ID Produk memakai `P01`, `P02`, dst. (auto-increment `P34+` saat tambah produk).\n2. Format ID Transaksi memakai `TRX-YYYYMMDD-nnnn` dengan zona waktu WITA (`Asia/Makassar`).\n3. Kategori produk resmi: `Roti Manis`, `Roti Gurih`, `Roti Tawar`.\n4. `PUT /products/:id` mendukung ganti foto saja (`form-data`) dengan auto-hapus foto lama di Supabase Storage.\n5. Endpoint `GET /recap/export` menghasilkan PDF tabel vektor rapi (bulanan, rentang bulan/tanggal, dan detail harian lengkap dengan item roti per transaksi).\n\n### 🚀 Cara Pakai:\n- Jalankan **Login Admin** terlebih dahulu — token JWT otomatis tersimpan ke variabel `{{authToken}}`.",
+    "description": "# Dokumentasi API Jempol Bakery v1\n\nSistem Pencatatan Penjualan dan Keuangan Harian Berbasis Digital Jempol Bakery (Tim A26-CS083).\n\n### 💡 Pembaruan Terbaru:\n1. Format ID Produk memakai `P01`, `P02`, dst. (auto-increment saat tambah produk) dengan kolom DB selaras CSV (`id_produk`, `nama_produk`, `harga_jual`).\n2. Pemetaan kategori otomatis (`manis` ➔ `Roti Manis`, `asin` ➔ `Roti Gurih`).\n3. Format ID Transaksi memakai `TRX-YYYYMMDD-nnnn` dengan zona waktu WITA (`Asia/Makassar`).\n4. `PUT /products/:id` mendukung ganti foto saja (`form-data`) dengan auto-hapus foto lama di Supabase Storage.\n5. Endpoint `GET /recap/export` menghasilkan PDF tabel vektor rapi (bulanan, rentang bulan/tanggal, dan detail harian lengkap dengan item roti per transaksi).\n6. Rate Limiter anti-spam & DDoS aktif di Login (10/15 menit), Ulasan (5/10 menit), dan Chatbot (15/1 menit).\n\n### 🚀 Cara Pakai:\n- Jalankan **Login Admin** terlebih dahulu — token JWT otomatis tersimpan ke variabel `{{authToken}}`.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
@@ -85,7 +85,7 @@
               "host": ["{{baseUrl}}"],
               "path": ["auth", "login"]
             },
-            "description": "Login admin Jempol Bakery (bisa pakai username atau email). Menghasilkan token JWT yang otomatis disimpan ke variabel `authToken`."
+            "description": "Login admin Jempol Bakery (bisa pakai username atau email). Dilengkapi Rate Limiter (maks 10 percobaan / 15 menit per IP). Token JWT otomatis disimpan ke variabel `authToken`."
           }
         },
         {
@@ -719,7 +719,7 @@
               "host": ["{{baseUrl}}"],
               "path": ["reviews"]
             },
-            "description": "Pelanggan mengirim ulasan dan rating bintang 1-5. Nama dan email bersifat opsional. Data disimpan internal dan tidak tampil ke publik."
+            "description": "Pelanggan mengirim ulasan dan rating bintang 1-5. Nama dan email bersifat opsional. Dilengkapi Rate Limiter (maks 5 ulasan / 10 menit per IP). Data disimpan internal dan tidak tampil ke publik."
           }
         },
         {
@@ -787,7 +787,7 @@
               "host": ["{{baseUrl}}"],
               "path": ["chat"]
             },
-            "description": "Widget chatbot rekomendasi roti berbasis AI dengan pembatas rate limiter dan intent classification (tanya produk, pemesanan, keluhan, di luar topik)."
+            "description": "Widget chatbot rekomendasi roti berbasis AI dengan Rate Limiter (maks 15 pesan / menit per IP) dan intent classification (tanya produk, pemesanan, keluhan, di luar topik)."
           }
         },
         {

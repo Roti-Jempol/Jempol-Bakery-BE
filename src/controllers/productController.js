@@ -1,5 +1,40 @@
 const supabase = require('../config/supabase');
 
+// Pemetaan kategori CSV Data Science ('manis'/'asin') <-> Frontend ('Roti Manis'/'Roti Gurih')
+const CATEGORY_TO_FRONTEND = {
+  manis: 'Roti Manis',
+  asin: 'Roti Gurih',
+};
+
+const CATEGORY_QUERY_MAP = {
+  'Roti Manis': ['Roti Manis', 'manis'],
+  manis: ['Roti Manis', 'manis'],
+  'Roti Gurih': ['Roti Gurih', 'asin'],
+  asin: ['Roti Gurih', 'asin'],
+};
+
+/**
+ * Helper untuk menormalkan baris produk dari database (kolom CSV: id_produk, nama_produk, harga_jual)
+ * agar tetap kompatibel dengan Frontend (id, nama, harga, dan kategori resmi).
+ */
+const normalizeProduct = (row) => {
+  if (!row) return null;
+  const mappedCategory = CATEGORY_TO_FRONTEND[String(row.kategori || '').toLowerCase()] || row.kategori;
+  return {
+    id: row.id_produk,
+    id_produk: row.id_produk,
+    nama: row.nama_produk,
+    nama_produk: row.nama_produk,
+    kategori: mappedCategory,
+    harga: row.harga_jual,
+    harga_jual: row.harga_jual,
+    daya_tahan_hari: row.daya_tahan_hari ?? 2,
+    foto_url: row.foto_url ?? null,
+    created_at: row.created_at,
+    updated_at: row.updated_at,
+  };
+};
+
 /**
  * Controller untuk mengelola data Produk (Katalog Roti Jempol Bakery)
  * Mengacu pada PRD: PUB-3, PROD-1, PROD-2, PROD-4, PROD-5
@@ -14,16 +49,17 @@ const getAllProducts = async (req, res, next) => {
     let query = supabase
       .from('produk')
       .select('*')
-      .order('created_at', { ascending: false });
+      .order('id_produk', { ascending: true });
 
-    // Filter berdasarkan kategori jika ada (misal: ?kategori=Roti Manis)
+    // Filter berdasarkan kategori jika ada (mendukung 'Roti Manis' maupun 'manis')
     if (kategori) {
-      query = query.eq('kategori', kategori);
+      const aliases = CATEGORY_QUERY_MAP[kategori];
+      query = aliases ? query.in('kategori', aliases) : query.eq('kategori', kategori);
     }
 
-    // Pencarian berdasarkan nama roti jika ada (misal: ?q=cokelat)
+    // Pencarian berdasarkan nama roti jika ada (misal: ?q=coklat)
     if (q) {
-      query = query.ilike('nama', `%${q}%`);
+      query = query.ilike('nama_produk', `%${q}%`);
     }
 
     const { data: products, error } = await query;
@@ -32,11 +68,13 @@ const getAllProducts = async (req, res, next) => {
       throw error;
     }
 
+    const normalizedProducts = (products || []).map(normalizeProduct);
+
     res.status(200).json({
       status: 'success',
-      total: products.length,
+      total: normalizedProducts.length,
       data: {
-        products,
+        products: normalizedProducts,
       },
     });
   } catch (error) {
@@ -53,7 +91,7 @@ const getProductById = async (req, res, next) => {
     const { data: product, error } = await supabase
       .from('produk')
       .select('*')
-      .eq('id', id)
+      .eq('id_produk', id)
       .single();
 
     if (error || !product) {
@@ -66,7 +104,7 @@ const getProductById = async (req, res, next) => {
     res.status(200).json({
       status: 'success',
       data: {
-        product,
+        product: normalizeProduct(product),
       },
     });
   } catch (error) {
@@ -125,12 +163,12 @@ const deleteProductImageByUrl = async (fotoUrl) => {
  * Helper untuk membuat ID produk baru berformat P01, P02, ..., P34 secara otomatis.
  */
 const generateNextProductId = async () => {
-  const { data: rows, error } = await supabase.from('produk').select('id');
+  const { data: rows, error } = await supabase.from('produk').select('id_produk');
   if (error) throw error;
 
   let maxNum = 0;
   (rows || []).forEach((row) => {
-    const match = /^P(\d+)$/i.exec(row.id);
+    const match = /^P(\d+)$/i.exec(row.id_produk);
     if (match) {
       const num = parseInt(match[1], 10);
       if (num > maxNum) maxNum = num;
@@ -152,16 +190,16 @@ const createProduct = async (req, res, next) => {
       foto_url = await uploadProductImage(req.file);
     }
 
-    const id = await generateNextProductId();
+    const id_produk = await generateNextProductId();
 
     const { data: newProduct, error } = await supabase
       .from('produk')
       .insert([
         {
-          id,
-          nama,
+          id_produk,
+          nama_produk: nama,
           kategori,
-          harga: Number(harga),
+          harga_jual: Number(harga),
           foto_url,
         },
       ])
@@ -176,7 +214,7 @@ const createProduct = async (req, res, next) => {
       status: 'success',
       message: 'Produk roti berhasil ditambahkan ke katalog.',
       data: {
-        product: newProduct,
+        product: normalizeProduct(newProduct),
       },
     });
   } catch (error) {
@@ -200,8 +238,8 @@ const updateProduct = async (req, res, next) => {
     // 1. Cek produk & ambil foto_url lama sebelum mengunggah foto baru
     const { data: existingProduct, error: findError } = await supabase
       .from('produk')
-      .select('id, foto_url')
-      .eq('id', id)
+      .select('id_produk, foto_url')
+      .eq('id_produk', id)
       .single();
 
     if (findError || !existingProduct) {
@@ -212,8 +250,10 @@ const updateProduct = async (req, res, next) => {
     }
 
     const updates = {
-      ...req.body,
-      ...(req.body.harga !== undefined && { harga: Number(req.body.harga) }),
+      ...(req.body.nama !== undefined && { nama_produk: req.body.nama }),
+      ...(req.body.kategori !== undefined && { kategori: req.body.kategori }),
+      ...(req.body.harga !== undefined && { harga_jual: Number(req.body.harga) }),
+      ...(req.body.foto_url !== undefined && { foto_url: req.body.foto_url }),
       updated_at: new Date().toISOString(),
     };
 
@@ -228,7 +268,7 @@ const updateProduct = async (req, res, next) => {
     const { data: updatedProduct, error: updateError } = await supabase
       .from('produk')
       .update(updates)
-      .eq('id', id)
+      .eq('id_produk', id)
       .select()
       .single();
 
@@ -253,7 +293,7 @@ const updateProduct = async (req, res, next) => {
       status: 'success',
       message: 'Data produk roti berhasil diperbarui.',
       data: {
-        product: updatedProduct,
+        product: normalizeProduct(updatedProduct),
       },
     });
   } catch (error) {
@@ -270,8 +310,8 @@ const deleteProduct = async (req, res, next) => {
     // Cek apakah produk ada sebelum dihapus (sekalian ambil foto_url)
     const { data: existingProduct } = await supabase
       .from('produk')
-      .select('id, foto_url')
-      .eq('id', id)
+      .select('id_produk, foto_url')
+      .eq('id_produk', id)
       .single();
 
     if (!existingProduct) {
@@ -284,7 +324,7 @@ const deleteProduct = async (req, res, next) => {
     const { error } = await supabase
       .from('produk')
       .delete()
-      .eq('id', id);
+      .eq('id_produk', id);
 
     if (error) {
       // Kode Postgres 23503 = foreign key violation (produk sudah ada di detail_transaksi)

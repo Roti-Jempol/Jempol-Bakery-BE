@@ -1,7 +1,7 @@
 const Joi = require('joi');
 
-// Daftar kategori resmi yang disepakati dengan Frontend
-const VALID_CATEGORIES = ['Roti Manis', 'Roti Gurih', 'Roti Tawar'];
+// Daftar kategori resmi yang disepakati dengan Frontend & Data Science
+const VALID_CATEGORIES = ['Roti Manis', 'Roti Gurih', 'Roti Tawar', 'manis', 'asin'];
 
 const kategoriField = Joi.string()
   .trim()

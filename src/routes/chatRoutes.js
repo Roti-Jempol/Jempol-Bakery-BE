@@ -2,7 +2,7 @@ const express = require('express');
 const router = express.Router();
 const chatController = require('../controllers/chatController');
 const validate = require('../middlewares/validationMiddleware');
-const chatRateLimiter = require('../middlewares/rateLimiter');
+const { chatRateLimiter } = require('../middlewares/rateLimiter');
 const authenticateAdmin = require('../middlewares/authMiddleware');
 const { chatMessageSchema } = require('../validations/chatValidation');
 

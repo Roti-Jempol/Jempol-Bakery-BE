@@ -11,25 +11,34 @@ const { createPdfDocument } = require('../utils/pdfReportBuilder');
  * Mengacu pada PRD Bab 6.7: REK-1 s/d REK-6
  */
 
+/**
+ * Helper untuk mengambil seluruh baris query tanpa terpotong batas 1.000 baris default Supabase.
+ */
+const fetchAllRows = async (buildQuery) => {
+  const pageSize = 1000;
+  let allData = [];
+  let from = 0;
+
+  while (true) {
+    const { data, error } = await buildQuery().range(from, from + pageSize - 1);
+    if (error) throw error;
+    if (!data || data.length === 0) break;
+    allData = allData.concat(data);
+    if (data.length < pageSize) break;
+    from += pageSize;
+  }
+
+  return allData;
+};
+
 // 1. Rekap Transaksi Harian (Daftar Rekap per Hari dengan Filter Bulan)
 // GET /api/v1/recap?month=YYYY-MM atau ?month=all (REK-1, REK-2, REK-3)
 const getRecapSummary = async (req, res, next) => {
   try {
     const { month } = req.query;
 
-    let query = supabase
-      .from('transaksi')
-      .select(`
-        id,
-        tanggal,
-        total_nominal,
-        detail_transaksi (
-          jumlah
-        )
-      `)
-      .order('tanggal', { ascending: false });
-
     // Filter bulan jika bukan 'all' dan parameter diberikan (misal: 2026-11)
+    let monthRange = null;
     if (month && month !== 'all') {
       if (!isValidMonthFormat(month)) {
         return res.status(400).json({
@@ -37,12 +46,20 @@ const getRecapSummary = async (req, res, next) => {
           message: "Format parameter 'month' harus YYYY-MM (contoh: 2026-11) atau 'all'.",
         });
       }
-      const { startOfMonth, nextMonth } = getMonthRange(month);
-      query = query.gte('tanggal', startOfMonth).lt('tanggal', nextMonth);
+      monthRange = getMonthRange(month);
     }
 
-    const { data: transactions, error } = await query;
-    if (error) throw error;
+    const transactions = await fetchAllRows(() => {
+      let query = supabase
+        .from('transaksi')
+        .select('id_transaksi, tanggal, total_nominal, jumlah_item')
+        .order('id_transaksi', { ascending: false });
+
+      if (monthRange) {
+        query = query.gte('tanggal', monthRange.startOfMonth).lt('tanggal', monthRange.nextMonth);
+      }
+      return query;
+    });
 
     // Sesuai PRD REK-3: Jika tidak ada data pada bulan yang dipilih,
     // tampilkan pesan "Belum ada data transaksi pada bulan ini" tanpa error
@@ -72,12 +89,7 @@ const getRecapSummary = async (req, res, next) => {
 
       dailyMap[date].jumlah_transaksi += 1;
       dailyMap[date].pendapatan += trx.total_nominal;
-
-      if (trx.detail_transaksi) {
-        trx.detail_transaksi.forEach((item) => {
-          dailyMap[date].roti_terjual += item.jumlah || 0;
-        });
-      }
+      dailyMap[date].roti_terjual += trx.jumlah_item || 0;
     });
 
     // Ubah map menjadi array terurut tanggal terbaru
@@ -114,20 +126,22 @@ const getDailyDetailRecap = async (req, res, next) => {
     let query = supabase
       .from('transaksi')
       .select(`
-        id,
+        id_transaksi,
         tanggal,
         waktu,
         jalur,
         total_nominal,
+        jumlah_item,
         created_at,
         detail_transaksi (
           id,
+          id_produk,
           jumlah,
           harga_satuan,
           subtotal,
           produk (
-            id,
-            nama,
+            id_produk,
+            nama_produk,
             kategori
           )
         )
@@ -193,8 +207,8 @@ const getDailyDetailRecap = async (req, res, next) => {
     filteredTransactions.forEach((trx) => {
       if (trx.detail_transaksi) {
         trx.detail_transaksi.forEach((item) => {
-          const prodId = item.produk ? item.produk.id : 'unknown';
-          const prodName = item.produk ? item.produk.nama : 'Produk Dihapus';
+          const prodId = item.produk ? item.produk.id_produk : item.id_produk || 'unknown';
+          const prodName = item.produk ? item.produk.nama_produk : 'Produk Dihapus';
           const prodCategory = item.produk ? item.produk.kategori : '-';
 
           if (!productSoldMap[prodId]) {
@@ -218,6 +232,22 @@ const getDailyDetailRecap = async (req, res, next) => {
       (a, b) => b.jumlah_terjual - a.jumlah_terjual
     );
 
+    const normalizedTransactions = filteredTransactions.map((trx) => ({
+      ...trx,
+      id: trx.id_transaksi,
+      detail_transaksi: (trx.detail_transaksi || []).map((d) => ({
+        ...d,
+        produk_id: d.id_produk,
+        ...(d.produk && {
+          produk: {
+            ...d.produk,
+            id: d.produk.id_produk,
+            nama: d.produk.nama_produk,
+          },
+        }),
+      })),
+    }));
+
     res.status(200).json({
       status: 'success',
       data: {
@@ -233,7 +263,7 @@ const getDailyDetailRecap = async (req, res, next) => {
         // Tabel Roti Terjual (REK-6)
         roti_terjual: rotiTerjual,
         // Tabel Detail Transaksi (REK-6)
-        transaksi: filteredTransactions,
+        transaksi: normalizedTransactions,
       },
     });
   } catch (error) {
@@ -264,7 +294,7 @@ const exportRecapPdf = async (req, res, next) => {
 
       const { data: trxs, error } = await supabase
         .from('transaksi')
-        .select('id, waktu, jalur, total_nominal, detail_transaksi(jumlah, harga_satuan, subtotal, produk(nama))')
+        .select('id_transaksi, waktu, jalur, total_nominal, detail_transaksi(jumlah, harga_satuan, subtotal, produk(nama_produk))')
         .eq('tanggal', tanggal)
         .order('waktu', { ascending: true });
       if (error) throw error;
@@ -279,7 +309,7 @@ const exportRecapPdf = async (req, res, next) => {
         if (perJalur[t.jalur] !== undefined) perJalur[t.jalur] += t.total_nominal;
         (t.detail_transaksi || []).forEach((d) => {
           totalRoti += d.jumlah;
-          const nama = d.produk?.nama || 'Produk';
+          const nama = d.produk?.nama_produk || 'Produk';
           if (!produkMap[nama]) produkMap[nama] = { qty: 0, harga: d.harga_satuan, subtotal: 0 };
           produkMap[nama].qty += d.jumlah;
           produkMap[nama].subtotal += d.subtotal;
@@ -298,11 +328,11 @@ const exportRecapPdf = async (req, res, next) => {
 
       const trxRows = (trxs || []).map((t, idx) => {
         const itemListText = (t.detail_transaksi || [])
-          .map((d) => `${d.jumlah}x ${d.produk?.nama || 'Produk'}`)
+          .map((d) => `${d.jumlah}x ${d.produk?.nama_produk || 'Produk'}`)
           .join(', ') || '-';
         return [
           String(idx + 1),
-          t.id,
+          t.id_transaksi,
           String(t.waktu).slice(0, 5),
           t.jalur.toUpperCase(),
           itemListText,
@@ -363,21 +393,17 @@ const exportRecapPdf = async (req, res, next) => {
     }
 
     // Rekap daftar per hari (filter bulan, rentang tanggal, atau semua)
-    let query = supabase
-      .from('transaksi')
-      .select('tanggal, jalur, total_nominal, detail_transaksi(jumlah, harga_satuan, subtotal, produk(nama))')
-      .order('tanggal', { ascending: false });
-
     let filterLabel = 'Semua Periode';
+    let dateRangeFilter = null;
     if (dari && sampai) {
       if (isValidDateFormat(dari) && isValidDateFormat(sampai)) {
         filterLabel = `${dari} s/d ${sampai}`;
-        query = query.gte('tanggal', dari).lte('tanggal', sampai);
+        dateRangeFilter = { gte: dari, lte: sampai };
       } else if (isValidMonthFormat(dari) && isValidMonthFormat(sampai)) {
         filterLabel = `Bulan ${dari} s/d ${sampai}`;
         const { startOfMonth } = getMonthRange(dari);
         const { nextMonth } = getMonthRange(sampai);
-        query = query.gte('tanggal', startOfMonth).lt('tanggal', nextMonth);
+        dateRangeFilter = { gte: startOfMonth, lt: nextMonth };
       } else {
         return res.status(400).json({
           status: 'fail',
@@ -390,30 +416,75 @@ const exportRecapPdf = async (req, res, next) => {
       }
       filterLabel = `Bulan ${bulan}`;
       const { startOfMonth, nextMonth } = getMonthRange(bulan);
-      query = query.gte('tanggal', startOfMonth).lt('tanggal', nextMonth);
+      dateRangeFilter = { gte: startOfMonth, lt: nextMonth };
     }
 
-    const { data: trxs, error } = await query;
-    if (error) throw error;
+    // Ambil data transaksi saja (tanpa nested join 3 tingkat agar tidak kena statement timeout di Postgres)
+    const trxs = await fetchAllRows(() => {
+      let query = supabase
+        .from('transaksi')
+        .select('id_transaksi, tanggal, jalur, total_nominal, jumlah_item')
+        .order('id_transaksi', { ascending: false });
+
+      if (dateRangeFilter?.gte) query = query.gte('tanggal', dateRangeFilter.gte);
+      if (dateRangeFilter?.lte) query = query.lte('tanggal', dateRangeFilter.lte);
+      if (dateRangeFilter?.lt) query = query.lt('tanggal', dateRangeFilter.lt);
+      return query;
+    });
+
+    // Ambil peta nama produk sekali saja (hanya puluhan baris)
+    const { data: allProducts } = await supabase
+      .from('produk')
+      .select('id_produk, nama_produk');
+    const productNameMap = {};
+    (allProducts || []).forEach((p) => {
+      productNameMap[p.id_produk] = p.nama_produk;
+    });
+
+    // Ambil detail_transaksi per chunk ID transaksi secara paralel (batch 6) agar cepat & bebas timeout
+    const trxIds = trxs.map((t) => t.id_transaksi);
+    const chunkSize = 250;
+    const chunks = [];
+    for (let i = 0; i < trxIds.length; i += chunkSize) {
+      chunks.push(trxIds.slice(i, i + chunkSize));
+    }
+
+    const allDetails = [];
+    const batchConcurrency = 6;
+    for (let i = 0; i < chunks.length; i += batchConcurrency) {
+      const batch = chunks.slice(i, i + batchConcurrency);
+      const batchResults = await Promise.all(
+        batch.map((chunk) =>
+          fetchAllRows(() =>
+            supabase
+              .from('detail_transaksi')
+              .select('id_transaksi, id_produk, jumlah, harga_satuan, subtotal')
+              .in('id_transaksi', chunk)
+              .order('id', { ascending: true })
+          )
+        )
+      );
+      batchResults.forEach((rows) => allDetails.push(...rows));
+    }
 
     const dailyMap = {};
     const perJalur = { toko: 0, mobil: 0, online: 0 };
     const produkMap = {};
 
-    (trxs || []).forEach((t) => {
+    trxs.forEach((t) => {
       if (perJalur[t.jalur] !== undefined) perJalur[t.jalur] += t.total_nominal;
       if (!dailyMap[t.tanggal]) dailyMap[t.tanggal] = { trx: 0, roti: 0, omzet: 0 };
       dailyMap[t.tanggal].trx += 1;
       dailyMap[t.tanggal].omzet += t.total_nominal;
+      dailyMap[t.tanggal].roti += t.jumlah_item || 0;
+    });
 
-      (t.detail_transaksi || []).forEach((d) => {
-        const qty = d.jumlah || 0;
-        dailyMap[t.tanggal].roti += qty;
-        const nama = d.produk?.nama || 'Produk';
-        if (!produkMap[nama]) produkMap[nama] = { qty: 0, harga: d.harga_satuan, subtotal: 0 };
-        produkMap[nama].qty += qty;
-        produkMap[nama].subtotal += d.subtotal || 0;
-      });
+    allDetails.forEach((d) => {
+      const qty = d.jumlah || 0;
+      const nama = productNameMap[d.id_produk] || d.id_produk || 'Produk';
+      if (!produkMap[nama]) produkMap[nama] = { qty: 0, harga: d.harga_satuan, subtotal: 0 };
+      produkMap[nama].qty += qty;
+      produkMap[nama].subtotal += d.subtotal || 0;
     });
 
     let totalTrx = 0;

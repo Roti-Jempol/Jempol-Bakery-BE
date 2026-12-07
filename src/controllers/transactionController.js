@@ -32,6 +32,34 @@ const getWitaDateTime = () => {
 };
 
 /**
+ * Helper untuk menormalkan baris transaksi dari kolom DB (id_transaksi, id_produk, nama_produk, harga_jual)
+ * agar tetap kompatibel dengan Frontend (id, produk.id, produk.nama, produk.harga).
+ */
+const normalizeTransaction = (trx) => {
+  if (!trx) return null;
+  const details = Array.isArray(trx.detail_transaksi)
+    ? trx.detail_transaksi.map((d) => ({
+        ...d,
+        produk_id: d.id_produk,
+        ...(d.produk && {
+          produk: {
+            ...d.produk,
+            id: d.produk.id_produk,
+            nama: d.produk.nama_produk,
+            ...(d.produk.harga_jual !== undefined && { harga: d.produk.harga_jual }),
+          },
+        }),
+      }))
+    : undefined;
+
+  return {
+    ...trx,
+    id: trx.id_transaksi,
+    ...(details !== undefined && { detail_transaksi: details }),
+  };
+};
+
+/**
  * Helper untuk membuat ID transaksi otomatis berformat TRX-YYYYMMDD-nnnn.
  */
 const generateTransactionId = async (tanggal) => {
@@ -40,16 +68,16 @@ const generateTransactionId = async (tanggal) => {
 
   const { data: latestRows, error } = await supabase
     .from('transaksi')
-    .select('id')
-    .like('id', `${prefix}%`)
-    .order('id', { ascending: false })
+    .select('id_transaksi')
+    .like('id_transaksi', `${prefix}%`)
+    .order('id_transaksi', { ascending: false })
     .limit(1);
 
   if (error) throw error;
 
   let nextSeq = 1;
   if (latestRows && latestRows.length > 0) {
-    const lastId = latestRows[0].id;
+    const lastId = latestRows[0].id_transaksi;
     const seqPart = lastId.slice(prefix.length);
     const parsed = parseInt(seqPart, 10);
     if (!Number.isNaN(parsed)) {
@@ -73,8 +101,8 @@ const createTransaction = async (req, res, next) => {
     // 2. Ambil data harga produk langsung dari database Supabase (TRX-5: Keamanan kalkulasi)
     const { data: dbProducts, error: prodError } = await supabase
       .from('produk')
-      .select('id, nama, harga')
-      .in('id', uniqueProductIds);
+      .select('id_produk, nama_produk, harga_jual')
+      .in('id_produk', uniqueProductIds);
 
     if (prodError) throw prodError;
 
@@ -89,7 +117,7 @@ const createTransaction = async (req, res, next) => {
     // Buat map pencarian produk cepat berdasarkan ID
     const productMap = {};
     dbProducts.forEach((p) => {
-      productMap[p.id] = p;
+      productMap[p.id_produk] = p;
     });
 
     // 3. Hitung subtotal tiap item, total item, dan total nominal secara otomatis (TRX-5)
@@ -97,14 +125,14 @@ const createTransaction = async (req, res, next) => {
     let jumlahItem = 0;
     const transactionDetails = items.map((item) => {
       const product = productMap[item.produk_id];
-      const hargaSatuan = product.harga;
+      const hargaSatuan = product.harga_jual;
       const subtotal = hargaSatuan * item.jumlah;
       totalNominal += subtotal;
       jumlahItem += item.jumlah;
 
       return {
         produk_id: item.produk_id,
-        nama_produk: product.nama,
+        nama_produk: product.nama_produk,
         jumlah: item.jumlah,
         harga_satuan: hargaSatuan,
         subtotal: subtotal,
@@ -117,7 +145,7 @@ const createTransaction = async (req, res, next) => {
     const trxId = await generateTransactionId(trxTanggal);
 
     const transactionData = {
-      id: trxId,
+      id_transaksi: trxId,
       tanggal: trxTanggal,
       waktu: wita.waktu,
       jalur,
@@ -136,8 +164,8 @@ const createTransaction = async (req, res, next) => {
 
     // 5. Simpan ke tabel anak: 'detail_transaksi'
     const detailsToInsert = transactionDetails.map((detail) => ({
-      transaksi_id: newTrx.id,
-      produk_id: detail.produk_id,
+      id_transaksi: newTrx.id_transaksi,
+      id_produk: detail.produk_id,
       jumlah: detail.jumlah,
       harga_satuan: detail.harga_satuan,
       subtotal: detail.subtotal,
@@ -149,7 +177,7 @@ const createTransaction = async (req, res, next) => {
 
     if (detailInsertError) {
       // Rollback transaksi jika detail gagal disimpan
-      await supabase.from('transaksi').delete().eq('id', newTrx.id);
+      await supabase.from('transaksi').delete().eq('id_transaksi', newTrx.id_transaksi);
       throw detailInsertError;
     }
 
@@ -158,7 +186,7 @@ const createTransaction = async (req, res, next) => {
       message: 'Transaksi penjualan berhasil dicatat.',
       data: {
         transaction: {
-          ...newTrx,
+          ...normalizeTransaction(newTrx),
           items: transactionDetails,
         },
       },
@@ -177,20 +205,22 @@ const getAllTransactions = async (req, res, next) => {
     let query = supabase
       .from('transaksi')
       .select(`
-        id,
+        id_transaksi,
         tanggal,
         waktu,
         jalur,
         total_nominal,
+        jumlah_item,
         created_at,
         detail_transaksi (
           id,
+          id_produk,
           jumlah,
           harga_satuan,
           subtotal,
           produk (
-            id,
-            nama,
+            id_produk,
+            nama_produk,
             kategori,
             foto_url
           )
@@ -234,11 +264,13 @@ const getAllTransactions = async (req, res, next) => {
     const { data: transactions, error } = await query;
     if (error) throw error;
 
+    const normalizedTransactions = (transactions || []).map(normalizeTransaction);
+
     res.status(200).json({
       status: 'success',
-      total: transactions.length,
+      total: normalizedTransactions.length,
       data: {
-        transactions,
+        transactions: normalizedTransactions,
       },
     });
   } catch (error) {
@@ -255,27 +287,29 @@ const getTransactionById = async (req, res, next) => {
     const { data: transaction, error } = await supabase
       .from('transaksi')
       .select(`
-        id,
+        id_transaksi,
         tanggal,
         waktu,
         jalur,
         total_nominal,
+        jumlah_item,
         created_at,
         detail_transaksi (
           id,
+          id_produk,
           jumlah,
           harga_satuan,
           subtotal,
           produk (
-            id,
-            nama,
+            id_produk,
+            nama_produk,
             kategori,
-            harga,
+            harga_jual,
             foto_url
           )
         )
       `)
-      .eq('id', id)
+      .eq('id_transaksi', id)
       .single();
 
     if (error || !transaction) {
@@ -288,7 +322,7 @@ const getTransactionById = async (req, res, next) => {
     res.status(200).json({
       status: 'success',
       data: {
-        transaction,
+        transaction: normalizeTransaction(transaction),
       },
     });
   } catch (error) {
@@ -306,8 +340,8 @@ const updateTransaction = async (req, res, next) => {
     // Cek apakah transaksi ada
     const { data: existingTrx, error: findError } = await supabase
       .from('transaksi')
-      .select('id')
-      .eq('id', id)
+      .select('id_transaksi')
+      .eq('id_transaksi', id)
       .single();
 
     if (findError || !existingTrx) {
@@ -326,8 +360,8 @@ const updateTransaction = async (req, res, next) => {
       const uniqueProductIds = [...new Set(items.map((item) => item.produk_id))];
       const { data: dbProducts, error: prodError } = await supabase
         .from('produk')
-        .select('id, nama, harga')
-        .in('id', uniqueProductIds);
+        .select('id_produk, nama_produk, harga_jual')
+        .in('id_produk', uniqueProductIds);
 
       if (prodError) throw prodError;
 
@@ -340,21 +374,21 @@ const updateTransaction = async (req, res, next) => {
 
       const productMap = {};
       dbProducts.forEach((p) => {
-        productMap[p.id] = p;
+        productMap[p.id_produk] = p;
       });
 
       let calculatedTotal = 0;
       let calculatedQty = 0;
       newDetailsToInsert = items.map((item) => {
         const product = productMap[item.produk_id];
-        const hargaSatuan = product.harga;
+        const hargaSatuan = product.harga_jual;
         const subtotal = hargaSatuan * item.jumlah;
         calculatedTotal += subtotal;
         calculatedQty += item.jumlah;
 
         return {
-          transaksi_id: id,
-          produk_id: item.produk_id,
+          id_transaksi: id,
+          id_produk: item.produk_id,
           jumlah: item.jumlah,
           harga_satuan: hargaSatuan,
           subtotal: subtotal,
@@ -365,7 +399,7 @@ const updateTransaction = async (req, res, next) => {
       updatedJumlahItem = calculatedQty;
 
       // Hapus detail transaksi lama lalu pasang yang baru
-      await supabase.from('detail_transaksi').delete().eq('transaksi_id', id);
+      await supabase.from('detail_transaksi').delete().eq('id_transaksi', id);
       await supabase.from('detail_transaksi').insert(newDetailsToInsert);
     }
 
@@ -380,7 +414,7 @@ const updateTransaction = async (req, res, next) => {
     const { data: updatedTrx, error: updateError } = await supabase
       .from('transaksi')
       .update(updatePayload)
-      .eq('id', id)
+      .eq('id_transaksi', id)
       .select()
       .single();
 
@@ -390,7 +424,7 @@ const updateTransaction = async (req, res, next) => {
       status: 'success',
       message: 'Transaksi berhasil diperbarui.',
       data: {
-        transaction: updatedTrx,
+        transaction: normalizeTransaction(updatedTrx),
       },
     });
   } catch (error) {
@@ -406,8 +440,8 @@ const deleteTransaction = async (req, res, next) => {
 
     const { data: existingTrx } = await supabase
       .from('transaksi')
-      .select('id')
-      .eq('id', id)
+      .select('id_transaksi')
+      .eq('id_transaksi', id)
       .single();
 
     if (!existingTrx) {
@@ -419,7 +453,7 @@ const deleteTransaction = async (req, res, next) => {
 
     // Karena relasi detail_transaksi memiliki ON DELETE CASCADE,
     // menghapus baris di tabel 'transaksi' otomatis menghapus detailnya di database.
-    const { error } = await supabase.from('transaksi').delete().eq('id', id);
+    const { error } = await supabase.from('transaksi').delete().eq('id_transaksi', id);
     if (error) throw error;
 
     res.status(200).json({
