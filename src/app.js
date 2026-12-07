@@ -1,8 +1,8 @@
-const express = require('express');
-const cors = require('cors');
-const morgan = require('morgan');
-const apiRoutes = require('./routes');
-const errorHandler = require('./middlewares/errorHandler');
+const express = require("express");
+const cors = require("cors");
+const morgan = require("morgan");
+const apiRoutes = require("./routes");
+const errorHandler = require("./middlewares/errorHandler");
 
 const app = express();
 
@@ -17,25 +17,25 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // Menampilkan log setiap request di terminal (berguna saat development)
-if (process.env.NODE_ENV !== 'test') {
-  app.use(morgan('dev'));
+if (process.env.NODE_ENV !== "test") {
+  app.use(morgan("dev"));
 }
 
 // 2. Root Endpoint
-app.get('/', (req, res) => {
+app.get("/", (req, res) => {
   res.status(200).json({
-    status: 'success',
-    message: 'Backend Jempol Bakery API v1 is running!',
+    status: "success",
+    message: "Backend Jempol Bakery API v1 is running!",
   });
 });
 
 // 3. Daftarkan Semua Rute API Utama dengan Prefiks /api/v1 (Sesuai Asumsi PRD Bab 5)
-app.use('/api/v1', apiRoutes);
+app.use("/api/v1", apiRoutes);
 
 // 4. Penanganan Rute Tidak Ditemukan / 404 (Sesuai PRD ERR-1)
 app.use((req, res, next) => {
   res.status(404).json({
-    status: 'fail',
+    status: "fail",
     message: `Rute '${req.originalUrl}' tidak ditemukan di server ini.`,
   });
 });
