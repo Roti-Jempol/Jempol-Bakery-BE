@@ -419,103 +419,147 @@ const exportRecapPdf = async (req, res, next) => {
       dateRangeFilter = { gte: startOfMonth, lt: nextMonth };
     }
 
-    // Ambil data transaksi saja (tanpa nested join 3 tingkat agar tidak kena statement timeout di Postgres)
-    const trxs = await fetchAllRows(() => {
-      let query = supabase
-        .from('transaksi')
-        .select('id_transaksi, tanggal, jalur, total_nominal, jumlah_item')
-        .order('id_transaksi', { ascending: false });
-
-      if (dateRangeFilter?.gte) query = query.gte('tanggal', dateRangeFilter.gte);
-      if (dateRangeFilter?.lte) query = query.lte('tanggal', dateRangeFilter.lte);
-      if (dateRangeFilter?.lt) query = query.lt('tanggal', dateRangeFilter.lt);
-      return query;
-    });
-
-    // Ambil peta nama produk sekali saja (hanya puluhan baris)
-    const { data: allProducts } = await supabase
-      .from('produk')
-      .select('id_produk, nama_produk');
-    const productNameMap = {};
-    (allProducts || []).forEach((p) => {
-      productNameMap[p.id_produk] = p.nama_produk;
-    });
-
-    // Ambil detail_transaksi per chunk ID transaksi secara paralel (batch 6) agar cepat & bebas timeout
-    const trxIds = trxs.map((t) => t.id_transaksi);
-    const chunkSize = 250;
-    const chunks = [];
-    for (let i = 0; i < trxIds.length; i += chunkSize) {
-      chunks.push(trxIds.slice(i, i + chunkSize));
-    }
-
-    const allDetails = [];
-    const batchConcurrency = 6;
-    for (let i = 0; i < chunks.length; i += batchConcurrency) {
-      const batch = chunks.slice(i, i + batchConcurrency);
-      const batchResults = await Promise.all(
-        batch.map((chunk) =>
-          fetchAllRows(() =>
-            supabase
-              .from('detail_transaksi')
-              .select('id_transaksi, id_produk, jumlah, harga_satuan, subtotal')
-              .in('id_transaksi', chunk)
-              .order('id', { ascending: true })
-          )
-        )
-      );
-      batchResults.forEach((rows) => allDetails.push(...rows));
-    }
-
-    const dailyMap = {};
-    const perJalur = { toko: 0, mobil: 0, online: 0 };
-    const produkMap = {};
-
-    trxs.forEach((t) => {
-      if (perJalur[t.jalur] !== undefined) perJalur[t.jalur] += t.total_nominal;
-      if (!dailyMap[t.tanggal]) dailyMap[t.tanggal] = { trx: 0, roti: 0, omzet: 0 };
-      dailyMap[t.tanggal].trx += 1;
-      dailyMap[t.tanggal].omzet += t.total_nominal;
-      dailyMap[t.tanggal].roti += t.jumlah_item || 0;
-    });
-
-    allDetails.forEach((d) => {
-      const qty = d.jumlah || 0;
-      const nama = productNameMap[d.id_produk] || d.id_produk || 'Produk';
-      if (!produkMap[nama]) produkMap[nama] = { qty: 0, harga: d.harga_satuan, subtotal: 0 };
-      produkMap[nama].qty += qty;
-      produkMap[nama].subtotal += d.subtotal || 0;
-    });
-
     let totalTrx = 0;
     let totalRoti = 0;
     let grandTotal = 0;
+    let perJalur = { toko: 0, mobil: 0, online: 0 };
+    let tableRows = [];
+    let rotiRows = [];
 
-    const tableRows = Object.keys(dailyMap)
-      .sort((a, b) => (b > a ? 1 : -1))
-      .map((tgl, idx) => {
-        const d = dailyMap[tgl];
-        totalTrx += d.trx;
-        totalRoti += d.roti;
-        grandTotal += d.omzet;
+    // Upayakan pakai PostgreSQL RPC 'get_recap_export_data' agar ekspor 6 bulan selesai < 0.5 detik
+    let pStartDate = dateRangeFilter?.gte || null;
+    let pEndExclusive = dateRangeFilter?.lt || null;
+    if (!pEndExclusive && dateRangeFilter?.lte) {
+      const d = new Date(`${dateRangeFilter.lte}T00:00:00Z`);
+      d.setUTCDate(d.getUTCDate() + 1);
+      pEndExclusive = d.toISOString().slice(0, 10);
+    }
+
+    const { data: rpcData, error: rpcError } = await supabase.rpc('get_recap_export_data', {
+      p_start_date: pStartDate,
+      p_end_exclusive: pEndExclusive,
+    });
+
+    if (!rpcError && rpcData) {
+      perJalur = rpcData.per_jalur || perJalur;
+      const dailyList = Array.isArray(rpcData.daily) ? rpcData.daily : [];
+      tableRows = dailyList.map((d, idx) => {
+        totalTrx += Number(d.trx || 0);
+        totalRoti += Number(d.roti || 0);
+        grandTotal += Number(d.omzet || 0);
         return [
           String(idx + 1),
-          tgl,
+          d.tanggal,
           `${d.trx} transaksi`,
           `${d.roti} pcs`,
           formatRupiah(d.omzet),
         ];
       });
 
-    const rotiRows = Object.entries(produkMap)
-      .sort((a, b) => b[1].qty - a[1].qty)
-      .map(([nama, info], idx) => [
+      const prodList = Array.isArray(rpcData.products) ? rpcData.products : [];
+      rotiRows = prodList.map((p, idx) => [
         String(idx + 1),
-        nama,
-        formatRupiah(info.harga),
-        `${info.qty} pcs`,
-        formatRupiah(info.subtotal),
+        p.nama,
+        formatRupiah(p.harga),
+        `${p.qty} pcs`,
+        formatRupiah(p.subtotal),
       ]);
+    } else {
+      if (rpcError) {
+        console.warn('[Export RPC Fallback]:', rpcError.message);
+      }
+
+      // Fallback JS bila fungsi RPC belum dibuat di Supabase
+      const trxs = await fetchAllRows(() => {
+        let query = supabase
+          .from('transaksi')
+          .select('id_transaksi, tanggal, jalur, total_nominal, jumlah_item')
+          .order('id_transaksi', { ascending: false });
+
+        if (dateRangeFilter?.gte) query = query.gte('tanggal', dateRangeFilter.gte);
+        if (dateRangeFilter?.lte) query = query.lte('tanggal', dateRangeFilter.lte);
+        if (dateRangeFilter?.lt) query = query.lt('tanggal', dateRangeFilter.lt);
+        return query;
+      });
+
+      const { data: allProducts } = await supabase
+        .from('produk')
+        .select('id_produk, nama_produk');
+      const productNameMap = {};
+      (allProducts || []).forEach((p) => {
+        productNameMap[p.id_produk] = p.nama_produk;
+      });
+
+      const trxIds = trxs.map((t) => t.id_transaksi);
+      const chunkSize = 250;
+      const chunks = [];
+      for (let i = 0; i < trxIds.length; i += chunkSize) {
+        chunks.push(trxIds.slice(i, i + chunkSize));
+      }
+
+      const allDetails = [];
+      const batchConcurrency = 6;
+      for (let i = 0; i < chunks.length; i += batchConcurrency) {
+        const batch = chunks.slice(i, i + batchConcurrency);
+        const batchResults = await Promise.all(
+          batch.map((chunk) =>
+            fetchAllRows(() =>
+              supabase
+                .from('detail_transaksi')
+                .select('id_transaksi, id_produk, jumlah, harga_satuan, subtotal')
+                .in('id_transaksi', chunk)
+                .order('id', { ascending: true })
+            )
+          )
+        );
+        batchResults.forEach((rows) => allDetails.push(...rows));
+      }
+
+      const dailyMap = {};
+      const produkMap = {};
+
+      trxs.forEach((t) => {
+        if (perJalur[t.jalur] !== undefined) perJalur[t.jalur] += t.total_nominal;
+        if (!dailyMap[t.tanggal]) dailyMap[t.tanggal] = { trx: 0, roti: 0, omzet: 0 };
+        dailyMap[t.tanggal].trx += 1;
+        dailyMap[t.tanggal].omzet += t.total_nominal;
+        dailyMap[t.tanggal].roti += t.jumlah_item || 0;
+      });
+
+      allDetails.forEach((d) => {
+        const qty = d.jumlah || 0;
+        const nama = productNameMap[d.id_produk] || d.id_produk || 'Produk';
+        if (!produkMap[nama]) produkMap[nama] = { qty: 0, harga: d.harga_satuan, subtotal: 0 };
+        produkMap[nama].qty += qty;
+        produkMap[nama].subtotal += d.subtotal || 0;
+      });
+
+      tableRows = Object.keys(dailyMap)
+        .sort((a, b) => (b > a ? 1 : -1))
+        .map((tgl, idx) => {
+          const d = dailyMap[tgl];
+          totalTrx += d.trx;
+          totalRoti += d.roti;
+          grandTotal += d.omzet;
+          return [
+            String(idx + 1),
+            tgl,
+            `${d.trx} transaksi`,
+            `${d.roti} pcs`,
+            formatRupiah(d.omzet),
+          ];
+        });
+
+      rotiRows = Object.entries(produkMap)
+        .sort((a, b) => b[1].qty - a[1].qty)
+        .map(([nama, info], idx) => [
+          String(idx + 1),
+          nama,
+          formatRupiah(info.harga),
+          `${info.qty} pcs`,
+          formatRupiah(info.subtotal),
+        ]);
+    }
 
     const pdfBuffer = createPdfDocument({
       title: 'LAPORAN PENJUALAN JEMPOL BAKERY',
